@@ -1,0 +1,201 @@
+{
+  "lessonId": "a1-08",
+  "version": 1,
+  "level": "A1",
+  "title": "A Package for Grandma",
+  "descriptionVi": "Gửi bưu kiện cho bà.",
+  "topicIds": [
+    "people",
+    "daily-life"
+  ],
+  "tier": "full",
+  "sourceText": "Today I go to the post office with my dad. We have a small box for my grandma. Inside the box, there is a blue scarf and a birthday card. Dad writes her address on the box. A woman weighs the package and tells us the price. Dad pays, and I keep the receipt. Grandma lives far away, but we call her every week.",
+  "segments": [
+    {
+      "segmentId": "a1-08-s01",
+      "startOffset": 0,
+      "endOffset": 42,
+      "text": "Today I go to the post office with my dad.",
+      "translationVi": "Hôm nay tôi đến bưu điện cùng bố."
+    },
+    {
+      "segmentId": "a1-08-s02",
+      "startOffset": 43,
+      "endOffset": 78,
+      "text": "We have a small box for my grandma.",
+      "translationVi": "Chúng tôi có một chiếc hộp nhỏ gửi cho bà."
+    },
+    {
+      "segmentId": "a1-08-s03",
+      "startOffset": 79,
+      "endOffset": 137,
+      "text": "Inside the box, there is a blue scarf and a birthday card.",
+      "translationVi": "Trong hộp có một chiếc khăn quàng xanh và một tấm thiệp sinh nhật."
+    },
+    {
+      "segmentId": "a1-08-s04",
+      "startOffset": 138,
+      "endOffset": 172,
+      "text": "Dad writes her address on the box.",
+      "translationVi": "Bố viết địa chỉ của bà lên hộp."
+    },
+    {
+      "segmentId": "a1-08-s05",
+      "startOffset": 173,
+      "endOffset": 223,
+      "text": "A woman weighs the package and tells us the price.",
+      "translationVi": "Một nhân viên cân bưu kiện và cho chúng tôi biết giá."
+    },
+    {
+      "segmentId": "a1-08-s06",
+      "startOffset": 224,
+      "endOffset": 257,
+      "text": "Dad pays, and I keep the receipt.",
+      "translationVi": "Bố trả tiền, còn tôi giữ biên lai."
+    },
+    {
+      "segmentId": "a1-08-s07",
+      "startOffset": 258,
+      "endOffset": 309,
+      "text": "Grandma lives far away, but we call her every week.",
+      "translationVi": "Bà sống xa, nhưng chúng tôi gọi điện cho bà mỗi tuần."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "post office",
+      "meaning": "bưu điện",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "Today I go to the post office with my dad.",
+      "exampleTranslation": "Hôm nay tôi đến bưu điện cùng bố.",
+      "sourceSegmentId": "a1-08-s01"
+    },
+    {
+      "surfaceForm": "scarf",
+      "meaning": "khăn quàng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Inside the box, there is a blue scarf and a birthday card.",
+      "exampleTranslation": "Trong hộp có một chiếc khăn quàng xanh và một tấm thiệp sinh nhật.",
+      "sourceSegmentId": "a1-08-s03"
+    },
+    {
+      "surfaceForm": "address",
+      "meaning": "địa chỉ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Dad writes her address on the box.",
+      "exampleTranslation": "Bố viết địa chỉ của bà lên hộp.",
+      "sourceSegmentId": "a1-08-s04"
+    },
+    {
+      "surfaceForm": "package",
+      "meaning": "bưu kiện",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A woman weighs the package and tells us the price.",
+      "exampleTranslation": "Một nhân viên cân bưu kiện và cho chúng tôi biết giá.",
+      "sourceSegmentId": "a1-08-s05"
+    },
+    {
+      "surfaceForm": "receipt",
+      "meaning": "biên lai",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Dad pays, and I keep the receipt.",
+      "exampleTranslation": "Bố trả tiền, còn tôi giữ biên lai.",
+      "sourceSegmentId": "a1-08-s06"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "a1-08-q01",
+      "prompt": "Who goes with the narrator?",
+      "options": [
+        {
+          "optionId": "a1-08-q01-o1",
+          "text": "A friend"
+        },
+        {
+          "optionId": "a1-08-q01-o2",
+          "text": "Dad"
+        },
+        {
+          "optionId": "a1-08-q01-o3",
+          "text": "Grandma"
+        },
+        {
+          "optionId": "a1-08-q01-o4",
+          "text": "A teacher"
+        }
+      ],
+      "correctOptionId": "a1-08-q01-o2",
+      "rationaleVi": "Người kể đi cùng bố."
+    },
+    {
+      "itemId": "a1-08-q02",
+      "prompt": "What color is the scarf?",
+      "options": [
+        {
+          "optionId": "a1-08-q02-o1",
+          "text": "Red"
+        },
+        {
+          "optionId": "a1-08-q02-o2",
+          "text": "White"
+        },
+        {
+          "optionId": "a1-08-q02-o3",
+          "text": "Blue"
+        },
+        {
+          "optionId": "a1-08-q02-o4",
+          "text": "Green"
+        }
+      ],
+      "correctOptionId": "a1-08-q02-o3",
+      "rationaleVi": "Khăn quàng màu xanh."
+    },
+    {
+      "itemId": "a1-08-q03",
+      "prompt": "Who keeps the receipt?",
+      "options": [
+        {
+          "optionId": "a1-08-q03-o1",
+          "text": "Grandma"
+        },
+        {
+          "optionId": "a1-08-q03-o2",
+          "text": "The woman"
+        },
+        {
+          "optionId": "a1-08-q03-o3",
+          "text": "Dad"
+        },
+        {
+          "optionId": "a1-08-q03-o4",
+          "text": "The narrator"
+        }
+      ],
+      "correctOptionId": "a1-08-q03-o4",
+      "rationaleVi": "Người kể giữ biên lai."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted content for GStudy",
+    "license": null,
+    "rightsStatus": "pending-owner-confirmation",
+    "reviewStatus": "ai-reviewed",
+    "reviewedAt": "2026-12-08",
+    "reviewer": "Authoring AI self-review",
+    "humanReview": "not-performed; owner accepts AI review",
+    "releaseEligible": false
+  },
+  "audio": null,
+  "wordCount": 64
+}
