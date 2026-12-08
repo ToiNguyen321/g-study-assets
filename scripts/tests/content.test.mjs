@@ -75,3 +75,30 @@ test('word links use token boundaries and accept common suffixes',async()=>{
  assert.equal(containsTerm('They reheated the soup.','reheat'),true);
  assert.equal(containsTerm('She prefers landscapes.','landscape'),true);
 });
+
+test('catalog integration catches changed bytes and rejects an unapproved public file',async()=>{
+ const {mkdtempSync,mkdirSync,copyFileSync,readFileSync,appendFileSync,rmSync}=await import('node:fs');
+ const {tmpdir}=await import('node:os');
+ const {spawnSync}=await import('node:child_process');
+ const dir=mkdtempSync(path.join(tmpdir(),'gstudy-catalog-'));
+ try {
+  for(const f of ['scripts/lib/content.mjs','scripts/build-catalog.mjs','scripts/validate-content.mjs','schemas/lesson.schema.json','schemas/deck.schema.json','schemas/legacy-inventory.json']) {
+   mkdirSync(path.dirname(path.join(dir,f)),{recursive:true});copyFileSync(path.join(repo,f),path.join(dir,f));
+  }
+  const relative='drafts/learning-content/en-vi/lessons/a1/a1-07-v1.json';
+  mkdirSync(path.dirname(path.join(dir,relative)),{recursive:true});copyFileSync(path.join(repo,relative),path.join(dir,relative));
+  const run=(...args)=>spawnSync(process.execPath,[path.join(dir,'scripts/build-catalog.mjs'),...args],{cwd:tmpdir(),encoding:'utf8'});
+  assert.equal(run('--internal').status,0);
+  const c=JSON.parse(readFileSync(path.join(dir,'drafts/learning-content/en-vi/catalog.json')));
+  assert.equal(c.internalOnly,true);assert.equal(c.lessons.length,1);
+  const bytes=readFileSync(path.join(dir,relative));
+  assert.equal(c.lessons[0].download.sha256,hash(bytes));assert.equal(c.lessons[0].download.byteLength,bytes.length);
+  appendFileSync(path.join(dir,relative),'\n');
+  const stale=run('--internal','--check');assert.notEqual(stale.status,0);assert.match(stale.stderr,/Catalog out of date/);
+  assert.equal(run().status,0);
+  assert.equal(JSON.parse(readFileSync(path.join(dir,'learning-content/en-vi/catalog.json'))).lessons.length,0);
+  const publicFile=path.join(dir,'learning-content/en-vi/lessons/a1/a1-07-v1.json');mkdirSync(path.dirname(publicFile),{recursive:true});
+  copyFileSync(path.join(dir,relative),publicFile);rmSync(path.join(dir,relative));
+  const refused=run();assert.notEqual(refused.status,0);assert.match(refused.stderr,/Unapproved file in public tree/);
+ } finally {rmSync(dir,{recursive:true,force:true});}
+});
