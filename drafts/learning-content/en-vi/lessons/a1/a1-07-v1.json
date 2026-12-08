@@ -1,0 +1,208 @@
+{
+  "lessonId": "a1-07",
+  "version": 1,
+  "level": "A1",
+  "title": "The School Music Room",
+  "descriptionVi": "Sinh hoạt trong phòng âm nhạc.",
+  "topicIds": [
+    "study",
+    "hobbies"
+  ],
+  "tier": "full",
+  "sourceText": "Our school has a small music room. There is a piano near the door. I play the drums with two friends on Fridays. We practice after our last class. Our teacher helps us learn a new song every month. Sometimes we play for other students. My parents come to listen when they have free time. We always put our instruments away before we leave.",
+  "segments": [
+    {
+      "segmentId": "a1-07-s01",
+      "startOffset": 0,
+      "endOffset": 34,
+      "text": "Our school has a small music room.",
+      "translationVi": "Trường chúng tôi có một phòng âm nhạc nhỏ."
+    },
+    {
+      "segmentId": "a1-07-s02",
+      "startOffset": 35,
+      "endOffset": 66,
+      "text": "There is a piano near the door.",
+      "translationVi": "Có một cây đàn piano gần cửa."
+    },
+    {
+      "segmentId": "a1-07-s03",
+      "startOffset": 67,
+      "endOffset": 112,
+      "text": "I play the drums with two friends on Fridays.",
+      "translationVi": "Tôi chơi trống cùng hai người bạn vào thứ Sáu."
+    },
+    {
+      "segmentId": "a1-07-s04",
+      "startOffset": 113,
+      "endOffset": 146,
+      "text": "We practice after our last class.",
+      "translationVi": "Chúng tôi tập luyện sau tiết học cuối."
+    },
+    {
+      "segmentId": "a1-07-s05",
+      "startOffset": 147,
+      "endOffset": 197,
+      "text": "Our teacher helps us learn a new song every month.",
+      "translationVi": "Giáo viên giúp chúng tôi học một bài hát mới mỗi tháng."
+    },
+    {
+      "segmentId": "a1-07-s06",
+      "startOffset": 198,
+      "endOffset": 235,
+      "text": "Sometimes we play for other students.",
+      "translationVi": "Đôi khi chúng tôi biểu diễn cho các học sinh khác nghe."
+    },
+    {
+      "segmentId": "a1-07-s07",
+      "startOffset": 236,
+      "endOffset": 287,
+      "text": "My parents come to listen when they have free time.",
+      "translationVi": "Bố mẹ tôi đến nghe khi có thời gian rảnh."
+    },
+    {
+      "segmentId": "a1-07-s08",
+      "startOffset": 288,
+      "endOffset": 339,
+      "text": "We always put our instruments away before we leave.",
+      "translationVi": "Chúng tôi luôn cất nhạc cụ trước khi ra về."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "music room",
+      "meaning": "phòng âm nhạc",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "Our school has a small music room.",
+      "exampleTranslation": "Trường chúng tôi có một phòng âm nhạc nhỏ.",
+      "sourceSegmentId": "a1-07-s01"
+    },
+    {
+      "surfaceForm": "piano",
+      "meaning": "đàn piano",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "There is a piano near the door.",
+      "exampleTranslation": "Có một cây đàn piano gần cửa.",
+      "sourceSegmentId": "a1-07-s02"
+    },
+    {
+      "surfaceForm": "drums",
+      "meaning": "trống",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "I play the drums with two friends on Fridays.",
+      "exampleTranslation": "Tôi chơi trống cùng hai người bạn vào thứ Sáu.",
+      "sourceSegmentId": "a1-07-s03"
+    },
+    {
+      "surfaceForm": "practice",
+      "meaning": "tập luyện",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "We practice after our last class.",
+      "exampleTranslation": "Chúng tôi tập luyện sau tiết học cuối.",
+      "sourceSegmentId": "a1-07-s04"
+    },
+    {
+      "surfaceForm": "instruments",
+      "meaning": "nhạc cụ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "We always put our instruments away before we leave.",
+      "exampleTranslation": "Chúng tôi luôn cất nhạc cụ trước khi ra về.",
+      "sourceSegmentId": "a1-07-s08"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "a1-07-q01",
+      "prompt": "Where is the piano?",
+      "options": [
+        {
+          "optionId": "a1-07-q01-o1",
+          "text": "Near the door"
+        },
+        {
+          "optionId": "a1-07-q01-o2",
+          "text": "In the garden"
+        },
+        {
+          "optionId": "a1-07-q01-o3",
+          "text": "At home"
+        },
+        {
+          "optionId": "a1-07-q01-o4",
+          "text": "Near the bus stop"
+        }
+      ],
+      "correctOptionId": "a1-07-q01-o1",
+      "rationaleVi": "Đàn piano nằm gần cửa."
+    },
+    {
+      "itemId": "a1-07-q02",
+      "prompt": "When do the friends play the drums?",
+      "options": [
+        {
+          "optionId": "a1-07-q02-o1",
+          "text": "On Mondays"
+        },
+        {
+          "optionId": "a1-07-q02-o2",
+          "text": "On Fridays"
+        },
+        {
+          "optionId": "a1-07-q02-o3",
+          "text": "On Sundays"
+        },
+        {
+          "optionId": "a1-07-q02-o4",
+          "text": "On Tuesdays"
+        }
+      ],
+      "correctOptionId": "a1-07-q02-o2",
+      "rationaleVi": "Các bạn chơi trống vào thứ Sáu."
+    },
+    {
+      "itemId": "a1-07-q03",
+      "prompt": "What do they do before leaving?",
+      "options": [
+        {
+          "optionId": "a1-07-q03-o1",
+          "text": "Buy a piano"
+        },
+        {
+          "optionId": "a1-07-q03-o2",
+          "text": "Open the windows"
+        },
+        {
+          "optionId": "a1-07-q03-o3",
+          "text": "Put their instruments away"
+        },
+        {
+          "optionId": "a1-07-q03-o4",
+          "text": "Eat lunch"
+        }
+      ],
+      "correctOptionId": "a1-07-q03-o3",
+      "rationaleVi": "Các bạn cất nhạc cụ trước khi ra về."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted content for GStudy",
+    "license": null,
+    "rightsStatus": "pending-owner-confirmation",
+    "reviewStatus": "ai-reviewed",
+    "reviewedAt": "2026-12-08",
+    "reviewer": "Authoring AI self-review",
+    "humanReview": "not-performed; owner accepts AI review",
+    "releaseEligible": false
+  },
+  "audio": null,
+  "wordCount": 64
+}
