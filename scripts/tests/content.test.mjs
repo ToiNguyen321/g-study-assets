@@ -102,3 +102,14 @@ test('catalog integration catches changed bytes and rejects an unapproved public
   const refused=run();assert.notEqual(refused.status,0);assert.match(refused.stderr,/Unapproved file in public tree/);
  } finally {rmSync(dir,{recursive:true,force:true});}
 });
+
+test('editorial review records bind to the exact bytes and ID',async()=>{
+ const {checkReviewRecords}=await import('../check-reviews.mjs');
+ const item={relative:'drafts/test.json',bytes:Buffer.from('original'),x:{lessonId:'ext-test'}};
+ const record={reviewer:'independent reviewer',reviewedAt:'2026-12-08',items:[{id:'ext-test',path:item.relative,sha256:hash(item.bytes),status:'passed',independent:true,notes:'Read all bilingual content.'}]};
+ assert.equal(checkReviewRecords([item],[{file:'review.json',record}]).reviewedFiles,1);
+ const changed={...item,bytes:Buffer.from('edited')};
+ assert.match(checkReviewRecords([changed],[{file:'review.json',record}]).errors[0].message,/Stale review/);
+ const wrong=structuredClone(record);wrong.items[0].id='ext-other';
+ assert.match(checkReviewRecords([item],[{file:'review.json',record:wrong}]).errors[0].message,/ID mismatch/);
+});

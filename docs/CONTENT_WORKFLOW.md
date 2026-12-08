@@ -12,7 +12,7 @@ ID mới: `ext-{a1|a2|b1|b2|c1}-{r|d}NNN`, file `{id}-v{version}.json`. Không �
 
 A1: thông tin cụ thể, câu ngắn, từ quen thuộc. A2: tình huống thường nhật, trình tự và nguyên nhân đơn giản. B1: văn bản liên kết, giải thích lựa chọn và trải nghiệm. B2: lập luận, đánh đổi và suy luận có căn cứ. C1: lập trường ngầm, nhượng bộ, giới hạn của bằng chứng và cấu trúc lập luận phức tạp. Độ dài chỉ là hướng dẫn biên tập, không quyết định CEFR. Tham chiếu: [CEFR descriptors, Council of Europe](https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors), truy cập 2026-12-08. Không có chứng nhận hay hiệu chuẩn chính thức.
 
-Agent biên soạn ghi vào thư mục riêng theo level. Agent kiểm duyệt độc lập đọc toàn bộ bài, câu hỏi, bản dịch và ví dụ từ; ghi manifest dưới `reports/editorial/` với SHA-256 của file đã đọc. Chỉnh sửa sau review làm checksum cũ mất hiệu lực. AI review được chấp nhận; không bắt buộc người thật duyệt từng bài. Kiểm duyệt ngôn ngữ không phải xác nhận quyền phân phối.
+Agent biên soạn ghi vào thư mục riêng theo level. Agent kiểm duyệt độc lập đọc toàn bộ bài, câu hỏi, bản dịch và ví dụ từ; ghi manifest dưới `reports/editorial/` với SHA-256 của file đã đọc. Chỉnh sửa sau review làm checksum cũ mất hiệu lực. `npm run check:reviews` phát hiện manifest thiếu file, sai ID hoặc checksum cũ; thêm `--require-all` khi cần bắt buộc mọi học liệu mới đã được kiểm duyệt độc lập. AI review được chấp nhận; không bắt buộc người thật duyệt từng bài. Kiểm duyệt ngôn ngữ không phải xác nhận quyền phân phối.
 
 ## Kiểm tra và catalog
 
@@ -21,6 +21,7 @@ Chạy từ bất kỳ working directory (Node 22+, không dependency ngoài):
 ```sh
 npm test
 npm run validate
+npm run check:reviews
 npm run build:internal
 node scripts/build-catalog.mjs --internal --check
 npm run build

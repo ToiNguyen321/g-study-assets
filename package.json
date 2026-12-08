@@ -7,7 +7,10 @@
     "validate": "node scripts/validate-content.mjs --report",
     "build": "node scripts/build-catalog.mjs",
     "build:internal": "node scripts/build-catalog.mjs --internal",
-    "check:public-push": "node scripts/check-public-push.mjs --range origin/main..HEAD"
+    "check:public-push": "node scripts/check-public-push.mjs --range origin/main..HEAD",
+    "check:reviews": "node scripts/check-reviews.mjs"
   },
-  "engines": { "node": ">=22" }
+  "engines": {
+    "node": ">=22"
+  }
 }
