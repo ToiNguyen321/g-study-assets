@@ -1,0 +1,191 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/gstudy/deck.schema.json",
+  "type": "object",
+  "properties": {
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "level": {
+      "enum": [
+        "A1",
+        "A2",
+        "B1",
+        "B2",
+        "C1"
+      ]
+    },
+    "title": {
+      "type": "string",
+      "minLength": 1
+    },
+    "topicIds": {
+      "type": "array",
+      "items": {
+        "type": "string",
+        "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+      },
+      "minItems": 1
+    },
+    "tier": {
+      "enum": [
+        "starter",
+        "full"
+      ]
+    },
+    "provenance": {
+      "$ref": "#/$defs/provenance"
+    },
+    "deckId": {
+      "type": "string",
+      "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+    },
+    "entries": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "properties": {
+          "surfaceForm": {
+            "type": "string",
+            "minLength": 1
+          },
+          "type": {
+            "enum": [
+              "word",
+              "phrase"
+            ]
+          },
+          "meaning": {
+            "type": "string",
+            "minLength": 1
+          },
+          "partOfSpeech": {
+            "type": "string",
+            "minLength": 1
+          },
+          "example": {
+            "type": "string",
+            "minLength": 1
+          },
+          "exampleTranslation": {
+            "type": "string",
+            "minLength": 1
+          },
+          "phonetic": {
+            "type": "string",
+            "minLength": 1
+          },
+          "phoneticLocale": {
+            "const": "en-US"
+          },
+          "entryId": {
+            "type": "string",
+            "pattern": "^[a-z0-9]+(?:-[a-z0-9]+)*$"
+          }
+        },
+        "required": [
+          "surfaceForm",
+          "type",
+          "meaning",
+          "partOfSpeech",
+          "example",
+          "exampleTranslation",
+          "entryId"
+        ],
+        "additionalProperties": true
+      },
+      "minItems": 20,
+      "maxItems": 20
+    }
+  },
+  "required": [
+    "version",
+    "level",
+    "title",
+    "topicIds",
+    "tier",
+    "provenance",
+    "deckId",
+    "entries"
+  ],
+  "additionalProperties": true,
+  "$defs": {
+    "provenance": {
+      "type": "object",
+      "properties": {
+        "sourceType": {
+          "type": "string",
+          "minLength": 1
+        },
+        "authoringMethod": {
+          "type": "string",
+          "minLength": 1
+        },
+        "sourceName": {
+          "type": "string",
+          "minLength": 1
+        },
+        "referenceUrl": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "attribution": {
+          "type": "string",
+          "minLength": 1
+        },
+        "license": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "rightsStatus": {
+          "enum": [
+            "pending-owner-confirmation",
+            "confirmed",
+            "rejected"
+          ]
+        },
+        "reviewStatus": {
+          "enum": [
+            "draft",
+            "ai-reviewed",
+            "approved"
+          ]
+        },
+        "reviewedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "reviewer": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "releaseEligible": {
+          "type": "boolean"
+        }
+      },
+      "required": [
+        "sourceType",
+        "authoringMethod",
+        "sourceName",
+        "referenceUrl",
+        "attribution",
+        "license",
+        "rightsStatus",
+        "reviewStatus",
+        "reviewedAt",
+        "reviewer",
+        "releaseEligible"
+      ],
+      "additionalProperties": true
+    }
+  }
+}

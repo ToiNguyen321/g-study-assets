@@ -17,6 +17,10 @@ Mục tiêu: 1.000 bài đọc và 500 bộ từ vựng mới (20 mục/bộ). G
 
 Catalog chỉ công bố nội dung đã được duyệt; mỗi file có kích thước byte và SHA-256 thực tế. Không lưu secret hoặc dữ liệu người dùng. Model lớn ưu tiên upstream hoặc GitHub Releases sau khi kiểm tra quyền phân phối.
 
-## Trạng thái
+## Công cụ và dữ liệu
 
-Khởi tạo tài liệu. Chưa có học liệu mở rộng, catalog phát hành, hosting Pages hoặc tích hợp app. Không công bố học liệu draft chưa được duyệt quyền phân phối.
+Node.js 22+, không cần cài dependency. `npm test` chạy kiểm thử; `npm run validate` kiểm tra học liệu; `npm run build` tạo catalog public; `npm run build:internal` tạo catalog kiểm thử cục bộ. Quy trình và data contract: [docs/CONTENT_WORKFLOW.md](docs/CONTENT_WORKFLOW.md).
+
+Học liệu chưa xác nhận quyền chỉ lưu cục bộ, kể cả thư mục drafts, catalog nội bộ và script tác giả chứa nội dung. Không push các file này lên GitHub Public. AI review được chấp nhận nhưng không thay thế xác nhận quyền phân phối. Catalog public chỉ chứa học liệu đủ điều kiện phát hành. Công cụ kiểm tra lịch sử outbound: `npm run check:public-push`.
+
+Tiến độ thực tế được lưu cục bộ trong `reports/progress.json` khi chạy `node scripts/update-progress.mjs`. Mục tiêu mở rộng là 1.000 bài đọc và 500 bộ từ; mốc ưu tiên đầu tiên là 100 bài và 100 bộ. Không tính 30 bài/10 bộ gốc hoặc draft có sẵn vào số lượng biên soạn mới.

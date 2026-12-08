@@ -1,0 +1,47 @@
+# Quy trình biên soạn và phát hành
+
+## Data contract
+
+`schemas/lesson.schema.json` và `schemas/deck.schema.json` mô tả JSON độc lập tương thích trường dữ liệu của `starter-draft.json` và `full-draft.json`. Hai pack gốc và repository app chỉ được đọc. `schemas/legacy-inventory.json` lưu ID và fingerprint của 30 bài/10 bộ cũ, không sao chép nội dung gốc. SHA-256 của hai pack giúp kiểm tra lại nguồn đối chiếu.
+
+Bài đọc: sourceText, một segment/câu và bản dịch VI, 5–10 từ trọng tâm, 3 câu hỏi/4 lựa chọn, khóa đáp án và giải thích VI. Deck: đúng 20 mục, từ loại, nghĩa, ví dụ EN/VI. IPA là trường tùy chọn; chỉ điền sau khi đối chiếu nguồn phát âm en-US, ghi nguồn trong review. Không tạo IPA từ phỏng đoán. Không tái chế nguyên ví dụ; từ có thể tái xuất hiện trong ngữ cảnh học khác nhưng không được tạo nguyên bộ trùng.
+
+ID mới: `ext-{a1|a2|b1|b2|c1}-{r|d}NNN`, file `{id}-v{version}.json`. Không đổi ID sau khi người dùng có tiến độ. Không ghi đè version đã phát hành. Offset tính theo UTF-16 code units, trùng `String.prototype.slice` trong JavaScript. `wordCount` dùng số cụm phân cách bằng whitespace, giống pack gốc. Nội dung tiếng Anh Mỹ.
+
+## Biên tập
+
+A1: thông tin cụ thể, câu ngắn, từ quen thuộc. A2: tình huống thường nhật, trình tự và nguyên nhân đơn giản. B1: văn bản liên kết, giải thích lựa chọn và trải nghiệm. B2: lập luận, đánh đổi và suy luận có căn cứ. C1: lập trường ngầm, nhượng bộ, giới hạn của bằng chứng và cấu trúc lập luận phức tạp. Độ dài chỉ là hướng dẫn biên tập, không quyết định CEFR. Tham chiếu: [CEFR descriptors, Council of Europe](https://www.coe.int/en/web/common-european-framework-reference-languages/cefr-descriptors), truy cập 2026-12-08. Không có chứng nhận hay hiệu chuẩn chính thức.
+
+Agent biên soạn ghi vào thư mục riêng theo level. Agent kiểm duyệt độc lập đọc toàn bộ bài, câu hỏi, bản dịch và ví dụ từ; ghi manifest dưới `reports/editorial/` với SHA-256 của file đã đọc. Chỉnh sửa sau review làm checksum cũ mất hiệu lực. AI review được chấp nhận; không bắt buộc người thật duyệt từng bài. Kiểm duyệt ngôn ngữ không phải xác nhận quyền phân phối.
+
+## Kiểm tra và catalog
+
+Chạy từ bất kỳ working directory (Node 22+, không dependency ngoài):
+
+```sh
+npm test
+npm run validate
+npm run build:internal
+node scripts/build-catalog.mjs --internal --check
+npm run build
+node scripts/build-catalog.mjs --check
+```
+
+`validate` kiểm tra JSON schema, ID/namespace, tên file, level directory, UTF-16/surrogate pairs, coverage, trường bản dịch không rỗng/không sao chép câu tiếng Anh, đáp án hợp lệ, từ trong câu nguồn, số mục và trùng lặp. Tiếng Việt hợp lệ có thể không có dấu thanh (ví dụ “cam”), nên script không phán đoán ngôn ngữ chỉ từ dấu. So sánh 5-word shingles cho bài; so sánh tập từ cho deck; so sánh cặp từ/ví dụ với kho cũ và kho mới. Đây là bộ phát hiện trùng gần bằng từ ngữ, không phát hiện chắc chắn mọi diễn đạt lại hay thay tên nhân vật. Review AI chịu trách nhiệm ngữ nghĩa bản dịch, đáp án, CEFR và đa dạng nội dung. Không gọi script-check là xác minh ngữ nghĩa.
+
+Catalog nội bộ: `drafts/learning-content/en-vi/catalog.json`, có `internalOnly: true`, chỉ dùng kiểm thử. Catalog public: `learning-content/en-vi/catalog.json`. Mỗi download có đường dẫn tương đối, byteLength và SHA-256 thật. Build public từ chối bất kỳ học liệu chưa đủ điều kiện nằm trong public tree, dù file đó không được liệt kê trong catalog.
+
+## Quyền và Git
+
+Khi chưa có xác nhận của chủ sở hữu: `license: null`, `rightsStatus: pending-owner-confirmation`, `releaseEligible: false`. Không suy diễn quyền từ yêu cầu biên soạn hoặc AI review. Không tự chọn CC0, CC-BY hoặc giấy phép khác. Chỉ đưa học liệu đã xác nhận quyền/license và đã review vào public tree.
+
+**Không push draft, catalog nội bộ, script tác giả chứa nội dung, hoặc báo cáo biên tập có trích nội dung lên GitHub Public.** Thư mục `drafts` trong một repository public vẫn public. Nội dung local có thể được commit để bảo toàn công việc, nhưng commit đó và mọi descendant phải được giữ local cho đến khi có quy trình phát hành hợp lệ. Xóa file ở commit sau không xóa nội dung trong lịch sử trước đó.
+
+`node scripts/check-public-push.mjs --range origin/main..HEAD` kiểm tra từng commit outbound. Có thể cài hook local:
+
+```sh
+printf '#!/bin/sh\nexec node scripts/check-public-push.mjs "$@"\n' > .git/hooks/pre-push
+chmod +x .git/hooks/pre-push
+```
+
+Hook chặn drafts, scripts/authoring, reports/editorial và file public chưa có quyền. Không dùng `--no-verify`. Không cherry-pick commit dữ liệu lên nhánh public. Đẩy commit công cụ trước khi commit dữ liệu local, hoặc dùng nhánh sạch chỉ chứa công cụ. Các draft đã tồn tại trong upstream trước phiên này không được xem là bằng chứng đã xác nhận quyền.

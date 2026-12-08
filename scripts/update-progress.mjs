@@ -1,0 +1,21 @@
+import fs from 'node:fs';
+import path from 'node:path';
+import {repo,levels,loadItems,hash,releaseAllowed,walk} from './lib/content.mjs';
+import {validateAll} from './validate-content.mjs';
+const all=loadItems(), items=all.filter(i=>/^ext-/.test(i.x.lessonId??i.x.deckId));
+const report=validateAll(all);
+const failed=new Set(report.errors.map(e=>e.file));
+const reviews=walk(path.join(repo,'reports/editorial')).flatMap(file=>JSON.parse(fs.readFileSync(file)).items??[]);
+const reviewed=i=>reviews.some(r=>r.id===(i.x.lessonId??i.x.deckId)&&r.sha256===hash(i.bytes)&&r.status==='passed'&&r.independent===true);
+const count=arr=>({lessons:arr.filter(i=>i.kind==='lesson').length,decks:arr.filter(i=>i.kind==='deck').length,entries:arr.filter(i=>i.kind==='deck').reduce((s,i)=>s+i.x.entries.length,0)});
+const made=count(items),passed=count(items.filter(i=>!failed.has(i.relative)));
+const target={lessons:1000,decks:500}, priority={lessons:100,decks:100};
+const perLevel=Object.fromEntries(levels.map(level=>{
+ const part=items.filter(i=>i.x.level===level);
+ const next=kind=>{const ids=new Set(part.map(i=>i.x.lessonId??i.x.deckId));let n=1;while(ids.has(`ext-${level.toLowerCase()}-${kind}${String(n).padStart(3,'0')}`))n++;return `ext-${level.toLowerCase()}-${kind}${String(n).padStart(3,'0')}`;};
+ return [level,{...count(part),independentlyReviewed:count(part.filter(reviewed)),nextLessonId:next('r'),nextDeckId:next('d')}];
+}));
+const progress={schemaVersion:1,updatedAt:new Date().toISOString(),timezone:'Asia/Ho_Chi_Minh',target,priorityMilestone:priority,authored:made,structurallyValid:passed,independentlyReviewed:count(items.filter(reviewed)),publicEligible:count(items.filter(i=>releaseAllowed(i.x))),remaining:{lessons:target.lessons-made.lessons,decks:target.decks-made.decks},priorityRemaining:{lessons:Math.max(0,priority.lessons-made.lessons),decks:Math.max(0,priority.decks-made.decks)},preexistingDrafts:all.length-items.length,perLevel,validationErrors:report.errors,publication:{status:'local-only-unconfirmed-rights',pushContent:false,reason:'No owner-confirmed distribution terms. Drafts, internal catalog, editorial reports and authoring sources must remain local.'},resume:['Read docs/CONTENT_WORKFLOW.md and reports/progress.json. Inspect git status/log before making changes.','Keep original app packs read-only. Assign non-overlapping level/ID ranges; inspect next IDs and active authoring scripts.','Finish priorityMilestone before expanding toward target. Independent review must match current file SHA-256.','Run npm test, npm run validate, npm run build:internal and both catalog --check commands.','Never push private learning material or a commit descended from private material to a public remote.']};
+fs.mkdirSync(path.join(repo,'reports'),{recursive:true});
+fs.writeFileSync(path.join(repo,'reports/progress.json'),JSON.stringify(progress,null,2)+'\n');
+console.log(JSON.stringify({authored:made,independentlyReviewed:progress.independentlyReviewed,remaining:progress.remaining,errors:report.errors.length},null,2));
