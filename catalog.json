@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "catalogVersion": "0.1.0",
+  "resources": [
+    {
+      "kind": "learning-content",
+      "targetLanguage": "en",
+      "explanationLanguage": "vi",
+      "path": "learning-content/en-vi/catalog.json"
+    }
+  ]
+}
