@@ -25,6 +25,7 @@ npm run build:internal
 node scripts/build-catalog.mjs --internal --check
 npm run build
 node scripts/build-catalog.mjs --check
+node scripts/check-legacy.mjs --source /path/to/original/packs
 ```
 
 `validate` kiểm tra JSON schema, ID/namespace, tên file, level directory, UTF-16/surrogate pairs, coverage, trường bản dịch không rỗng/không sao chép câu tiếng Anh, đáp án hợp lệ, từ trong câu nguồn, số mục và trùng lặp. Tiếng Việt hợp lệ có thể không có dấu thanh (ví dụ “cam”), nên script không phán đoán ngôn ngữ chỉ từ dấu. So sánh 5-word shingles cho bài; so sánh tập từ cho deck; so sánh cặp từ/ví dụ với kho cũ và kho mới. Đây là bộ phát hiện trùng gần bằng từ ngữ, không phát hiện chắc chắn mọi diễn đạt lại hay thay tên nhân vật. Review AI chịu trách nhiệm ngữ nghĩa bản dịch, đáp án, CEFR và đa dạng nội dung. Không gọi script-check là xác minh ngữ nghĩa.
@@ -44,4 +45,4 @@ printf '#!/bin/sh\nexec node scripts/check-public-push.mjs "$@"\n' > .git/hooks/
 chmod +x .git/hooks/pre-push
 ```
 
-Hook chặn drafts, scripts/authoring, reports/editorial và file public chưa có quyền. Không dùng `--no-verify`. Không cherry-pick commit dữ liệu lên nhánh public. Đẩy commit công cụ trước khi commit dữ liệu local, hoặc dùng nhánh sạch chỉ chứa công cụ. Các draft đã tồn tại trong upstream trước phiên này không được xem là bằng chứng đã xác nhận quyền.
+Hook chặn drafts, scripts/authoring, reports và file public chưa có quyền. Report kiểm tra có thể chứa trích đoạn lỗi nên cũng chỉ lưu local. Không dùng `--no-verify`. Không cherry-pick commit dữ liệu lên nhánh public. Đẩy commit công cụ trước khi commit dữ liệu local, hoặc dùng nhánh sạch chỉ chứa công cụ. Các draft đã tồn tại trong upstream trước phiên này không được xem là bằng chứng đã xác nhận quyền.

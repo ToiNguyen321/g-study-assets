@@ -6,7 +6,7 @@ import {repo,assert,releaseAllowed,validateItem} from './lib/content.mjs';
 export function checkChangedPath(file,readBlob) {
   assert(!file.startsWith('drafts/'), `Unreleased draft forbidden in public history: ${file}`);
   assert(!file.startsWith('scripts/authoring/'), `Authoring sources may embed unapproved content: ${file}`);
-  assert(!file.startsWith('reports/editorial/'), `Private editorial report forbidden in public history: ${file}`);
+  assert(!file.startsWith('reports/'), `Private validation/editorial report forbidden in public history: ${file}`);
   if (/^learning-content\/en-vi\/(lessons|decks)\//.test(file)) {
     const x=JSON.parse(readBlob());
     assert(releaseAllowed(x), `Unapproved public content: ${file}`);

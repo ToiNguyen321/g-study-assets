@@ -60,3 +60,18 @@ test('public push guard rejects drafts and embedded authoring data',async()=>{
  assert.throws(()=>checkChangedPath('learning-content/en-vi/lessons/a1/test.json',()=>JSON.stringify(seed)),/Unapproved public/);
  checkChangedPath('scripts/validate-content.mjs',()=> '');
 });
+
+test('deck requires 20 complete entries with distinct IDs and terms',()=>{
+ const d={deckId:'test-deck',version:1,level:'B1',title:'Test fixture',topicIds:['test'],tier:'full',provenance:structuredClone(seed.provenance),entries:Array.from({length:20},(_,i)=>({entryId:`test-deck-${i}`,surfaceForm:`sample${i}`,type:'word',partOfSpeech:'noun',meaning:'mục thử nghiệm',example:`Use sample${i}.`,exampleTranslation:`Dùng mục thử nghiệm số ${i}.`}))};
+ validateItem(d,'deck');
+ const missing=structuredClone(d);missing.entries.pop();assert.throws(()=>validateItem(missing,'deck'),/too few/);
+ const duplicate=structuredClone(d);duplicate.entries[1].entryId=duplicate.entries[0].entryId;assert.throws(()=>validateItem(duplicate,'deck'),/Duplicate entry/);
+ const noPOS=structuredClone(d);delete noPOS.entries[0].partOfSpeech;assert.throws(()=>validateItem(noPOS,'deck'),/missing partOfSpeech/);
+});
+
+test('word links use token boundaries and accept common suffixes',async()=>{
+ const {containsTerm}=await import('../lib/content.mjs');
+ assert.equal(containsTerm('The part is broken.','art'),false);
+ assert.equal(containsTerm('They reheated the soup.','reheat'),true);
+ assert.equal(containsTerm('She prefers landscapes.','landscape'),true);
+});

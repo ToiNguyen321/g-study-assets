@@ -8,6 +8,10 @@ export const levels = ['A1', 'A2', 'B1', 'B2', 'C1'];
 export const normalize = s => s.normalize('NFKC').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 export const hash = b => createHash('sha256').update(b).digest('hex');
 export const wordCount = s => s.trim().split(/\s+/u).length;
+export function containsTerm(text, term) {
+  const escaped = normalize(term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+  return new RegExp(`(?:^| )${escaped}(?:s|es|d|ed|ing)?(?= |$)`, 'u').test(normalize(text));
+}
 export function assert(ok, message) { if (!ok) throw new Error(message); }
 export function walk(dir) {
   if (!fs.existsSync(dir)) return [];
@@ -71,7 +75,7 @@ export function validateItem(x, kind) {
   for (const w of words) {
     vietnamese(w.meaning, 'meaning'); vietnamese(w.exampleTranslation, 'exampleTranslation');
     assert(normalize(w.exampleTranslation) !== normalize(w.example), 'Example translation copied from English');
-    assert(normalize(w.example).includes(normalize(w.surfaceForm)), `Term absent from example: ${w.surfaceForm}`);
+    assert(containsTerm(w.example,w.surfaceForm), `Term absent from example: ${w.surfaceForm}`);
     if (w.phonetic != null) assert(w.phoneticLocale === 'en-US' && /^\/.+\/$/u.test(w.phonetic), 'Invalid US IPA');
   }
   if (kind === 'deck') {
@@ -97,7 +101,7 @@ export function validateItem(x, kind) {
   assert(!x.sourceText.slice(end).trim(), 'Uncovered source tail');
   for (const w of words) {
     const s = x.segments.find(s => s.segmentId === w.sourceSegmentId);
-    assert(s && normalize(s.text).includes(normalize(w.surfaceForm)), `Word not in linked segment: ${w.surfaceForm}`);
+    assert(s && containsTerm(s.text,w.surfaceForm), `Word not in linked segment: ${w.surfaceForm}`);
   }
   unique(x.quiz.map(q => q.itemId), 'quiz IDs');
   const optionIds = [];
