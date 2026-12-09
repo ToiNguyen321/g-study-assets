@@ -90,6 +90,13 @@ test('word links use token boundaries and accept common suffixes',async()=>{
  assert.equal(containsTerm('The part is broken.','art'),false);
  assert.equal(containsTerm('They reheated the soup.','reheat'),true);
  assert.equal(containsTerm('She prefers landscapes.','landscape'),true);
+ assert.equal(containsTerm('He shrugged, then spoke.','shrug'),true);
+ assert.equal(containsTerm('We are shredding paper.','shred'),true);
+ assert.equal(containsTerm('She pitted the cherries.','pit'),true);
+ assert.equal(containsTerm('The club studied the map.','study'),true);
+ assert.equal(containsTerm('He is making a model.','make'),true);
+ assert.equal(containsTerm('The shredder stopped.','shred'),false);
+ assert.equal(containsTerm('The pitfall was obvious.','pit'),false);
 });
 
 test('catalog integration catches changed bytes and rejects an unapproved public file',async()=>{

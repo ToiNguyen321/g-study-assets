@@ -9,8 +9,21 @@ export const normalize = s => s.normalize('NFKC').toLowerCase().replace(/[^\p{L}
 export const hash = b => createHash('sha256').update(b).digest('hex');
 export const wordCount = s => s.trim().split(/\s+/u).length;
 export function containsTerm(text, term) {
-  const escaped = normalize(term).replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
-  return new RegExp(`(?:^| )${escaped}(?:s|es|d|ed|ing)?(?= |$)`, 'u').test(normalize(text));
+  const base = normalize(term);
+  const forms = new Set([base, ...['s','es','d','ed','ing'].map(s => base + s)]);
+  // Recognize common spelling changes for links, without claiming to validate
+  // English morphology or contextual grammar (those require editorial review).
+  if (/[^aeiou]y$/.test(base)) {
+    forms.add(base.slice(0,-1) + 'ies');
+    forms.add(base.slice(0,-1) + 'ied');
+  }
+  if (/[^e]e$/.test(base)) forms.add(base.slice(0,-1) + 'ing');
+  if (/[aeiou][bdgmnprt]$/.test(base)) {
+    forms.add(base + base.at(-1) + 'ed');
+    forms.add(base + base.at(-1) + 'ing');
+  }
+  const alternatives = [...forms].map(s => s.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join('|');
+  return new RegExp(`(?:^| )(?:${alternatives})(?= |$)`, 'u').test(normalize(text));
 }
 export function assert(ok, message) { if (!ok) throw new Error(message); }
 export function walk(dir) {
