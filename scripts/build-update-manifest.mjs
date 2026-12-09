@@ -7,15 +7,62 @@ import {generateDailyContent} from './build-daily-content.mjs';
 import {generatePublicPacks} from './build-learning-packs.mjs';
 const root=fileURLToPath(new URL('../',import.meta.url));
 const read=p=>fs.readFileSync(path.join(root,p));
+
+/** Match the app consumer's platform allowlist before publishing a Store destination. */
+function storeUrl(value,platform){
+  if(value===null||value===undefined)return value;
+  assert(typeof value==='string'&&value.length<=500&&!/\s/.test(value),'Invalid Store URL');
+  const allowed=platform==='android'
+    ? /^https:\/\/play\.google\.com\/store\/apps\/details\?id=com\.danik\.gstudy\.en(?:&(?:hl|gl)=[a-zA-Z_-]+)*$/.test(value)
+    : /^https:\/\/apps\.apple\.com\/(?:[a-z]{2}\/)?app\/(?:[a-zA-Z0-9_-]+\/)?id[1-9][0-9]*$/.test(value);
+  assert(allowed,'Invalid Store URL for '+platform);
+  return value;
+}
+
+function appVersion(value){
+  assert(typeof value==='string'&&value.length<=40&&/^\d+\.\d+(?:\.\d+)?$/.test(value)&&value.split('.').every(part=>Number.isSafeInteger(Number(part))),'Invalid app version');
+  return value;
+}
+function versionAfter(a,b){
+  const left=a.split('.').map(Number),right=b.split('.').map(Number);
+  for(let i=0;i<3;i++){const difference=(left[i]??0)-(right[i]??0);if(difference)return difference>0;}
+  return false;
+}
+/** Null version/build are editorial placeholders, never an advertised app release. */
+function appRelease(value,platform){
+  if(value===null)return null;
+  assert(value&&typeof value==='object'&&!Array.isArray(value),'Invalid app release');
+  const url=storeUrl(value.storeUrl,platform);
+  assert(value.forceUpdate===undefined||typeof value.forceUpdate==='boolean','Invalid forceUpdate');
+  const hasMinimum=value.minSupportedVersion!==undefined||value.minSupportedBuild!==undefined;
+  const emptyMinimum=value.minSupportedVersion===null&&value.minSupportedBuild===null;
+  if(value.latestVersion===null&&value.latestBuild===null){
+    assert(value.forceUpdate!==true,'Unpublished app cannot require an update');
+    assert(!hasMinimum||emptyMinimum,'Unpublished app cannot declare a minimum release');
+    return null;
+  }
+  appVersion(value.latestVersion);
+  assert(Number.isSafeInteger(value.latestBuild)&&value.latestBuild>0,'Invalid app build');
+  assert(value.forceUpdate!==true||url,'Mandatory update needs a valid Store URL');
+  let minimum={};
+  if(hasMinimum){
+    if(emptyMinimum)minimum={minSupportedVersion:null,minSupportedBuild:null};
+    else{
+      const version=appVersion(value.minSupportedVersion),build=value.minSupportedBuild;
+      assert(Number.isSafeInteger(build)&&build>0&&build<=value.latestBuild,'Invalid minimum supported build');
+      assert(!versionAfter(version,value.latestVersion),'Minimum version exceeds latest');
+      minimum={minSupportedVersion:version,minSupportedBuild:build};
+    }
+  }
+  assert(value.forceUpdate!==true||(hasMinimum&&!emptyMinimum),'Mandatory update needs an explicit minimum supported release');
+  return {latestVersion:value.latestVersion,latestBuild:value.latestBuild,...(url===undefined?{}:{storeUrl:url}),...(value.forceUpdate===undefined?{}:{forceUpdate:value.forceUpdate}),...minimum};
+}
+
 export function build(config,bytes,previous=null,packs=[],dailyContent=undefined){
   assert.equal(config.schemaVersion,1);
 
   assert.deepEqual(Object.keys(config.app).sort(),['android','ios']);
-  for(const a of Object.values(config.app)){
-    if(a===null)continue;
-    assert(/^\d+\.\d+\.\d+$/.test(a.latestVersion));
-    assert(Number.isSafeInteger(a.latestBuild)&&a.latestBuild>0);
-  }
+  const app={ios:appRelease(config.app.ios,'ios'),android:appRelease(config.app.android,'android')};
   assert(Array.isArray(config.announcements)&&config.announcements.length<=100);
   const ids=new Set();
   for(const a of config.announcements){
@@ -35,7 +82,7 @@ export function build(config,bytes,previous=null,packs=[],dailyContent=undefined
   assert(!c.internalOnly&&c.releaseEligible!==false);
   assert(/^\d+\.\d+\.\d+$/.test(c.catalogVersion));
   assert(Array.isArray(c.lessons)&&Array.isArray(c.decks));
-  const result={schemaVersion:1,revision:previous?.revision??1,app:config.app,learningContent:{path:'learning-content/en-vi/catalog.json',catalogVersion:c.catalogVersion,byteLength:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex'),lessonCount:c.lessons.length,deckCount:c.decks.length},announcements:config.announcements};
+  const result={schemaVersion:1,revision:previous?.revision??1,app,learningContent:{path:'learning-content/en-vi/catalog.json',catalogVersion:c.catalogVersion,byteLength:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex'),lessonCount:c.lessons.length,deckCount:c.decks.length},announcements:config.announcements};
   if(packs.length)result.learningContent.packs=packs;
   if(dailyContent)result.dailyContent=dailyContent;
   if(previous){

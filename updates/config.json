@@ -1,8 +1,22 @@
 {
   "schemaVersion": 1,
   "app": {
-    "ios": null,
-    "android": null
+    "ios": {
+      "latestVersion": null,
+      "latestBuild": null,
+      "storeUrl": null,
+      "forceUpdate": false,
+      "minSupportedVersion": null,
+      "minSupportedBuild": null
+    },
+    "android": {
+      "latestVersion": null,
+      "latestBuild": null,
+      "storeUrl": null,
+      "forceUpdate": false,
+      "minSupportedVersion": null,
+      "minSupportedBuild": null
+    }
   },
   "announcements": []
 }
