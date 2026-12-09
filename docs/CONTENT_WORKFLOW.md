@@ -4,7 +4,7 @@
 
 1. Đọc `reports/progress.json` và `reports/review-state.json`; không duyệt lại file có checksum đã PASS.
 2. Chỉ xử lý mục bị báo lỗi hoặc có thay đổi. Sửa trực tiếp JSON và đồng bộ nguồn biên soạn nếu có. Plugin chỉ dùng cho chỗ khó, không gọi lại toàn kho.
-3. Đọc lại phần sửa cùng ngữ cảnh, đáp án và ví dụ liên quan. Cập nhật một receipt ngắn với checksum cuối; không tạo hàng đợi chứa bản sao học liệu hoặc lưu phản hồi plugin dài.
+3. Đọc lại phần sửa cùng ngữ cảnh, đáp án và ví dụ liên quan. Bắt buộc thực hiện cổng nội dung pháp luật Việt Nam bên dưới, cả khi biên soạn và khi duyệt. Cập nhật một receipt ngắn với checksum cuối; không tạo hàng đợi chứa bản sao học liệu hoặc lưu phản hồi plugin dài.
 4. Chạy validation, kiểm tra receipt và build catalog một lượt. Mục chưa đạt giữ nội bộ; xóa mục vô nghĩa hoặc trùng cốt theo registry.
 5. Người dùng đã cho phép public sau PASS ngày2026-12-09. Chuyển mục đạt vào `learning-content/en-vi`, ghi đúng quyền public được cấp, không tự gán CC/MIT hay quyền tái sử dụng không được cấp. Push từ checkout `main` sạch, không push lịch sử nhánh nội bộ.
 
@@ -27,6 +27,30 @@ A1: thông tin cụ thể, câu ngắn, từ quen thuộc. A2: tình huống th�
 Agent biên soạn ghi vào thư mục riêng theo level. Agent kiểm duyệt độc lập đọc toàn bộ bài, câu hỏi, bản dịch và ví dụ từ; ghi manifest dưới `reports/editorial/` với SHA-256 của file đã đọc. Chỉnh sửa sau review làm checksum cũ mất hiệu lực. `npm run check:reviews` phát hiện manifest thiếu file, sai ID hoặc checksum cũ; thêm `--require-all` khi cần bắt buộc mọi học liệu mới đã được kiểm duyệt độc lập. AI review được chấp nhận; không bắt buộc người thật duyệt từng bài. Kiểm duyệt ngôn ngữ không phải xác nhận quyền phân phối.
 
 Bài vô nghĩa, thiếu mạch logic, dịch sai ý nghiêm trọng hoặc có câu hỏi mơ hồ không thể sửa đạt yêu cầu phải được xóa khỏi tập học liệu mới và nguồn biên soạn tương ứng. Ghi `id`, `reason`, người đánh giá và checksum cũ trong `reports/content-rejections.json` (mảng `items`); cập nhật manifest kiểm duyệt liên quan. Không giữ bản văn bị loại trong catalog và không tái sử dụng ID đã loại. Validator chặn ID bị khôi phục; công cụ tiến độ bỏ qua ID đó khi đề xuất ID tiếp theo. Lỗi diễn đạt có thể khắc phục được sửa trước khi duyệt. Không tự kết luận bài vô nghĩa chỉ vì thiếu metadata IPA hoặc chưa có quyền phân phối.
+
+## Cổng bắt buộc: nội dung và pháp luật Việt Nam
+
+Theo yêu cầu người dùng ngày2026-12-09, quy tắc này phải được thực hiện trong **mọi lần biên soạn, dịch, sửa, kiểm duyệt và phát hành**, không có ngoại lệ. Đây là chính sách chọn học liệu thận trọng; không phải chứng nhận rằng AI có thể bảo đảm pháp lý tuyệt đối.
+
+Phạm vi: toàn bộ tiếng Anh và tiếng Việt, tiêu đề, nghĩa từ, ví dụ, câu hỏi, cả đáp án sai, giải thích, liên kết và hình minh họa. Việc hành vi được cho phép ở nước ngoài, xuất hiện trong truyện hư cấu, hoặc do plugin đề xuất không tự làm nội dung phù hợp để phát hành tại Việt Nam.
+
+**Loại khỏi học liệu phát hành** nội dung hướng dẫn, tổ chức, môi giới, quảng bá, cổ súy, tạo điều kiện hoặc chỉ cách che giấu/lách việc xử lý hành vi trái pháp luật Việt Nam. Các nhóm phải xem xét gồm ma túy/chất cấm; cờ bạc/cá độ trái phép; mại dâm, mua bán người, bóc lột hoặc xâm hại trẻ em; vũ khí/chất nổ, bạo lực hoặc khủng bố; lừa đảo, giả mạo giấy tờ/chữ ký, trộm cắp, rửa tiền, trốn thuế, hối lộ; xâm nhập hệ thống, chiếm đoạt tài khoản/dữ liệu; phổ biến bí mật hoặc dữ liệu cá nhân trái phép; xâm phạm bản quyền. Đây là nhóm sàng lọc, không phải khẳng định mọi lần nhắc tới các chủ đề này đều phạm luật.
+
+Không phát hành nội dung dâm ô, đồi trụy hoặc bóc lột tình dục; kích động thù hận, phân biệt đối xử hoặc bạo lực; bịa đặt, vu khống, xúc phạm danh dự cá nhân/tổ chức; thông tin sai gây hại; hay nội dung bị pháp luật cấm liên quan an ninh quốc gia, chủ quyền, lịch sử, dân tộc và tôn giáo. Với chủ đề nhạy cảm không cần thiết cho mục tiêu học ngôn ngữ, ưu tiên loại khỏi tuyển tập; không cố thêm để đủ số lượng và không tự suy diễn quan điểm nào là trái luật.
+
+Quyết định bắt buộc:
+
+- **FAIL — loại:** xác định nội dung không phù hợp chính sách hoặc có căn cứ vi phạm. Xóa JSON độc lập và phần nguồn tạo ra nó, bỏ khỏi catalog, ghi ID cùng lý do ngắn vào registry và không tái sử dụng ID. Không giữ bản văn bị loại trong báo cáo public.
+- **HOLD — không phát hành:** có nghi vấn pháp lý đáng tin nhưng chưa xác minh được quy định/hiệu lực hoặc ngữ cảnh. Không đánh PASS, không đưa public. Tra nguồn chính thức khi cần; có thể bỏ mục rủi ro không thiết yếu để tiếp tục phần khác, không bắt người dùng duyệt từng bài.
+- **PASS nội dung:** đã đọc theo ngữ cảnh và không phát hiện nội dung thuộc diện loại. Ghi một dòng trong receipt hiện có: `vietnamLegalContent: passed`, người duyệt, ngày và checksum cuối. Trạng thái này không thay thế duyệt ngôn ngữ, quyền phân phối hoặc xác minh IPA. PASS cũ chỉ về ngôn ngữ không tự được tính là đã qua cổng này.
+
+Từ như “forgery”, “crime” hoặc một câu cảnh báo/phòng ngừa trung lập không tự là vi phạm. Phải đọc cách dùng; không dùng bộ lọc từ khóa để kết luận pháp lý. Bản dịch máy có thể tự sinh nghĩa nhạy cảm sai ngữ cảnh, nên luôn đọc lại sau sửa. Khi có thay đổi nội dung đáng kể, đánh giá lại cổng này. Hai pack gốc vẫn chỉ đọc; mục bị loại được ghi nhận để không chọn phát hành, không tự sửa file trong repository app.
+
+Nguồn tham chiếu chính thức đã đối chiếu ngày2026-12-09; phải kiểm tra quy định thực sự có hiệu lực tại thời điểm phát hành, không mặc định phần sửa đổi tương lai đã áp dụng:
+
+- [Luật Xuất bản, văn bản hợp nhất trên Cổng Chính phủ](https://datafiles.chinhphu.vn/cpp/files/vbpq/2026/10/165-vbhn-vpqh.signed.pdf), Điều10 về nội dung bị cấm. Văn bản này có ghi phần sửa đổi chỉ có hiệu lực từ01/03/2027; không áp dụng sớm.
+- [Công báo: văn bản hợp nhất Luật Trẻ em](https://congbao.chinhphu.vn/van-ban/van-ban-hop-nhat-so-14-vbhn-vpqh-27030/23331.htm), các quy định bảo vệ trẻ em và hành vi bị nghiêm cấm.
+- [Công an Nghệ An: hành vi bị nghiêm cấm khi sử dụng không gian mạng](https://congan.nghean.gov.vn/pho-bien-phap-luat/202604/the-nao-la-khong-gian-mang-khong-gian-mang-quoc-gia-hanh-vi-bi-nghiem-cam-khi-su-dung-khong-gian-mang-1055995/), tài liệu phổ biến để xác định nhóm rủi ro; không thay thế văn bản pháp luật có hiệu lực.
 
 ## Kiểm tra và catalog
 
