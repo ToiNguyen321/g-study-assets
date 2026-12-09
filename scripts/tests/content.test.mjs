@@ -28,6 +28,16 @@ test('incorrect word links and IPA locale fail',()=>{
  broken(x=>x.suggestedWords[0].sourceSegmentId='missing',/linked segment/);
  broken(x=>{x.suggestedWords[0].phonetic='/x/';x.suggestedWords[0].phoneticLocale='en-GB';},/constant|IPA/);
 });
+test('IPA requires traceable American pronunciation verification',()=>{
+ const x=copy(), w=x.suggestedWords[0];
+ w.phonetic='/test/';w.phoneticLocale='en-US';
+ assert.throws(()=>validateItem(x,'lesson'),/verification evidence/);
+ w.phoneticVerification={sourceName:'Test-only source',sourceUrl:'https://example.org/pronunciation',verifiedAt:'2026-12-09',verifiedBy:'Test fixture',locale:'en-US'};
+ validateItem(x,'lesson');
+ w.phoneticVerification.locale='en-GB';assert.throws(()=>validateItem(x,'lesson'),/American English/);
+ w.phoneticVerification.locale='en-US';w.phoneticVerification.sourceUrl='file:///tmp/source';
+ assert.throws(()=>validateItem(x,'lesson'),/HTTPS/);
+});
 test('unconfirmed rights never become public',()=>{
  assert.equal(releaseAllowed(seed),false);
  broken(x=>x.provenance.releaseEligible=true,/Release asserted/);

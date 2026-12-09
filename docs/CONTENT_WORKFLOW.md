@@ -6,6 +6,8 @@
 
 Bài đọc: sourceText, một segment/câu và bản dịch VI, 5–10 từ trọng tâm, 3 câu hỏi/4 lựa chọn, khóa đáp án và giải thích VI. Deck: đúng 20 mục, từ loại, nghĩa, ví dụ EN/VI. IPA là trường tùy chọn; chỉ điền sau khi đối chiếu nguồn phát âm en-US, ghi nguồn trong review. Không tạo IPA từ phỏng đoán. Không tái chế nguyên ví dụ; từ có thể tái xuất hiện trong ngữ cảnh học khác nhưng không được tạo nguyên bộ trùng.
 
+Mục có `phonetic` phải kèm `phoneticLocale: "en-US"` và `phoneticVerification` gồm `sourceName`, `sourceUrl` (HTTPS), `verifiedAt` (YYYY-MM-DD), `verifiedBy`, `locale: "en-US"`. Đây là metadata bổ sung, không thay đổi các trường app hiện dùng. Validator kiểm tra hồ sơ có thể truy vết; người kiểm duyệt AI vẫn phải đọc nguồn và đối chiếu đúng từ, nghĩa, biến thể Mỹ. URL tồn tại trong dữ liệu không tự chứng minh IPA đúng hay cấp quyền phân phối.
+
 ID mới: `ext-{a1|a2|b1|b2|c1}-{r|d}NNN`, file `{id}-v{version}.json`. Không đổi ID sau khi người dùng có tiến độ. Không ghi đè version đã phát hành. Offset tính theo UTF-16 code units, trùng `String.prototype.slice` trong JavaScript. `wordCount` dùng số cụm phân cách bằng whitespace, giống pack gốc. Nội dung tiếng Anh Mỹ.
 
 ## Biên tập

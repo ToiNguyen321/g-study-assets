@@ -76,7 +76,18 @@ export function validateItem(x, kind) {
     vietnamese(w.meaning, 'meaning'); vietnamese(w.exampleTranslation, 'exampleTranslation');
     assert(normalize(w.exampleTranslation) !== normalize(w.example), 'Example translation copied from English');
     assert(containsTerm(w.example,w.surfaceForm), `Term absent from example: ${w.surfaceForm}`);
-    if (w.phonetic != null) assert(w.phoneticLocale === 'en-US' && /^\/.+\/$/u.test(w.phonetic), 'Invalid US IPA');
+    if (w.phonetic != null) {
+      assert(w.phoneticLocale === 'en-US' && /^\/.+\/$/u.test(w.phonetic), 'Invalid US IPA');
+      const evidence = w.phoneticVerification;
+      assert(evidence && typeof evidence === 'object', 'IPA requires verification evidence');
+      assert(typeof evidence.sourceName === 'string' && evidence.sourceName.trim(), 'IPA source name missing');
+      let source;
+      try { source = new URL(evidence.sourceUrl); } catch { /* Rejected below. */ }
+      assert(source?.protocol === 'https:' && !!source.hostname, 'IPA source URL must be HTTPS');
+      assert(/^\d{4}-\d{2}-\d{2}$/.test(evidence.verifiedAt ?? ''), 'IPA verification date missing');
+      assert(typeof evidence.verifiedBy === 'string' && evidence.verifiedBy.trim(), 'IPA verifier missing');
+      assert(evidence.locale === 'en-US', 'IPA evidence must verify American English');
+    }
   }
   if (kind === 'deck') {
     unique(x.entries.map(e => e.entryId), 'entry IDs');
