@@ -10,7 +10,18 @@ export function similarity(a,b) {
   const right = new Set(b); const overlap = a.filter(v => right.has(v)).length;
   return overlap / (a.length + b.length - overlap || 1);
 }
-export function validateAll(items = loadItems()) {
+export function retiredContentIds() {
+  const file=path.join(repo,'reports/content-rejections.json');
+  if(!fs.existsSync(file)) return new Set();
+  const record=JSON.parse(fs.readFileSync(file));
+  assert(Array.isArray(record.items),'Invalid content rejection registry');
+  for(const item of record.items) {
+    assert(typeof item.id==='string' && item.id.startsWith('ext-'),'Retired item must have an expansion ID');
+    assert(typeof item.reason==='string' && item.reason.trim(),'Retired item must have a rejection reason');
+  }
+  return new Set(record.items.map(item=>item.id));
+}
+export function validateAll(items = loadItems(), retired = retiredContentIds()) {
   const errors = [], warnings = [], counts = Object.fromEntries(levels.map(l => [l,{lessons:0,decks:0,entries:0}]));
   const baseline = JSON.parse(fs.readFileSync(path.join(repo,'schemas/legacy-inventory.json')));
   const ids = new Set([...baseline.lessons,...baseline.decks].map(x => x.id));
@@ -22,6 +33,7 @@ export function validateAll(items = loadItems()) {
   for (const item of items) {
     const {x,kind,relative} = item, id = x[kind === 'lesson'?'lessonId':'deckId'];
     try {
+      assert(!retired.has(id),`Rejected content ID must not be restored or reused: ${id}`);
       validateItem(x,kind);
       assert(!ids.has(id), `ID conflicts with existing inventory: ${id}`); ids.add(id);
       assert(path.basename(item.file) === `${id}-v${x.version}.json`, 'Filename must match ID/version');

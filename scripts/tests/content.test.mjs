@@ -54,6 +54,12 @@ test('global IDs and near-duplicate text are checked',()=>{
  assert.match(validateAll([item,duplicate]).errors[0].message,/Duplicate text/);
  assert.equal(similarity(['a','b'],['a','b']),1);
 });
+test('semantically rejected IDs cannot return to a catalog build',()=>{
+ const x=copy();
+ const item={file:path.join(repo,'drafts/learning-content/en-vi/lessons/a1/a1-07-v1.json'),relative:'test',kind:'lesson',x};
+ const report=validateAll([item],new Set([x.lessonId]));
+ assert.match(report.errors[0].message,/Rejected content ID/);
+});
 test('schema integer and keyword failures are explicit',()=>{
  assert.throws(()=>schemaCheck(1.5,{type:'integer'}),/expected/);
  assert.throws(()=>schemaCheck({}, {unexpectedKeyword:true}),/Unsupported/);

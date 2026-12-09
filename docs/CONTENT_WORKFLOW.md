@@ -16,6 +16,8 @@ A1: thông tin cụ thể, câu ngắn, từ quen thuộc. A2: tình huống th�
 
 Agent biên soạn ghi vào thư mục riêng theo level. Agent kiểm duyệt độc lập đọc toàn bộ bài, câu hỏi, bản dịch và ví dụ từ; ghi manifest dưới `reports/editorial/` với SHA-256 của file đã đọc. Chỉnh sửa sau review làm checksum cũ mất hiệu lực. `npm run check:reviews` phát hiện manifest thiếu file, sai ID hoặc checksum cũ; thêm `--require-all` khi cần bắt buộc mọi học liệu mới đã được kiểm duyệt độc lập. AI review được chấp nhận; không bắt buộc người thật duyệt từng bài. Kiểm duyệt ngôn ngữ không phải xác nhận quyền phân phối.
 
+Bài vô nghĩa, thiếu mạch logic, dịch sai ý nghiêm trọng hoặc có câu hỏi mơ hồ không thể sửa đạt yêu cầu phải được xóa khỏi tập học liệu mới và nguồn biên soạn tương ứng. Ghi `id`, `reason`, người đánh giá và checksum cũ trong `reports/content-rejections.json` (mảng `items`); cập nhật manifest kiểm duyệt liên quan. Không giữ bản văn bị loại trong catalog và không tái sử dụng ID đã loại. Validator chặn ID bị khôi phục; công cụ tiến độ bỏ qua ID đó khi đề xuất ID tiếp theo. Lỗi diễn đạt có thể khắc phục được sửa trước khi duyệt. Không tự kết luận bài vô nghĩa chỉ vì thiếu metadata IPA hoặc chưa có quyền phân phối.
+
 ## Kiểm tra và catalog
 
 Chạy từ bất kỳ working directory (Node 22+, không dependency ngoài):
@@ -29,7 +31,10 @@ node scripts/build-catalog.mjs --internal --check
 npm run build
 node scripts/build-catalog.mjs --check
 node scripts/check-legacy.mjs --source /path/to/original/packs
+node scripts/audit-legacy.mjs --source /path/to/original/packs --report
 ```
+
+`audit-legacy` chỉ đọc hai pack gốc, đối chiếu SHA-256, kiểm tra ID và data contract. Báo cáo tách kết quả đầy đủ khỏi phép kiểm tra cấu trúc trên bản sao trong bộ nhớ đã bỏ IPA để tìm lỗi bị che bởi lỗi bằng chứng phát âm đầu tiên. Phép chẩn đoán này không sửa nguồn và không xác nhận IPA đúng. Kết quả đọc ngôn ngữ của AI được lưu riêng trong các báo cáo `reports/legacy-review-*.json`.
 
 `validate` kiểm tra JSON schema, ID/namespace, tên file, level directory, UTF-16/surrogate pairs, coverage, trường bản dịch không rỗng/không sao chép câu tiếng Anh, đáp án hợp lệ, từ trong câu nguồn, số mục và trùng lặp. Tiếng Việt hợp lệ có thể không có dấu thanh (ví dụ “cam”), nên script không phán đoán ngôn ngữ chỉ từ dấu. So sánh 5-word shingles cho bài; so sánh tập từ cho deck; so sánh cặp từ/ví dụ với kho cũ và kho mới. Đây là bộ phát hiện trùng gần bằng từ ngữ, không phát hiện chắc chắn mọi diễn đạt lại hay thay tên nhân vật. Review AI chịu trách nhiệm ngữ nghĩa bản dịch, đáp án, CEFR và đa dạng nội dung. Không gọi script-check là xác minh ngữ nghĩa.
 
