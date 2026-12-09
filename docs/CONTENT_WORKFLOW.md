@@ -108,7 +108,7 @@ CI kiểm tra nội dung/quyền, pack và manifest trước bước commit allo
 
 ## Daily English — T30.08
 
-`daily-content/en-vi/seed.json` hiện có 16 câu mẫu nguyên bản theo yêu cầu chủ dự án, không phải bộ 100 câu đã hiệu chuẩn. Không trích dẫn tác giả. Đã đọc EN/VI: chủ đề học/ngày thường trung tính, không phát hiện nội dung thuộc diện loại. Provenance ghi self-review; không nhận review độc lập hay release approval. Thay seed bằng dữ liệu chuẩn sau này; tăng version khi bytes thay đổi.
+`daily-content/en-vi/seed.json` hiện có 16 câu mẫu nguyên bản theo yêu cầu chủ dự án, không phải bộ 100 câu đã hiệu chuẩn. Không trích dẫn tác giả. Đã đọc độc lập đủ16cặp EN/VI ngày09/12/2026: chủ đề học/ngày thường trung tính, không phát hiện nội dung thuộc diện loại theo AGENTS.md. Root đã duyệt và xác nhận phát hành theo quyền người dùng cấp; provenance ghi approved. Mức CEFR là nhãn biên tập, chưa hiệu chuẩn. Thay seed bằng dữ liệu chuẩn sau này; tăng version khi bytes thay đổi.
 
 `build:updates` gọi `build-daily-content.mjs`: validate schema 1, enum/level/length, ID/date unique, ngày lịch thật, provenance/quyền/review/vietnamLegalContent trước sinh JSON deterministic. Cap 2 MiB/5000 câu/500 UTF-16 mỗi text. Artifact `daily-content/en-vi/v<version>-<sha256>.json` bất biến; không ghi đè version đã có, giữ artifact cũ. Không seed thì manifest cũ vẫn hợp lệ, không tạo descriptor giả. Optional `dailyContent` chứa schemaVersion/version/path/byteLength/sha256/itemCount; metadata chỉ trỏ file đã tồn tại. `check:updates`/`check:daily` không tạo file thiếu. CI chỉ commit allowlist pack đã validate. Không tự publish khi tạo local.
 

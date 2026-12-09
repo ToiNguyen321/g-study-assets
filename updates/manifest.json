@@ -92,5 +92,13 @@
       }
     ]
   },
-  "announcements": []
+  "announcements": [],
+  "dailyContent": {
+    "schemaVersion": 1,
+    "version": 1,
+    "path": "daily-content/en-vi/v1-50893346dad285ed519a0033e5e10ab4e9297ed74dfa30c4c554dd54aad56935.json",
+    "byteLength": 13585,
+    "sha256": "50893346dad285ed519a0033e5e10ab4e9297ed74dfa30c4c554dd54aad56935",
+    "itemCount": 16
+  }
 }
