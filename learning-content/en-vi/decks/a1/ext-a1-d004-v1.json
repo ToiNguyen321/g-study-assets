@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-a1-d004",
+  "version": 1,
+  "level": "A1",
+  "title": "Colors and Simple Shapes",
+  "topicIds": [
+    "description"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-a1-d004-e01",
+      "surfaceForm": "red",
+      "type": "word",
+      "meaning": "đỏ",
+      "partOfSpeech": "adjective",
+      "example": "Choose the red square on the screen.",
+      "exampleTranslation": "Hãy chọn hình vuông đỏ trên màn hình."
+    },
+    {
+      "entryId": "ext-a1-d004-e02",
+      "surfaceForm": "blue",
+      "type": "word",
+      "meaning": "xanh dương",
+      "partOfSpeech": "adjective",
+      "example": "The boat has a blue door.",
+      "exampleTranslation": "Chiếc thuyền có một cánh cửa xanh dương."
+    },
+    {
+      "entryId": "ext-a1-d004-e03",
+      "surfaceForm": "yellow",
+      "type": "word",
+      "meaning": "vàng",
+      "partOfSpeech": "adjective",
+      "example": "A yellow bus stops at the school.",
+      "exampleTranslation": "Một chiếc xe buýt vàng dừng ở trường."
+    },
+    {
+      "entryId": "ext-a1-d004-e04",
+      "surfaceForm": "green",
+      "type": "word",
+      "meaning": "xanh lá",
+      "partOfSpeech": "adjective",
+      "example": "My little brother likes green socks.",
+      "exampleTranslation": "Em trai tôi thích tất màu xanh lá."
+    },
+    {
+      "entryId": "ext-a1-d004-e05",
+      "surfaceForm": "orange",
+      "type": "word",
+      "meaning": "màu cam",
+      "partOfSpeech": "adjective",
+      "example": "She paints the roof orange.",
+      "exampleTranslation": "Cô ấy sơn mái nhà màu cam."
+    },
+    {
+      "entryId": "ext-a1-d004-e06",
+      "surfaceForm": "purple",
+      "type": "word",
+      "meaning": "tím",
+      "partOfSpeech": "adjective",
+      "example": "These purple flowers are for you.",
+      "exampleTranslation": "Những bông hoa tím này dành cho bạn."
+    },
+    {
+      "entryId": "ext-a1-d004-e07",
+      "surfaceForm": "pink",
+      "type": "word",
+      "meaning": "hồng",
+      "partOfSpeech": "adjective",
+      "example": "The pink cup is smaller than mine.",
+      "exampleTranslation": "Chiếc cốc hồng nhỏ hơn cốc của tôi."
+    },
+    {
+      "entryId": "ext-a1-d004-e08",
+      "surfaceForm": "brown",
+      "type": "word",
+      "meaning": "nâu",
+      "partOfSpeech": "adjective",
+      "example": "A brown horse stands by the fence.",
+      "exampleTranslation": "Một con ngựa nâu đứng cạnh hàng rào."
+    },
+    {
+      "entryId": "ext-a1-d004-e09",
+      "surfaceForm": "black",
+      "type": "word",
+      "meaning": "đen",
+      "partOfSpeech": "adjective",
+      "example": "Write your answer with a black pen.",
+      "exampleTranslation": "Hãy dùng bút mực đen viết câu trả lời."
+    },
+    {
+      "entryId": "ext-a1-d004-e10",
+      "surfaceForm": "white",
+      "type": "word",
+      "meaning": "trắng",
+      "partOfSpeech": "adjective",
+      "example": "Our cat has four white feet.",
+      "exampleTranslation": "Mèo nhà tôi có bốn bàn chân trắng."
+    },
+    {
+      "entryId": "ext-a1-d004-e11",
+      "surfaceForm": "gray",
+      "type": "word",
+      "meaning": "xám",
+      "partOfSpeech": "adjective",
+      "example": "The gray clouds bring rain.",
+      "exampleTranslation": "Những đám mây xám mang mưa đến."
+    },
+    {
+      "entryId": "ext-a1-d004-e12",
+      "surfaceForm": "circle",
+      "type": "word",
+      "meaning": "hình tròn",
+      "partOfSpeech": "noun",
+      "example": "Draw a circle around the right answer.",
+      "exampleTranslation": "Hãy khoanh tròn đáp án đúng."
+    },
+    {
+      "entryId": "ext-a1-d004-e13",
+      "surfaceForm": "square",
+      "type": "word",
+      "meaning": "hình vuông",
+      "partOfSpeech": "noun",
+      "example": "Cut the paper into a square.",
+      "exampleTranslation": "Hãy cắt giấy thành hình vuông."
+    },
+    {
+      "entryId": "ext-a1-d004-e14",
+      "surfaceForm": "triangle",
+      "type": "word",
+      "meaning": "hình tam giác",
+      "partOfSpeech": "noun",
+      "example": "The roof looks like a triangle.",
+      "exampleTranslation": "Mái nhà trông giống hình tam giác."
+    },
+    {
+      "entryId": "ext-a1-d004-e15",
+      "surfaceForm": "rectangle",
+      "type": "word",
+      "meaning": "hình chữ nhật",
+      "partOfSpeech": "noun",
+      "example": "This window is a long rectangle.",
+      "exampleTranslation": "Cửa sổ này là một hình chữ nhật dài."
+    },
+    {
+      "entryId": "ext-a1-d004-e16",
+      "surfaceForm": "star",
+      "type": "word",
+      "meaning": "hình ngôi sao",
+      "partOfSpeech": "noun",
+      "example": "Put a star beside your favorite word.",
+      "exampleTranslation": "Hãy vẽ ngôi sao cạnh từ bạn thích nhất."
+    },
+    {
+      "entryId": "ext-a1-d004-e17",
+      "surfaceForm": "round",
+      "type": "word",
+      "meaning": "tròn",
+      "partOfSpeech": "adjective",
+      "example": "We sit at a round table.",
+      "exampleTranslation": "Chúng tôi ngồi quanh một chiếc bàn tròn."
+    },
+    {
+      "entryId": "ext-a1-d004-e18",
+      "surfaceForm": "straight",
+      "type": "word",
+      "meaning": "thẳng",
+      "partOfSpeech": "adjective",
+      "example": "Please draw a straight road.",
+      "exampleTranslation": "Hãy vẽ một con đường thẳng."
+    },
+    {
+      "entryId": "ext-a1-d004-e19",
+      "surfaceForm": "light",
+      "type": "word",
+      "meaning": "nhạt màu",
+      "partOfSpeech": "adjective",
+      "example": "The wall is light blue.",
+      "exampleTranslation": "Bức tường màu xanh dương nhạt."
+    },
+    {
+      "entryId": "ext-a1-d004-e20",
+      "surfaceForm": "dark",
+      "type": "word",
+      "meaning": "đậm màu",
+      "partOfSpeech": "adjective",
+      "example": "He chooses dark green paint.",
+      "exampleTranslation": "Anh ấy chọn sơn màu xanh lá đậm."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy expansion A1",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

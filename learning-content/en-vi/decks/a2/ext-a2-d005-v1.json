@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-a2-d005",
+  "version": 1,
+  "level": "A2",
+  "title": "Sharing Local Photographs",
+  "topicIds": [
+    "culture"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-a2-d005-01",
+      "surfaceForm": "photograph",
+      "meaning": "bức ảnh",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "This photograph shows our street in winter.",
+      "exampleTranslation": "Bức ảnh này cho thấy con phố của chúng tôi vào mùa đông."
+    },
+    {
+      "entryId": "ext-a2-d005-02",
+      "surfaceForm": "background",
+      "meaning": "phông nền",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "There is a red bus in the background.",
+      "exampleTranslation": "Có một chiếc xe buýt đỏ ở phía sau."
+    },
+    {
+      "entryId": "ext-a2-d005-03",
+      "surfaceForm": "foreground",
+      "meaning": "tiền cảnh",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The flowers in the foreground look bright.",
+      "exampleTranslation": "Những bông hoa ở tiền cảnh trông rực rỡ."
+    },
+    {
+      "entryId": "ext-a2-d005-04",
+      "surfaceForm": "portrait",
+      "meaning": "ảnh chân dung",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "She took a portrait of her grandfather.",
+      "exampleTranslation": "Cô ấy chụp ảnh chân dung ông mình."
+    },
+    {
+      "entryId": "ext-a2-d005-05",
+      "surfaceForm": "landscape",
+      "meaning": "ảnh phong cảnh",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "He prefers landscapes to portraits.",
+      "exampleTranslation": "Anh ấy thích ảnh phong cảnh hơn ảnh chân dung."
+    },
+    {
+      "entryId": "ext-a2-d005-06",
+      "surfaceForm": "print",
+      "meaning": "in",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Can you print this photo in a larger size?",
+      "exampleTranslation": "Bạn có thể in ảnh này cỡ lớn hơn không?"
+    },
+    {
+      "entryId": "ext-a2-d005-07",
+      "surfaceForm": "copy",
+      "meaning": "bản sao",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Keep a copy on your computer.",
+      "exampleTranslation": "Hãy giữ một bản sao trên máy tính."
+    },
+    {
+      "entryId": "ext-a2-d005-08",
+      "surfaceForm": "original",
+      "meaning": "bản gốc",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The museum returned the original to its owner.",
+      "exampleTranslation": "Bảo tàng trả bản gốc cho chủ sở hữu."
+    },
+    {
+      "entryId": "ext-a2-d005-09",
+      "surfaceForm": "permission",
+      "meaning": "sự cho phép",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "We asked for permission before showing the picture.",
+      "exampleTranslation": "Chúng tôi xin phép trước khi trưng bày bức ảnh."
+    },
+    {
+      "entryId": "ext-a2-d005-10",
+      "surfaceForm": "caption",
+      "meaning": "chú thích ảnh",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The caption explains where the photo was taken.",
+      "exampleTranslation": "Chú thích cho biết ảnh được chụp ở đâu."
+    },
+    {
+      "entryId": "ext-a2-d005-11",
+      "surfaceForm": "date",
+      "meaning": "ngày tháng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Write the date on the back.",
+      "exampleTranslation": "Hãy viết ngày tháng lên mặt sau."
+    },
+    {
+      "entryId": "ext-a2-d005-12",
+      "surfaceForm": "frame",
+      "meaning": "khung ảnh",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "This frame is made of dark wood.",
+      "exampleTranslation": "Khung ảnh này làm bằng gỗ sẫm màu."
+    },
+    {
+      "entryId": "ext-a2-d005-13",
+      "surfaceForm": "display",
+      "meaning": "trưng bày",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "The center will display our photos next week.",
+      "exampleTranslation": "Trung tâm sẽ trưng bày ảnh của chúng tôi vào tuần sau."
+    },
+    {
+      "entryId": "ext-a2-d005-14",
+      "surfaceForm": "compare",
+      "meaning": "so sánh",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Compare the two pictures of the bridge.",
+      "exampleTranslation": "Hãy so sánh hai bức ảnh cây cầu."
+    },
+    {
+      "entryId": "ext-a2-d005-15",
+      "surfaceForm": "notice",
+      "meaning": "nhận thấy",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Did you notice the old bakery in the photo?",
+      "exampleTranslation": "Bạn có nhận thấy tiệm bánh cũ trong ảnh không?"
+    },
+    {
+      "entryId": "ext-a2-d005-16",
+      "surfaceForm": "clear",
+      "meaning": "rõ nét",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The new camera takes clear pictures.",
+      "exampleTranslation": "Máy ảnh mới chụp ảnh rõ nét."
+    },
+    {
+      "entryId": "ext-a2-d005-17",
+      "surfaceForm": "blurry",
+      "meaning": "mờ nhòe",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The photo is blurry because I moved.",
+      "exampleTranslation": "Ảnh bị nhòe vì tôi cử động."
+    },
+    {
+      "entryId": "ext-a2-d005-18",
+      "surfaceForm": "light",
+      "meaning": "ánh sáng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "We need more light for this picture.",
+      "exampleTranslation": "Chúng ta cần thêm ánh sáng cho bức ảnh này."
+    },
+    {
+      "entryId": "ext-a2-d005-19",
+      "surfaceForm": "angle",
+      "meaning": "góc chụp",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Try taking it from a different angle.",
+      "exampleTranslation": "Hãy thử chụp từ góc khác."
+    },
+    {
+      "entryId": "ext-a2-d005-20",
+      "surfaceForm": "collection",
+      "meaning": "bộ sưu tập",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Her collection includes photos of local shops.",
+      "exampleTranslation": "Bộ sưu tập của cô ấy có ảnh các cửa hàng địa phương."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root independent language review and d004 POS peer confirmation; /root/author_a2 full contextual reread and fresh Vietnam content gate",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

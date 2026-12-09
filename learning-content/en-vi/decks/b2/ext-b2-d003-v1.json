@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-b2-d003",
+  "version": 1,
+  "level": "B2",
+  "title": "Understanding Product Claims",
+  "topicIds": [
+    "consumer-awareness"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-b2-d003-e01",
+      "surfaceForm": "claim",
+      "type": "word",
+      "meaning": "tuyên bố",
+      "partOfSpeech": "noun",
+      "example": "The claim applies only to the outer packaging.",
+      "exampleTranslation": "Tuyên bố chỉ áp dụng cho lớp bao bì ngoài."
+    },
+    {
+      "entryId": "ext-b2-d003-e02",
+      "surfaceForm": "packaging",
+      "type": "word",
+      "meaning": "bao bì",
+      "partOfSpeech": "noun",
+      "example": "The packaging contains more recycled paper this year.",
+      "exampleTranslation": "Năm nay bao bì chứa nhiều giấy tái chế hơn."
+    },
+    {
+      "entryId": "ext-b2-d003-e03",
+      "surfaceForm": "recycled",
+      "type": "word",
+      "meaning": "đã tái chế",
+      "partOfSpeech": "adjective",
+      "example": "The label identifies the amount of recycled material.",
+      "exampleTranslation": "Nhãn nêu lượng vật liệu tái chế."
+    },
+    {
+      "entryId": "ext-b2-d003-e04",
+      "surfaceForm": "supplier",
+      "type": "word",
+      "meaning": "nhà cung cấp",
+      "partOfSpeech": "noun",
+      "example": "The supplier provided documents about the paper's origin.",
+      "exampleTranslation": "Nhà cung cấp đưa tài liệu về nguồn gốc giấy."
+    },
+    {
+      "entryId": "ext-b2-d003-e05",
+      "surfaceForm": "impact",
+      "type": "word",
+      "meaning": "tác động",
+      "partOfSpeech": "noun",
+      "example": "Shipping also contributes to a product's environmental impact.",
+      "exampleTranslation": "Vận chuyển cũng góp vào tác động môi trường của sản phẩm."
+    },
+    {
+      "entryId": "ext-b2-d003-e06",
+      "surfaceForm": "impression",
+      "type": "word",
+      "meaning": "ấn tượng",
+      "partOfSpeech": "noun",
+      "example": "A green symbol can create a misleading impression.",
+      "exampleTranslation": "Biểu tượng xanh có thể tạo ấn tượng sai lệch."
+    },
+    {
+      "entryId": "ext-b2-d003-e07",
+      "surfaceForm": "specific",
+      "type": "word",
+      "meaning": "cụ thể",
+      "partOfSpeech": "adjective",
+      "example": "A specific statement is easier to check.",
+      "exampleTranslation": "Một thông tin cụ thể dễ kiểm chứng hơn."
+    },
+    {
+      "entryId": "ext-b2-d003-e08",
+      "surfaceForm": "vague",
+      "type": "word",
+      "meaning": "mơ hồ",
+      "partOfSpeech": "adjective",
+      "example": "Customers questioned the vague promise of cleaner production.",
+      "exampleTranslation": "Khách chất vấn lời hứa mơ hồ về sản xuất sạch hơn."
+    },
+    {
+      "entryId": "ext-b2-d003-e09",
+      "surfaceForm": "misleading",
+      "type": "word",
+      "meaning": "gây hiểu lầm",
+      "partOfSpeech": "adjective",
+      "example": "The photograph was accurate but the caption was misleading.",
+      "exampleTranslation": "Ảnh chính xác nhưng chú thích gây hiểu lầm."
+    },
+    {
+      "entryId": "ext-b2-d003-e10",
+      "surfaceForm": "accurate",
+      "type": "word",
+      "meaning": "chính xác",
+      "partOfSpeech": "adjective",
+      "example": "An accurate description includes the product's limitations.",
+      "exampleTranslation": "Mô tả chính xác gồm cả hạn chế của sản phẩm."
+    },
+    {
+      "entryId": "ext-b2-d003-e11",
+      "surfaceForm": "support",
+      "type": "word",
+      "meaning": "củng cố bằng bằng chứng",
+      "partOfSpeech": "verb",
+      "example": "The available records do not support that broad conclusion.",
+      "exampleTranslation": "Hồ sơ hiện có không củng cố kết luận rộng đó."
+    },
+    {
+      "entryId": "ext-b2-d003-e12",
+      "surfaceForm": "verify",
+      "type": "word",
+      "meaning": "xác minh",
+      "partOfSpeech": "verb",
+      "example": "Buyers can verify the number using the published report.",
+      "exampleTranslation": "Người mua có thể xác minh số liệu bằng báo cáo công bố."
+    },
+    {
+      "entryId": "ext-b2-d003-e13",
+      "surfaceForm": "transparent",
+      "type": "word",
+      "meaning": "minh bạch",
+      "partOfSpeech": "adjective",
+      "example": "The store adopted a more transparent labeling policy.",
+      "exampleTranslation": "Cửa hàng áp dụng chính sách ghi nhãn minh bạch hơn."
+    },
+    {
+      "entryId": "ext-b2-d003-e14",
+      "surfaceForm": "disclose",
+      "type": "word",
+      "meaning": "công khai",
+      "partOfSpeech": "verb",
+      "example": "The company will disclose which factories supply these shirts.",
+      "exampleTranslation": "Công ty sẽ công khai nhà máy nào cung cấp các áo này."
+    },
+    {
+      "entryId": "ext-b2-d003-e15",
+      "surfaceForm": "attribution",
+      "type": "word",
+      "meaning": "sự ghi nhận nguồn",
+      "partOfSpeech": "noun",
+      "example": "The chart includes attribution to the independent research team.",
+      "exampleTranslation": "Biểu đồ ghi nhận nguồn từ nhóm nghiên cứu độc lập."
+    },
+    {
+      "entryId": "ext-b2-d003-e16",
+      "surfaceForm": "proportion",
+      "type": "word",
+      "meaning": "tỷ lệ",
+      "partOfSpeech": "noun",
+      "example": "Only a small proportion of the fabric is recycled.",
+      "exampleTranslation": "Chỉ một tỷ lệ nhỏ vải được tái chế."
+    },
+    {
+      "entryId": "ext-b2-d003-e17",
+      "surfaceForm": "entire",
+      "type": "word",
+      "meaning": "toàn bộ",
+      "partOfSpeech": "adjective",
+      "example": "The symbol does not describe the entire supply chain.",
+      "exampleTranslation": "Biểu tượng không mô tả toàn bộ chuỗi cung ứng."
+    },
+    {
+      "entryId": "ext-b2-d003-e18",
+      "surfaceForm": "qualify",
+      "type": "word",
+      "meaning": "nêu giới hạn cho",
+      "partOfSpeech": "verb",
+      "example": "The explanation should qualify the promise on the label.",
+      "exampleTranslation": "Lời giải thích cần nêu giới hạn cho cam kết trên nhãn."
+    },
+    {
+      "entryId": "ext-b2-d003-e19",
+      "surfaceForm": "clarify",
+      "type": "word",
+      "meaning": "làm rõ",
+      "partOfSpeech": "verb",
+      "example": "Please clarify whether delivery is included in that figure.",
+      "exampleTranslation": "Hãy làm rõ con số đó có bao gồm giao hàng không."
+    },
+    {
+      "entryId": "ext-b2-d003-e20",
+      "surfaceForm": "substantiated",
+      "type": "word",
+      "meaning": "có bằng chứng xác thực",
+      "partOfSpeech": "adjective",
+      "example": "Only substantiated claims should appear beside the products.",
+      "exampleTranslation": "Chỉ tuyên bố có bằng chứng nên xuất hiện cạnh sản phẩm."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy expansion B2",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

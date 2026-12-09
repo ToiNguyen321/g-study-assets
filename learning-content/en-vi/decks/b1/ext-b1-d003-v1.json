@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-b1-d003",
+  "version": 1,
+  "level": "B1",
+  "title": "Preparing a Stage Performance",
+  "topicIds": [
+    "arts"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-b1-d003-e01",
+      "surfaceForm": "rehearsal",
+      "type": "word",
+      "meaning": "buổi tập diễn",
+      "partOfSpeech": "noun",
+      "example": "Rehearsal starts after dinner.",
+      "exampleTranslation": "Buổi tập bắt đầu sau bữa tối."
+    },
+    {
+      "entryId": "ext-b1-d003-e02",
+      "surfaceForm": "costume",
+      "type": "word",
+      "meaning": "trang phục biểu diễn",
+      "partOfSpeech": "noun",
+      "example": "My costume has a hidden pocket.",
+      "exampleTranslation": "Trang phục của tôi có túi ẩn."
+    },
+    {
+      "entryId": "ext-b1-d003-e03",
+      "surfaceForm": "stage",
+      "type": "word",
+      "meaning": "sân khấu",
+      "partOfSpeech": "noun",
+      "example": "Wait beside the stage.",
+      "exampleTranslation": "Hãy chờ cạnh sân khấu."
+    },
+    {
+      "entryId": "ext-b1-d003-e04",
+      "surfaceForm": "scene",
+      "type": "word",
+      "meaning": "cảnh trong vở diễn",
+      "partOfSpeech": "noun",
+      "example": "This scene takes place outdoors.",
+      "exampleTranslation": "Cảnh này diễn ra ngoài trời."
+    },
+    {
+      "entryId": "ext-b1-d003-e05",
+      "surfaceForm": "script",
+      "type": "word",
+      "meaning": "kịch bản",
+      "partOfSpeech": "noun",
+      "example": "Mark the changes in your script.",
+      "exampleTranslation": "Hãy đánh dấu thay đổi trong kịch bản."
+    },
+    {
+      "entryId": "ext-b1-d003-e06",
+      "surfaceForm": "line",
+      "type": "word",
+      "meaning": "lời thoại",
+      "partOfSpeech": "noun",
+      "example": "I forgot my first line.",
+      "exampleTranslation": "Tôi quên lời thoại đầu tiên."
+    },
+    {
+      "entryId": "ext-b1-d003-e07",
+      "surfaceForm": "cue",
+      "type": "word",
+      "meaning": "tín hiệu vào vai",
+      "partOfSpeech": "noun",
+      "example": "The bell is your cue.",
+      "exampleTranslation": "Tiếng chuông là tín hiệu của bạn."
+    },
+    {
+      "entryId": "ext-b1-d003-e08",
+      "surfaceForm": "prop",
+      "type": "word",
+      "meaning": "đạo cụ",
+      "partOfSpeech": "noun",
+      "example": "The suitcase is a stage prop.",
+      "exampleTranslation": "Chiếc va li là đạo cụ sân khấu."
+    },
+    {
+      "entryId": "ext-b1-d003-e09",
+      "surfaceForm": "director",
+      "type": "word",
+      "meaning": "đạo diễn",
+      "partOfSpeech": "noun",
+      "example": "The director shortened the scene.",
+      "exampleTranslation": "Đạo diễn rút ngắn cảnh diễn."
+    },
+    {
+      "entryId": "ext-b1-d003-e10",
+      "surfaceForm": "audience",
+      "type": "word",
+      "meaning": "khán giả",
+      "partOfSpeech": "noun",
+      "example": "The audience laughed together.",
+      "exampleTranslation": "Khán giả cùng cười."
+    },
+    {
+      "entryId": "ext-b1-d003-e11",
+      "surfaceForm": "curtain",
+      "type": "word",
+      "meaning": "màn sân khấu",
+      "partOfSpeech": "noun",
+      "example": "The curtain rose slowly.",
+      "exampleTranslation": "Màn sân khấu từ từ mở lên."
+    },
+    {
+      "entryId": "ext-b1-d003-e12",
+      "surfaceForm": "backstage",
+      "type": "word",
+      "meaning": "ở hậu trường",
+      "partOfSpeech": "adverb",
+      "example": "Please wait backstage quietly.",
+      "exampleTranslation": "Hãy yên lặng chờ ở hậu trường."
+    },
+    {
+      "entryId": "ext-b1-d003-e13",
+      "surfaceForm": "entrance",
+      "type": "word",
+      "meaning": "lượt xuất hiện trên sân khấu",
+      "partOfSpeech": "noun",
+      "example": "Her entrance surprised the audience.",
+      "exampleTranslation": "Sự xuất hiện của cô ấy khiến khán giả bất ngờ."
+    },
+    {
+      "entryId": "ext-b1-d003-e14",
+      "surfaceForm": "exit",
+      "type": "word",
+      "meaning": "lượt rời sân khấu",
+      "partOfSpeech": "noun",
+      "example": "Make your exit after the song.",
+      "exampleTranslation": "Hãy rời sân khấu sau bài hát."
+    },
+    {
+      "entryId": "ext-b1-d003-e15",
+      "surfaceForm": "projection",
+      "type": "word",
+      "meaning": "hình ảnh chiếu",
+      "partOfSpeech": "noun",
+      "example": "The projection shows a cloudy sky.",
+      "exampleTranslation": "Hình chiếu thể hiện bầu trời nhiều mây."
+    },
+    {
+      "entryId": "ext-b1-d003-e16",
+      "surfaceForm": "spotlight",
+      "type": "word",
+      "meaning": "đèn rọi sân khấu",
+      "partOfSpeech": "noun",
+      "example": "The spotlight followed the dancer.",
+      "exampleTranslation": "Đèn rọi chiếu theo vũ công."
+    },
+    {
+      "entryId": "ext-b1-d003-e17",
+      "surfaceForm": "fabric",
+      "type": "word",
+      "meaning": "vải",
+      "partOfSpeech": "noun",
+      "example": "This fabric stretches easily.",
+      "exampleTranslation": "Loại vải này dễ co giãn."
+    },
+    {
+      "entryId": "ext-b1-d003-e18",
+      "surfaceForm": "stitch",
+      "type": "word",
+      "meaning": "mũi khâu",
+      "partOfSpeech": "noun",
+      "example": "One stitch has come loose.",
+      "exampleTranslation": "Một mũi khâu đã bị tuột."
+    },
+    {
+      "entryId": "ext-b1-d003-e19",
+      "surfaceForm": "opening night",
+      "type": "phrase",
+      "meaning": "đêm công diễn đầu tiên",
+      "partOfSpeech": "noun phrase",
+      "example": "Opening night felt very special.",
+      "exampleTranslation": "Đêm công diễn đầu tiên thật đặc biệt."
+    },
+    {
+      "entryId": "ext-b1-d003-e20",
+      "surfaceForm": "applause",
+      "type": "word",
+      "meaning": "tiếng vỗ tay",
+      "partOfSpeech": "noun",
+      "example": "We heard applause from backstage.",
+      "exampleTranslation": "Chúng tôi nghe tiếng vỗ tay từ hậu trường."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_b1",
+    "humanReview": "not-performed; owner accepts AI review",
+    "releaseEligible": true
+  }
+}

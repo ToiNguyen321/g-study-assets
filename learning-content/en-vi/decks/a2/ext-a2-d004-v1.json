@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-a2-d004",
+  "version": 1,
+  "level": "A2",
+  "title": "Paying and Keeping Receipts",
+  "topicIds": [
+    "shopping"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-a2-d004-01",
+      "surfaceForm": "card machine",
+      "meaning": "máy thanh toán bằng thẻ",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "The card machine is beside the register.",
+      "exampleTranslation": "Máy thanh toán bằng thẻ ở cạnh máy tính tiền."
+    },
+    {
+      "entryId": "ext-a2-d004-02",
+      "surfaceForm": "cash",
+      "meaning": "tiền mặt",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Do you accept cash here?",
+      "exampleTranslation": "Ở đây có nhận tiền mặt không?"
+    },
+    {
+      "entryId": "ext-a2-d004-03",
+      "surfaceForm": "coin",
+      "meaning": "đồng xu",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "I found a coin under the counter.",
+      "exampleTranslation": "Tôi tìm thấy một đồng xu dưới quầy."
+    },
+    {
+      "entryId": "ext-a2-d004-04",
+      "surfaceForm": "change",
+      "meaning": "tiền thừa",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The cashier counted my change twice.",
+      "exampleTranslation": "Thu ngân đếm tiền thừa của tôi hai lần."
+    },
+    {
+      "entryId": "ext-a2-d004-05",
+      "surfaceForm": "receipt",
+      "meaning": "biên lai",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Please put the receipt in the bag.",
+      "exampleTranslation": "Vui lòng bỏ biên lai vào túi."
+    },
+    {
+      "entryId": "ext-a2-d004-06",
+      "surfaceForm": "amount",
+      "meaning": "số tiền",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Check the amount before you enter your code.",
+      "exampleTranslation": "Hãy kiểm tra số tiền trước khi nhập mã."
+    },
+    {
+      "entryId": "ext-a2-d004-07",
+      "surfaceForm": "total",
+      "meaning": "tổng số tiền",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The total includes the delivery charge.",
+      "exampleTranslation": "Tổng số tiền đã gồm phí giao hàng."
+    },
+    {
+      "entryId": "ext-a2-d004-08",
+      "surfaceForm": "charge",
+      "meaning": "tính phí",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "They charge extra for a paper bag.",
+      "exampleTranslation": "Họ tính thêm phí cho túi giấy."
+    },
+    {
+      "entryId": "ext-a2-d004-09",
+      "surfaceForm": "refund",
+      "meaning": "tiền hoàn lại",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "My refund arrived in my bank account.",
+      "exampleTranslation": "Tiền hoàn lại đã vào tài khoản ngân hàng của tôi."
+    },
+    {
+      "entryId": "ext-a2-d004-10",
+      "surfaceForm": "contactless",
+      "meaning": "không tiếp xúc",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Contactless payment is available at this counter.",
+      "exampleTranslation": "Quầy này có thanh toán không tiếp xúc."
+    },
+    {
+      "entryId": "ext-a2-d004-11",
+      "surfaceForm": "PIN",
+      "meaning": "mã số nhận dạng cá nhân",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Never share your PIN with another customer.",
+      "exampleTranslation": "Đừng chia sẻ mã PIN với khách hàng khác."
+    },
+    {
+      "entryId": "ext-a2-d004-12",
+      "surfaceForm": "insert",
+      "meaning": "đưa vào",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Insert the card with the chip facing up.",
+      "exampleTranslation": "Hãy đưa thẻ vào với mặt chip hướng lên."
+    },
+    {
+      "entryId": "ext-a2-d004-13",
+      "surfaceForm": "remove",
+      "meaning": "lấy ra",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Remove your card when the screen tells you.",
+      "exampleTranslation": "Hãy lấy thẻ ra khi màn hình yêu cầu."
+    },
+    {
+      "entryId": "ext-a2-d004-14",
+      "surfaceForm": "approved",
+      "meaning": "được chấp nhận",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "The payment was approved after a short wait.",
+      "exampleTranslation": "Khoản thanh toán được chấp nhận sau một lúc chờ."
+    },
+    {
+      "entryId": "ext-a2-d004-15",
+      "surfaceForm": "declined",
+      "meaning": "bị từ chối",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "The screen said the payment was declined.",
+      "exampleTranslation": "Màn hình báo khoản thanh toán bị từ chối."
+    },
+    {
+      "entryId": "ext-a2-d004-16",
+      "surfaceForm": "ATM",
+      "meaning": "máy rút tiền tự động",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "There is an ATM inside the bank lobby.",
+      "exampleTranslation": "Có máy ATM trong sảnh ngân hàng."
+    },
+    {
+      "entryId": "ext-a2-d004-17",
+      "surfaceForm": "withdraw",
+      "meaning": "rút tiền",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "I need to withdraw twenty dollars.",
+      "exampleTranslation": "Tôi cần rút hai mươi đô la."
+    },
+    {
+      "entryId": "ext-a2-d004-18",
+      "surfaceForm": "balance",
+      "meaning": "số dư",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "You can check your balance on the screen.",
+      "exampleTranslation": "Bạn có thể kiểm tra số dư trên màn hình."
+    },
+    {
+      "entryId": "ext-a2-d004-19",
+      "surfaceForm": "bank account",
+      "meaning": "tài khoản ngân hàng",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "She opened a bank account last month.",
+      "exampleTranslation": "Cô ấy mở tài khoản ngân hàng tháng trước."
+    },
+    {
+      "entryId": "ext-a2-d004-20",
+      "surfaceForm": "fee",
+      "meaning": "khoản phí",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "This machine charges a small fee.",
+      "exampleTranslation": "Máy này thu một khoản phí nhỏ."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root independent language review and d004 POS peer confirmation; /root/author_a2 full contextual reread and fresh Vietnam content gate",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

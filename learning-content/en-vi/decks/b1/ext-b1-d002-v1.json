@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-b1-d002",
+  "version": 1,
+  "level": "B1",
+  "title": "Visiting Exhibitions",
+  "topicIds": [
+    "culture"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-b1-d002-e01",
+      "surfaceForm": "exhibition",
+      "type": "word",
+      "meaning": "triển lãm",
+      "partOfSpeech": "noun",
+      "example": "The exhibition opens next week.",
+      "exampleTranslation": "Triển lãm mở cửa tuần tới."
+    },
+    {
+      "entryId": "ext-b1-d002-e02",
+      "surfaceForm": "exhibit",
+      "type": "word",
+      "meaning": "hiện vật trưng bày",
+      "partOfSpeech": "noun",
+      "example": "Please do not touch this exhibit.",
+      "exampleTranslation": "Xin đừng chạm vào hiện vật này."
+    },
+    {
+      "entryId": "ext-b1-d002-e03",
+      "surfaceForm": "gallery",
+      "type": "word",
+      "meaning": "phòng trưng bày",
+      "partOfSpeech": "noun",
+      "example": "The gallery contains local paintings.",
+      "exampleTranslation": "Phòng trưng bày có tranh địa phương."
+    },
+    {
+      "entryId": "ext-b1-d002-e04",
+      "surfaceForm": "collection",
+      "type": "word",
+      "meaning": "bộ sưu tập",
+      "partOfSpeech": "noun",
+      "example": "Her collection includes old postcards.",
+      "exampleTranslation": "Bộ sưu tập của cô ấy có bưu thiếp cũ."
+    },
+    {
+      "entryId": "ext-b1-d002-e05",
+      "surfaceForm": "admission",
+      "type": "word",
+      "meaning": "quyền vào cửa; phí vào cửa",
+      "partOfSpeech": "noun",
+      "example": "Admission costs five dollars.",
+      "exampleTranslation": "Phí vào cửa là năm đô la."
+    },
+    {
+      "entryId": "ext-b1-d002-e06",
+      "surfaceForm": "guide",
+      "type": "word",
+      "meaning": "hướng dẫn viên",
+      "partOfSpeech": "noun",
+      "example": "Our guide explained the symbols.",
+      "exampleTranslation": "Hướng dẫn viên giải thích các biểu tượng."
+    },
+    {
+      "entryId": "ext-b1-d002-e07",
+      "surfaceForm": "audio guide",
+      "type": "phrase",
+      "meaning": "thiết bị hướng dẫn bằng âm thanh",
+      "partOfSpeech": "noun phrase",
+      "example": "The audio guide includes a transcript.",
+      "exampleTranslation": "Phần hướng dẫn âm thanh có bản chép lời đi kèm."
+    },
+    {
+      "entryId": "ext-b1-d002-e08",
+      "surfaceForm": "label",
+      "type": "word",
+      "meaning": "nhãn thông tin",
+      "partOfSpeech": "noun",
+      "example": "Read the label below the painting.",
+      "exampleTranslation": "Hãy đọc nhãn dưới bức tranh."
+    },
+    {
+      "entryId": "ext-b1-d002-e09",
+      "surfaceForm": "artifact",
+      "type": "word",
+      "meaning": "hiện vật lịch sử",
+      "partOfSpeech": "noun",
+      "example": "This artifact was found nearby.",
+      "exampleTranslation": "Hiện vật này được tìm thấy gần đây."
+    },
+    {
+      "entryId": "ext-b1-d002-e10",
+      "surfaceForm": "sculpture",
+      "type": "word",
+      "meaning": "tác phẩm điêu khắc",
+      "partOfSpeech": "noun",
+      "example": "The sculpture stands outside.",
+      "exampleTranslation": "Tác phẩm điêu khắc được đặt bên ngoài."
+    },
+    {
+      "entryId": "ext-b1-d002-e11",
+      "surfaceForm": "portrait",
+      "type": "word",
+      "meaning": "tranh chân dung",
+      "partOfSpeech": "noun",
+      "example": "She painted her grandfather’s portrait.",
+      "exampleTranslation": "Cô ấy vẽ chân dung ông mình."
+    },
+    {
+      "entryId": "ext-b1-d002-e12",
+      "surfaceForm": "landscape",
+      "type": "word",
+      "meaning": "tranh phong cảnh",
+      "partOfSpeech": "noun",
+      "example": "I prefer landscapes to portraits.",
+      "exampleTranslation": "Tôi thích tranh phong cảnh hơn chân dung."
+    },
+    {
+      "entryId": "ext-b1-d002-e13",
+      "surfaceForm": "original",
+      "type": "word",
+      "meaning": "bản gốc",
+      "partOfSpeech": "noun",
+      "example": "The original is stored elsewhere.",
+      "exampleTranslation": "Bản gốc được cất ở nơi khác."
+    },
+    {
+      "entryId": "ext-b1-d002-e14",
+      "surfaceForm": "copy",
+      "type": "word",
+      "meaning": "bản sao",
+      "partOfSpeech": "noun",
+      "example": "This copy shows the missing colors.",
+      "exampleTranslation": "Bản sao này thể hiện những màu bị mất."
+    },
+    {
+      "entryId": "ext-b1-d002-e15",
+      "surfaceForm": "frame",
+      "type": "word",
+      "meaning": "khung viền tranh",
+      "partOfSpeech": "noun",
+      "example": "The wooden frame needs cleaning.",
+      "exampleTranslation": "Khung tranh gỗ cần được làm sạch."
+    },
+    {
+      "entryId": "ext-b1-d002-e16",
+      "surfaceForm": "lighting",
+      "type": "word",
+      "meaning": "hệ thống hoặc cách chiếu sáng",
+      "partOfSpeech": "noun",
+      "example": "Soft lighting protects the drawings.",
+      "exampleTranslation": "Ánh sáng dịu bảo vệ các bức vẽ."
+    },
+    {
+      "entryId": "ext-b1-d002-e17",
+      "surfaceForm": "crowded",
+      "type": "word",
+      "meaning": "đông đúc",
+      "partOfSpeech": "adjective",
+      "example": "The main hall became crowded.",
+      "exampleTranslation": "Sảnh chính trở nên đông đúc."
+    },
+    {
+      "entryId": "ext-b1-d002-e18",
+      "surfaceForm": "quiet corner",
+      "type": "phrase",
+      "meaning": "góc yên tĩnh",
+      "partOfSpeech": "noun phrase",
+      "example": "We rested in a quiet corner.",
+      "exampleTranslation": "Chúng tôi nghỉ ở một góc yên tĩnh."
+    },
+    {
+      "entryId": "ext-b1-d002-e19",
+      "surfaceForm": "opening hours",
+      "type": "phrase",
+      "meaning": "giờ mở cửa",
+      "partOfSpeech": "noun phrase",
+      "example": "Check the opening hours first.",
+      "exampleTranslation": "Hãy kiểm tra giờ mở cửa trước."
+    },
+    {
+      "entryId": "ext-b1-d002-e20",
+      "surfaceForm": "visitor feedback",
+      "type": "phrase",
+      "meaning": "phản hồi của khách tham quan",
+      "partOfSpeech": "noun phrase",
+      "example": "Visitor feedback changed the display.",
+      "exampleTranslation": "Phản hồi của khách đã làm thay đổi cách trưng bày."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_b1",
+    "humanReview": "not-performed; owner accepts AI review",
+    "releaseEligible": true
+  }
+}

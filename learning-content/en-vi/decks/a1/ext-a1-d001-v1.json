@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-a1-d001",
+  "version": 1,
+  "level": "A1",
+  "title": "Classroom Objects in Use",
+  "topicIds": [
+    "study"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-a1-d001-e01",
+      "surfaceForm": "eraser",
+      "type": "word",
+      "meaning": "cục tẩy",
+      "partOfSpeech": "noun",
+      "example": "My eraser is under your desk.",
+      "exampleTranslation": "Cục tẩy của tôi ở dưới bàn bạn."
+    },
+    {
+      "entryId": "ext-a1-d001-e02",
+      "surfaceForm": "ruler",
+      "type": "word",
+      "meaning": "thước kẻ",
+      "partOfSpeech": "noun",
+      "example": "Draw a line with this ruler.",
+      "exampleTranslation": "Hãy dùng thước này kẻ một đường thẳng."
+    },
+    {
+      "entryId": "ext-a1-d001-e03",
+      "surfaceForm": "pencil case",
+      "type": "phrase",
+      "meaning": "hộp bút",
+      "partOfSpeech": "noun phrase",
+      "example": "Two pens fit in my pencil case.",
+      "exampleTranslation": "Hộp bút của tôi đựng vừa hai chiếc bút mực."
+    },
+    {
+      "entryId": "ext-a1-d001-e04",
+      "surfaceForm": "marker",
+      "type": "word",
+      "meaning": "bút dạ",
+      "partOfSpeech": "noun",
+      "example": "Use the blue marker for the title.",
+      "exampleTranslation": "Hãy dùng bút dạ màu xanh dương viết tiêu đề."
+    },
+    {
+      "entryId": "ext-a1-d001-e05",
+      "surfaceForm": "board",
+      "type": "word",
+      "meaning": "bảng",
+      "partOfSpeech": "noun",
+      "example": "The date is on the board.",
+      "exampleTranslation": "Ngày tháng được ghi trên bảng."
+    },
+    {
+      "entryId": "ext-a1-d001-e06",
+      "surfaceForm": "page",
+      "type": "word",
+      "meaning": "trang",
+      "partOfSpeech": "noun",
+      "example": "Read the first page with me.",
+      "exampleTranslation": "Hãy đọc trang đầu cùng tôi."
+    },
+    {
+      "entryId": "ext-a1-d001-e07",
+      "surfaceForm": "line",
+      "type": "word",
+      "meaning": "dòng",
+      "partOfSpeech": "noun",
+      "example": "Write your name on this line.",
+      "exampleTranslation": "Hãy viết tên bạn vào dòng này."
+    },
+    {
+      "entryId": "ext-a1-d001-e08",
+      "surfaceForm": "letter",
+      "type": "word",
+      "meaning": "chữ cái",
+      "partOfSpeech": "noun",
+      "example": "The first letter of my name is L.",
+      "exampleTranslation": "Chữ cái đầu trong tên tôi là L."
+    },
+    {
+      "entryId": "ext-a1-d001-e09",
+      "surfaceForm": "word",
+      "type": "word",
+      "meaning": "từ",
+      "partOfSpeech": "noun",
+      "example": "What does this word mean?",
+      "exampleTranslation": "Từ này có nghĩa là gì?"
+    },
+    {
+      "entryId": "ext-a1-d001-e10",
+      "surfaceForm": "sentence",
+      "type": "word",
+      "meaning": "câu",
+      "partOfSpeech": "noun",
+      "example": "This sentence has five words.",
+      "exampleTranslation": "Câu này có năm từ."
+    },
+    {
+      "entryId": "ext-a1-d001-e11",
+      "surfaceForm": "question",
+      "type": "word",
+      "meaning": "câu hỏi",
+      "partOfSpeech": "noun",
+      "example": "I have a question about the picture.",
+      "exampleTranslation": "Tôi có một câu hỏi về bức tranh."
+    },
+    {
+      "entryId": "ext-a1-d001-e12",
+      "surfaceForm": "answer",
+      "type": "word",
+      "meaning": "câu trả lời",
+      "partOfSpeech": "noun",
+      "example": "Write one answer in each box.",
+      "exampleTranslation": "Hãy viết một câu trả lời vào mỗi ô."
+    },
+    {
+      "entryId": "ext-a1-d001-e13",
+      "surfaceForm": "folder",
+      "type": "word",
+      "meaning": "bìa đựng tài liệu",
+      "partOfSpeech": "noun",
+      "example": "Keep your drawings in this folder.",
+      "exampleTranslation": "Hãy giữ các bức vẽ trong bìa tài liệu này."
+    },
+    {
+      "entryId": "ext-a1-d001-e14",
+      "surfaceForm": "glue",
+      "type": "word",
+      "meaning": "keo dán",
+      "partOfSpeech": "noun",
+      "example": "We need glue for our paper houses.",
+      "exampleTranslation": "Chúng tôi cần keo để làm nhà giấy."
+    },
+    {
+      "entryId": "ext-a1-d001-e15",
+      "surfaceForm": "scissors",
+      "type": "word",
+      "meaning": "kéo",
+      "partOfSpeech": "noun",
+      "example": "These scissors are for paper.",
+      "exampleTranslation": "Chiếc kéo này dùng để cắt giấy."
+    },
+    {
+      "entryId": "ext-a1-d001-e16",
+      "surfaceForm": "backpack",
+      "type": "word",
+      "meaning": "ba lô",
+      "partOfSpeech": "noun",
+      "example": "My backpack has a red pocket.",
+      "exampleTranslation": "Ba lô của tôi có một túi màu đỏ."
+    },
+    {
+      "entryId": "ext-a1-d001-e17",
+      "surfaceForm": "classmate",
+      "type": "word",
+      "meaning": "bạn cùng lớp",
+      "partOfSpeech": "noun",
+      "example": "My classmate shares her ruler with me.",
+      "exampleTranslation": "Bạn cùng lớp cho tôi dùng chung thước."
+    },
+    {
+      "entryId": "ext-a1-d001-e18",
+      "surfaceForm": "homework",
+      "type": "word",
+      "meaning": "bài tập về nhà",
+      "partOfSpeech": "noun",
+      "example": "I do my homework before dinner.",
+      "exampleTranslation": "Tôi làm bài tập về nhà trước bữa tối."
+    },
+    {
+      "entryId": "ext-a1-d001-e19",
+      "surfaceForm": "lesson",
+      "type": "word",
+      "meaning": "bài học",
+      "partOfSpeech": "noun",
+      "example": "Today's lesson is about animals.",
+      "exampleTranslation": "Bài học hôm nay nói về động vật."
+    },
+    {
+      "entryId": "ext-a1-d001-e20",
+      "surfaceForm": "break",
+      "type": "word",
+      "meaning": "giờ giải lao",
+      "partOfSpeech": "noun",
+      "example": "We play outside during the break.",
+      "exampleTranslation": "Chúng tôi ra ngoài chơi trong giờ giải lao."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy expansion A1",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

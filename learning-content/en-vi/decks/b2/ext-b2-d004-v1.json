@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-b2-d004",
+  "version": 1,
+  "level": "B2",
+  "title": "Gathering Community Views",
+  "topicIds": [
+    "community"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-b2-d004-e01",
+      "surfaceForm": "resident",
+      "type": "word",
+      "meaning": "cư dân",
+      "partOfSpeech": "noun",
+      "example": "Every resident can comment on the proposed square.",
+      "exampleTranslation": "Mọi cư dân có thể góp ý về quảng trường đề xuất."
+    },
+    {
+      "entryId": "ext-b2-d004-e02",
+      "surfaceForm": "participation",
+      "type": "word",
+      "meaning": "sự tham gia",
+      "partOfSpeech": "noun",
+      "example": "Weekend events improved participation among shift workers.",
+      "exampleTranslation": "Sự kiện cuối tuần tăng sự tham gia của người làm ca."
+    },
+    {
+      "entryId": "ext-b2-d004-e03",
+      "surfaceForm": "consultation",
+      "type": "word",
+      "meaning": "việc tham vấn",
+      "partOfSpeech": "noun",
+      "example": "The consultation included visits to several apartment buildings.",
+      "exampleTranslation": "Việc tham vấn gồm các chuyến đến vài tòa chung cư."
+    },
+    {
+      "entryId": "ext-b2-d004-e04",
+      "surfaceForm": "priority",
+      "type": "word",
+      "meaning": "ưu tiên",
+      "partOfSpeech": "noun",
+      "example": "Shaded seating was a priority for older residents.",
+      "exampleTranslation": "Ghế có bóng râm là ưu tiên của cư dân lớn tuổi."
+    },
+    {
+      "entryId": "ext-b2-d004-e05",
+      "surfaceForm": "viewpoint",
+      "type": "word",
+      "meaning": "góc nhìn",
+      "partOfSpeech": "noun",
+      "example": "The summary included more than one viewpoint.",
+      "exampleTranslation": "Bản tóm tắt bao gồm nhiều hơn một góc nhìn."
+    },
+    {
+      "entryId": "ext-b2-d004-e06",
+      "surfaceForm": "feedback",
+      "type": "word",
+      "meaning": "ý kiến phản hồi",
+      "partOfSpeech": "noun",
+      "example": "Staff collected feedback outside the grocery store.",
+      "exampleTranslation": "Nhân viên thu phản hồi ngoài cửa hàng thực phẩm."
+    },
+    {
+      "entryId": "ext-b2-d004-e07",
+      "surfaceForm": "concern",
+      "type": "word",
+      "meaning": "điều lo ngại",
+      "partOfSpeech": "noun",
+      "example": "Traffic noise remained a concern for nearby families.",
+      "exampleTranslation": "Tiếng ồn giao thông vẫn là lo ngại của gia đình gần đó."
+    },
+    {
+      "entryId": "ext-b2-d004-e08",
+      "surfaceForm": "proposal",
+      "type": "word",
+      "meaning": "đề xuất",
+      "partOfSpeech": "noun",
+      "example": "The revised proposal adds trees along the path.",
+      "exampleTranslation": "Đề xuất sửa đổi thêm cây dọc lối đi."
+    },
+    {
+      "entryId": "ext-b2-d004-e09",
+      "surfaceForm": "objection",
+      "type": "word",
+      "meaning": "ý kiến phản đối",
+      "partOfSpeech": "noun",
+      "example": "One objection concerned the loss of parking spaces.",
+      "exampleTranslation": "Một ý kiến phản đối liên quan việc mất chỗ đỗ xe."
+    },
+    {
+      "entryId": "ext-b2-d004-e10",
+      "surfaceForm": "consensus",
+      "type": "word",
+      "meaning": "sự đồng thuận",
+      "partOfSpeech": "noun",
+      "example": "The council reached consensus on repairing the playground.",
+      "exampleTranslation": "Hội đồng đạt đồng thuận về sửa sân chơi."
+    },
+    {
+      "entryId": "ext-b2-d004-e11",
+      "surfaceForm": "minority",
+      "type": "word",
+      "meaning": "thiểu số",
+      "partOfSpeech": "noun",
+      "example": "A minority preferred to keep the square unchanged.",
+      "exampleTranslation": "Một thiểu số muốn giữ nguyên quảng trường."
+    },
+    {
+      "entryId": "ext-b2-d004-e12",
+      "surfaceForm": "majority",
+      "type": "word",
+      "meaning": "đa số",
+      "partOfSpeech": "noun",
+      "example": "The majority supported better lighting near the entrance.",
+      "exampleTranslation": "Đa số ủng hộ cải thiện đèn gần lối vào."
+    },
+    {
+      "entryId": "ext-b2-d004-e13",
+      "surfaceForm": "inclusion",
+      "type": "word",
+      "meaning": "sự bao gồm, tạo cơ hội tham gia",
+      "partOfSpeech": "noun",
+      "example": "Real inclusion requires more than an open invitation.",
+      "exampleTranslation": "Sự tham gia đầy đủ đòi hỏi hơn một lời mời mở."
+    },
+    {
+      "entryId": "ext-b2-d004-e14",
+      "surfaceForm": "exclude",
+      "type": "word",
+      "meaning": "loại khỏi",
+      "partOfSpeech": "verb",
+      "example": "Evening-only meetings can exclude people with childcare duties.",
+      "exampleTranslation": "Chỉ họp tối có thể loại người phải chăm con."
+    },
+    {
+      "entryId": "ext-b2-d004-e15",
+      "surfaceForm": "consult",
+      "type": "word",
+      "meaning": "tham khảo ý kiến",
+      "partOfSpeech": "verb",
+      "example": "Designers consult local users before changing the entrance.",
+      "exampleTranslation": "Nhà thiết kế hỏi người dùng địa phương trước khi đổi lối vào."
+    },
+    {
+      "entryId": "ext-b2-d004-e16",
+      "surfaceForm": "summarize",
+      "type": "word",
+      "meaning": "tóm tắt",
+      "partOfSpeech": "verb",
+      "example": "The report will summarize comments without naming respondents.",
+      "exampleTranslation": "Báo cáo sẽ tóm tắt ý kiến mà không nêu tên người trả lời."
+    },
+    {
+      "entryId": "ext-b2-d004-e17",
+      "surfaceForm": "acknowledge",
+      "type": "word",
+      "meaning": "thừa nhận",
+      "partOfSpeech": "verb",
+      "example": "Officials acknowledge that some residents remain unheard.",
+      "exampleTranslation": "Giới chức thừa nhận vài cư dân vẫn chưa được lắng nghe."
+    },
+    {
+      "entryId": "ext-b2-d004-e18",
+      "surfaceForm": "reach",
+      "type": "word",
+      "meaning": "tiếp cận",
+      "partOfSpeech": "verb",
+      "example": "The survey failed to reach many evening workers.",
+      "exampleTranslation": "Khảo sát chưa tiếp cận nhiều người làm buổi tối."
+    },
+    {
+      "entryId": "ext-b2-d004-e19",
+      "surfaceForm": "accessible",
+      "type": "word",
+      "meaning": "có thể tiếp cận",
+      "partOfSpeech": "adjective",
+      "example": "An accessible meeting location improved attendance.",
+      "exampleTranslation": "Địa điểm họp dễ tiếp cận giúp tăng số người dự."
+    },
+    {
+      "entryId": "ext-b2-d004-e20",
+      "surfaceForm": "representation",
+      "type": "word",
+      "meaning": "sự đại diện",
+      "partOfSpeech": "noun",
+      "example": "The group questioned the representation of younger residents.",
+      "exampleTranslation": "Nhóm chất vấn mức đại diện của cư dân trẻ."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy expansion B2",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

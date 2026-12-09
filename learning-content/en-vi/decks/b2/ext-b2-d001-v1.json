@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-b2-d001",
+  "version": 1,
+  "level": "B2",
+  "title": "Evaluating a Pilot Project",
+  "topicIds": [
+    "evaluation"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-b2-d001-e01",
+      "surfaceForm": "trial",
+      "type": "word",
+      "meaning": "đợt thử nghiệm",
+      "partOfSpeech": "noun",
+      "example": "The trial covered routes outside the city center.",
+      "exampleTranslation": "Đợt thử nghiệm bao gồm các tuyến ngoài trung tâm."
+    },
+    {
+      "entryId": "ext-b2-d001-e02",
+      "surfaceForm": "evidence",
+      "type": "word",
+      "meaning": "bằng chứng",
+      "partOfSpeech": "noun",
+      "example": "We need evidence that travel habits actually changed.",
+      "exampleTranslation": "Chúng ta cần bằng chứng thói quen đi lại thực sự thay đổi."
+    },
+    {
+      "entryId": "ext-b2-d001-e03",
+      "surfaceForm": "outcome",
+      "type": "word",
+      "meaning": "kết quả",
+      "partOfSpeech": "noun",
+      "example": "A crowded bus was not the only desired outcome.",
+      "exampleTranslation": "Xe buýt đông không phải kết quả mong muốn duy nhất."
+    },
+    {
+      "entryId": "ext-b2-d001-e04",
+      "surfaceForm": "measure",
+      "type": "word",
+      "meaning": "đo lường",
+      "partOfSpeech": "verb",
+      "example": "They measure traffic at the same locations each week.",
+      "exampleTranslation": "Họ đo lưu lượng xe ở cùng vị trí mỗi tuần."
+    },
+    {
+      "entryId": "ext-b2-d001-e05",
+      "surfaceForm": "compare",
+      "type": "word",
+      "meaning": "so sánh",
+      "partOfSpeech": "verb",
+      "example": "Analysts compare the figures with last year's records.",
+      "exampleTranslation": "Các nhà phân tích so số liệu với hồ sơ năm trước."
+    },
+    {
+      "entryId": "ext-b2-d001-e06",
+      "surfaceForm": "assumption",
+      "type": "word",
+      "meaning": "giả định",
+      "partOfSpeech": "noun",
+      "example": "The plan rests on an assumption about commuter behavior.",
+      "exampleTranslation": "Kế hoạch dựa trên một giả định về hành vi người đi làm."
+    },
+    {
+      "entryId": "ext-b2-d001-e07",
+      "surfaceForm": "reliable",
+      "type": "word",
+      "meaning": "đáng tin cậy",
+      "partOfSpeech": "adjective",
+      "example": "A reliable schedule matters more than free tickets here.",
+      "exampleTranslation": "Lịch xe đáng tin quan trọng hơn vé miễn phí ở đây."
+    },
+    {
+      "entryId": "ext-b2-d001-e08",
+      "surfaceForm": "barrier",
+      "type": "word",
+      "meaning": "trở ngại",
+      "partOfSpeech": "noun",
+      "example": "The long walk remains a barrier for some passengers.",
+      "exampleTranslation": "Quãng đi bộ dài vẫn là trở ngại với một số khách."
+    },
+    {
+      "entryId": "ext-b2-d001-e09",
+      "surfaceForm": "demand",
+      "type": "word",
+      "meaning": "nhu cầu",
+      "partOfSpeech": "noun",
+      "example": "Evening demand increased after the factory changed its shifts.",
+      "exampleTranslation": "Nhu cầu buổi tối tăng sau khi nhà máy đổi ca."
+    },
+    {
+      "entryId": "ext-b2-d001-e10",
+      "surfaceForm": "peak",
+      "type": "word",
+      "meaning": "cao điểm",
+      "partOfSpeech": "adjective",
+      "example": "Extra buses run during peak travel periods.",
+      "exampleTranslation": "Xe buýt bổ sung chạy trong các khung giờ cao điểm."
+    },
+    {
+      "entryId": "ext-b2-d001-e11",
+      "surfaceForm": "capacity",
+      "type": "word",
+      "meaning": "sức chứa",
+      "partOfSpeech": "noun",
+      "example": "The new vehicle has greater capacity but higher costs.",
+      "exampleTranslation": "Xe mới có sức chứa lớn hơn nhưng chi phí cao hơn."
+    },
+    {
+      "entryId": "ext-b2-d001-e12",
+      "surfaceForm": "extend",
+      "type": "word",
+      "meaning": "kéo dài, mở rộng",
+      "partOfSpeech": "verb",
+      "example": "Officials may extend the service to nearby villages.",
+      "exampleTranslation": "Giới chức có thể mở rộng dịch vụ đến làng lân cận."
+    },
+    {
+      "entryId": "ext-b2-d001-e13",
+      "surfaceForm": "monitor",
+      "type": "word",
+      "meaning": "theo dõi",
+      "partOfSpeech": "verb",
+      "example": "Volunteers monitor conditions at the busiest stops.",
+      "exampleTranslation": "Tình nguyện viên theo dõi điều kiện tại các trạm đông nhất."
+    },
+    {
+      "entryId": "ext-b2-d001-e14",
+      "surfaceForm": "representative",
+      "type": "word",
+      "meaning": "có tính đại diện",
+      "partOfSpeech": "adjective",
+      "example": "The survey needs a representative group of passengers.",
+      "exampleTranslation": "Khảo sát cần nhóm hành khách có tính đại diện."
+    },
+    {
+      "entryId": "ext-b2-d001-e15",
+      "surfaceForm": "respondent",
+      "type": "word",
+      "meaning": "người trả lời khảo sát",
+      "partOfSpeech": "noun",
+      "example": "Each respondent described their usual journey to work.",
+      "exampleTranslation": "Mỗi người trả lời mô tả chuyến đi làm thường lệ."
+    },
+    {
+      "entryId": "ext-b2-d001-e16",
+      "surfaceForm": "frequency",
+      "type": "word",
+      "meaning": "tần suất",
+      "partOfSpeech": "noun",
+      "example": "Higher frequency reduced the average waiting time.",
+      "exampleTranslation": "Tần suất cao hơn làm giảm thời gian chờ trung bình."
+    },
+    {
+      "entryId": "ext-b2-d001-e17",
+      "surfaceForm": "accessible",
+      "type": "word",
+      "meaning": "dễ tiếp cận",
+      "partOfSpeech": "adjective",
+      "example": "The station is accessible from both sides of town.",
+      "exampleTranslation": "Có thể đến ga từ cả hai phía thị trấn."
+    },
+    {
+      "entryId": "ext-b2-d001-e18",
+      "surfaceForm": "objective",
+      "type": "word",
+      "meaning": "mục tiêu",
+      "partOfSpeech": "noun",
+      "example": "The main objective was to reduce car trips.",
+      "exampleTranslation": "Mục tiêu chính là giảm các chuyến đi ô tô."
+    },
+    {
+      "entryId": "ext-b2-d001-e19",
+      "surfaceForm": "limitation",
+      "type": "word",
+      "meaning": "hạn chế",
+      "partOfSpeech": "noun",
+      "example": "One limitation was the unusually mild weather.",
+      "exampleTranslation": "Một hạn chế là thời tiết ôn hòa bất thường."
+    },
+    {
+      "entryId": "ext-b2-d001-e20",
+      "surfaceForm": "assessment",
+      "type": "word",
+      "meaning": "sự đánh giá",
+      "partOfSpeech": "noun",
+      "example": "The assessment included interviews as well as traffic counts.",
+      "exampleTranslation": "Việc đánh giá gồm phỏng vấn lẫn đếm xe."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy expansion B2",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

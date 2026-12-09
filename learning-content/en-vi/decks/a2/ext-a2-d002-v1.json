@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-a2-d002",
+  "version": 1,
+  "level": "A2",
+  "title": "At the Swimming Pool",
+  "topicIds": [
+    "sports"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-a2-d002-01",
+      "surfaceForm": "pool",
+      "meaning": "bể bơi",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The pool closes at nine tonight.",
+      "exampleTranslation": "Tối nay bể bơi đóng cửa lúc chín giờ."
+    },
+    {
+      "entryId": "ext-a2-d002-02",
+      "surfaceForm": "swimmer",
+      "meaning": "người bơi",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Each swimmer must use the correct lane.",
+      "exampleTranslation": "Mỗi người bơi phải dùng đúng làn."
+    },
+    {
+      "entryId": "ext-a2-d002-03",
+      "surfaceForm": "swimsuit",
+      "meaning": "đồ bơi",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "My swimsuit is still wet.",
+      "exampleTranslation": "Đồ bơi của tôi vẫn ướt."
+    },
+    {
+      "entryId": "ext-a2-d002-04",
+      "surfaceForm": "swimming cap",
+      "meaning": "mũ bơi",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "She keeps her swimming cap in a side pocket.",
+      "exampleTranslation": "Cô ấy để mũ bơi trong túi bên."
+    },
+    {
+      "entryId": "ext-a2-d002-05",
+      "surfaceForm": "goggles",
+      "meaning": "kính bơi",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "These goggles keep water out of my eyes.",
+      "exampleTranslation": "Chiếc kính bơi này ngăn nước vào mắt tôi."
+    },
+    {
+      "entryId": "ext-a2-d002-06",
+      "surfaceForm": "towel",
+      "meaning": "khăn tắm",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Bring a dry towel for after your swim.",
+      "exampleTranslation": "Hãy mang khăn khô để dùng sau khi bơi."
+    },
+    {
+      "entryId": "ext-a2-d002-07",
+      "surfaceForm": "locker",
+      "meaning": "tủ có khóa",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Leave your bag in a locker.",
+      "exampleTranslation": "Hãy để túi trong tủ có khóa."
+    },
+    {
+      "entryId": "ext-a2-d002-08",
+      "surfaceForm": "shower",
+      "meaning": "vòi sen",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "There is a shower near the changing room.",
+      "exampleTranslation": "Có vòi sen gần phòng thay đồ."
+    },
+    {
+      "entryId": "ext-a2-d002-09",
+      "surfaceForm": "locker room",
+      "meaning": "phòng thay đồ",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "The locker room is on the left.",
+      "exampleTranslation": "Phòng thay đồ ở bên trái."
+    },
+    {
+      "entryId": "ext-a2-d002-10",
+      "surfaceForm": "lifeguard",
+      "meaning": "nhân viên cứu hộ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Ask the lifeguard before entering the deep end.",
+      "exampleTranslation": "Hãy hỏi nhân viên cứu hộ trước khi xuống chỗ nước sâu."
+    },
+    {
+      "entryId": "ext-a2-d002-11",
+      "surfaceForm": "shallow",
+      "meaning": "nông",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Children practice in the shallow pool.",
+      "exampleTranslation": "Trẻ em tập ở bể nông."
+    },
+    {
+      "entryId": "ext-a2-d002-12",
+      "surfaceForm": "deep",
+      "meaning": "sâu",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "This part is too deep for me.",
+      "exampleTranslation": "Chỗ này quá sâu đối với tôi."
+    },
+    {
+      "entryId": "ext-a2-d002-13",
+      "surfaceForm": "lane",
+      "meaning": "làn bơi",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The first lane is for slow swimmers.",
+      "exampleTranslation": "Làn đầu tiên dành cho người bơi chậm."
+    },
+    {
+      "entryId": "ext-a2-d002-14",
+      "surfaceForm": "float",
+      "meaning": "nổi",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "I can float on my back.",
+      "exampleTranslation": "Tôi có thể nằm ngửa nổi trên nước."
+    },
+    {
+      "entryId": "ext-a2-d002-15",
+      "surfaceForm": "kick",
+      "meaning": "đạp chân",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Try to kick gently under the water.",
+      "exampleTranslation": "Hãy thử đạp chân nhẹ dưới nước."
+    },
+    {
+      "entryId": "ext-a2-d002-16",
+      "surfaceForm": "breathe",
+      "meaning": "thở",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Remember to breathe regularly.",
+      "exampleTranslation": "Hãy nhớ thở đều."
+    },
+    {
+      "entryId": "ext-a2-d002-17",
+      "surfaceForm": "splash",
+      "meaning": "làm bắn nước",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Please do not splash people beside you.",
+      "exampleTranslation": "Vui lòng đừng làm bắn nước vào người bên cạnh."
+    },
+    {
+      "entryId": "ext-a2-d002-18",
+      "surfaceForm": "slippery",
+      "meaning": "trơn",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The floor is slippery near the steps.",
+      "exampleTranslation": "Sàn gần bậc thang bị trơn."
+    },
+    {
+      "entryId": "ext-a2-d002-19",
+      "surfaceForm": "pass",
+      "meaning": "thẻ ra vào",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "My monthly pass expires tomorrow.",
+      "exampleTranslation": "Thẻ tháng của tôi hết hạn ngày mai."
+    },
+    {
+      "entryId": "ext-a2-d002-20",
+      "surfaceForm": "lesson",
+      "meaning": "buổi học",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Our swimming lesson starts at ten.",
+      "exampleTranslation": "Buổi học bơi của chúng tôi bắt đầu lúc mười giờ."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root independent language review and d004 POS peer confirmation; /root/author_a2 full contextual reread and fresh Vietnam content gate",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

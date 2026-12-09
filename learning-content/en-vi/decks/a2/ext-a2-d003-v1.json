@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-a2-d003",
+  "version": 1,
+  "level": "A2",
+  "title": "Buying Used Furniture",
+  "topicIds": [
+    "shopping"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-a2-d003-01",
+      "surfaceForm": "used",
+      "meaning": "đã qua sử dụng",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "We bought a used sofa for the living room.",
+      "exampleTranslation": "Chúng tôi mua ghế sofa đã qua sử dụng cho phòng khách."
+    },
+    {
+      "entryId": "ext-a2-d003-02",
+      "surfaceForm": "furniture",
+      "meaning": "đồ nội thất",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The store sells furniture for small homes.",
+      "exampleTranslation": "Cửa hàng bán đồ nội thất cho nhà nhỏ."
+    },
+    {
+      "entryId": "ext-a2-d003-03",
+      "surfaceForm": "wooden",
+      "meaning": "bằng gỗ",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "A wooden chair stood beside the desk.",
+      "exampleTranslation": "Một chiếc ghế gỗ đặt cạnh bàn."
+    },
+    {
+      "entryId": "ext-a2-d003-04",
+      "surfaceForm": "drawer",
+      "meaning": "ngăn kéo",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The top drawer holds my pens.",
+      "exampleTranslation": "Ngăn kéo trên cùng đựng bút của tôi."
+    },
+    {
+      "entryId": "ext-a2-d003-05",
+      "surfaceForm": "shelf",
+      "meaning": "kệ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "This shelf is strong enough for our books.",
+      "exampleTranslation": "Chiếc kệ này đủ chắc để đựng sách của chúng tôi."
+    },
+    {
+      "entryId": "ext-a2-d003-06",
+      "surfaceForm": "width",
+      "meaning": "chiều rộng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "What is the width of the desk?",
+      "exampleTranslation": "Chiều rộng của chiếc bàn là bao nhiêu?"
+    },
+    {
+      "entryId": "ext-a2-d003-07",
+      "surfaceForm": "height",
+      "meaning": "chiều cao",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Measure the height before choosing a chair.",
+      "exampleTranslation": "Hãy đo chiều cao trước khi chọn ghế."
+    },
+    {
+      "entryId": "ext-a2-d003-08",
+      "surfaceForm": "tape measure",
+      "meaning": "thước dây",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "I borrowed a tape measure from the seller.",
+      "exampleTranslation": "Tôi mượn người bán một chiếc thước dây."
+    },
+    {
+      "entryId": "ext-a2-d003-09",
+      "surfaceForm": "scratch",
+      "meaning": "vết xước",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "There is a scratch on the table.",
+      "exampleTranslation": "Có một vết xước trên bàn."
+    },
+    {
+      "entryId": "ext-a2-d003-10",
+      "surfaceForm": "mark",
+      "meaning": "vết",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A cup left a mark on the wood.",
+      "exampleTranslation": "Một chiếc tách để lại vết trên gỗ."
+    },
+    {
+      "entryId": "ext-a2-d003-11",
+      "surfaceForm": "condition",
+      "meaning": "tình trạng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The bookcase is in good condition.",
+      "exampleTranslation": "Tủ sách còn trong tình trạng tốt."
+    },
+    {
+      "entryId": "ext-a2-d003-12",
+      "surfaceForm": "sturdy",
+      "meaning": "chắc chắn",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "We need a sturdy table for the printer.",
+      "exampleTranslation": "Chúng tôi cần bàn chắc chắn để đặt máy in."
+    },
+    {
+      "entryId": "ext-a2-d003-13",
+      "surfaceForm": "loose",
+      "meaning": "lỏng",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "One chair leg feels loose.",
+      "exampleTranslation": "Một chân ghế có vẻ bị lỏng."
+    },
+    {
+      "entryId": "ext-a2-d003-14",
+      "surfaceForm": "tighten",
+      "meaning": "siết chặt",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "The owner can tighten that screw.",
+      "exampleTranslation": "Chủ cửa hàng có thể siết chặt con vít đó."
+    },
+    {
+      "entryId": "ext-a2-d003-15",
+      "surfaceForm": "fit",
+      "meaning": "vừa",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "The cabinet will not fit through this door.",
+      "exampleTranslation": "Chiếc tủ sẽ không lọt qua cửa này."
+    },
+    {
+      "entryId": "ext-a2-d003-16",
+      "surfaceForm": "carry",
+      "meaning": "khiêng, mang",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Two people can carry this desk.",
+      "exampleTranslation": "Hai người có thể khiêng chiếc bàn này."
+    },
+    {
+      "entryId": "ext-a2-d003-17",
+      "surfaceForm": "assemble",
+      "meaning": "lắp ráp",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "We will assemble the shelves tonight.",
+      "exampleTranslation": "Tối nay chúng tôi sẽ lắp các kệ."
+    },
+    {
+      "entryId": "ext-a2-d003-18",
+      "surfaceForm": "secondhand",
+      "meaning": "cũ, đã qua sử dụng",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "She found a secondhand lamp online.",
+      "exampleTranslation": "Cô ấy tìm thấy đèn cũ trên mạng."
+    },
+    {
+      "entryId": "ext-a2-d003-19",
+      "surfaceForm": "seller",
+      "meaning": "người bán",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The seller sent more photos of the chair.",
+      "exampleTranslation": "Người bán gửi thêm ảnh của chiếc ghế."
+    },
+    {
+      "entryId": "ext-a2-d003-20",
+      "surfaceForm": "pickup",
+      "meaning": "việc đến lấy hàng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Pickup is available on Saturday afternoon.",
+      "exampleTranslation": "Có thể đến lấy hàng vào chiều thứ Bảy."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root independent language review and d004 POS peer confirmation; /root/author_a2 full contextual reread and fresh Vietnam content gate",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

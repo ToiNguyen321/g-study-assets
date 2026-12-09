@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-a1-d003",
+  "version": 1,
+  "level": "A1",
+  "title": "Getting Dressed for the Day",
+  "topicIds": [
+    "clothing"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-a1-d003-e01",
+      "surfaceForm": "shirt",
+      "type": "word",
+      "meaning": "áo sơ mi",
+      "partOfSpeech": "noun",
+      "example": "This shirt has two small pockets.",
+      "exampleTranslation": "Chiếc áo sơ mi này có hai túi nhỏ."
+    },
+    {
+      "entryId": "ext-a1-d003-e02",
+      "surfaceForm": "T-shirt",
+      "type": "word",
+      "meaning": "áo phông",
+      "partOfSpeech": "noun",
+      "example": "I wear a white T-shirt to the park.",
+      "exampleTranslation": "Tôi mặc áo phông trắng đi công viên."
+    },
+    {
+      "entryId": "ext-a1-d003-e03",
+      "surfaceForm": "pants",
+      "type": "word",
+      "meaning": "quần dài",
+      "partOfSpeech": "noun",
+      "example": "My brown pants are on the bed.",
+      "exampleTranslation": "Quần dài màu nâu của tôi ở trên giường."
+    },
+    {
+      "entryId": "ext-a1-d003-e04",
+      "surfaceForm": "jeans",
+      "type": "word",
+      "meaning": "quần bò",
+      "partOfSpeech": "noun",
+      "example": "These jeans are too long for me.",
+      "exampleTranslation": "Chiếc quần bò này quá dài với tôi."
+    },
+    {
+      "entryId": "ext-a1-d003-e05",
+      "surfaceForm": "shorts",
+      "type": "word",
+      "meaning": "quần đùi",
+      "partOfSpeech": "noun",
+      "example": "He wears shorts on hot days.",
+      "exampleTranslation": "Cậu ấy mặc quần đùi vào những ngày nóng."
+    },
+    {
+      "entryId": "ext-a1-d003-e06",
+      "surfaceForm": "skirt",
+      "type": "word",
+      "meaning": "chân váy",
+      "partOfSpeech": "noun",
+      "example": "Her skirt has a flower on it.",
+      "exampleTranslation": "Chân váy của cô ấy có hình một bông hoa."
+    },
+    {
+      "entryId": "ext-a1-d003-e07",
+      "surfaceForm": "dress",
+      "type": "word",
+      "meaning": "váy liền",
+      "partOfSpeech": "noun",
+      "example": "My sister chooses a blue dress.",
+      "exampleTranslation": "Chị tôi chọn một chiếc váy liền màu xanh dương."
+    },
+    {
+      "entryId": "ext-a1-d003-e08",
+      "surfaceForm": "sweater",
+      "type": "word",
+      "meaning": "áo len",
+      "partOfSpeech": "noun",
+      "example": "Take a sweater for the cool evening.",
+      "exampleTranslation": "Hãy mang áo len cho buổi tối se lạnh."
+    },
+    {
+      "entryId": "ext-a1-d003-e09",
+      "surfaceForm": "jacket",
+      "type": "word",
+      "meaning": "áo khoác",
+      "partOfSpeech": "noun",
+      "example": "I hang my jacket by the door.",
+      "exampleTranslation": "Tôi treo áo khoác cạnh cửa."
+    },
+    {
+      "entryId": "ext-a1-d003-e10",
+      "surfaceForm": "coat",
+      "type": "word",
+      "meaning": "áo khoác dày",
+      "partOfSpeech": "noun",
+      "example": "Your coat is warm but heavy.",
+      "exampleTranslation": "Áo khoác của bạn ấm nhưng nặng."
+    },
+    {
+      "entryId": "ext-a1-d003-e11",
+      "surfaceForm": "sock",
+      "type": "word",
+      "meaning": "tất",
+      "partOfSpeech": "noun",
+      "example": "One sock is missing from the pair.",
+      "exampleTranslation": "Một chiếc tất trong đôi đã bị mất."
+    },
+    {
+      "entryId": "ext-a1-d003-e12",
+      "surfaceForm": "shoe",
+      "type": "word",
+      "meaning": "giày",
+      "partOfSpeech": "noun",
+      "example": "There is sand in my shoe.",
+      "exampleTranslation": "Có cát trong giày tôi."
+    },
+    {
+      "entryId": "ext-a1-d003-e13",
+      "surfaceForm": "boot",
+      "type": "word",
+      "meaning": "ủng",
+      "partOfSpeech": "noun",
+      "example": "This boot keeps my foot dry.",
+      "exampleTranslation": "Chiếc ủng này giữ chân tôi khô ráo."
+    },
+    {
+      "entryId": "ext-a1-d003-e14",
+      "surfaceForm": "hat",
+      "type": "word",
+      "meaning": "mũ",
+      "partOfSpeech": "noun",
+      "example": "Dad takes his hat off indoors.",
+      "exampleTranslation": "Bố bỏ mũ khi ở trong nhà."
+    },
+    {
+      "entryId": "ext-a1-d003-e15",
+      "surfaceForm": "cap",
+      "type": "word",
+      "meaning": "mũ lưỡi trai",
+      "partOfSpeech": "noun",
+      "example": "My cap has the team name on it.",
+      "exampleTranslation": "Mũ lưỡi trai của tôi có tên đội bóng."
+    },
+    {
+      "entryId": "ext-a1-d003-e16",
+      "surfaceForm": "scarf",
+      "type": "word",
+      "meaning": "khăn quàng",
+      "partOfSpeech": "noun",
+      "example": "Wrap the scarf around your neck.",
+      "exampleTranslation": "Hãy quấn khăn quanh cổ."
+    },
+    {
+      "entryId": "ext-a1-d003-e17",
+      "surfaceForm": "glove",
+      "type": "word",
+      "meaning": "găng tay",
+      "partOfSpeech": "noun",
+      "example": "I find one glove in the snow.",
+      "exampleTranslation": "Tôi tìm thấy một chiếc găng tay trong tuyết."
+    },
+    {
+      "entryId": "ext-a1-d003-e18",
+      "surfaceForm": "belt",
+      "type": "word",
+      "meaning": "thắt lưng",
+      "partOfSpeech": "noun",
+      "example": "This belt is too big for my pants.",
+      "exampleTranslation": "Thắt lưng này quá lớn so với quần tôi."
+    },
+    {
+      "entryId": "ext-a1-d003-e19",
+      "surfaceForm": "button",
+      "type": "word",
+      "meaning": "cúc áo",
+      "partOfSpeech": "noun",
+      "example": "A button falls off my shirt.",
+      "exampleTranslation": "Một chiếc cúc rơi khỏi áo sơ mi tôi."
+    },
+    {
+      "entryId": "ext-a1-d003-e20",
+      "surfaceForm": "pocket",
+      "type": "word",
+      "meaning": "túi quần áo",
+      "partOfSpeech": "noun",
+      "example": "Keep the key in your pocket.",
+      "exampleTranslation": "Hãy giữ chìa khóa trong túi áo quần."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy expansion A1",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

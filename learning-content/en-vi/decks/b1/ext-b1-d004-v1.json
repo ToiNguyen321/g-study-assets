@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-b1-d004",
+  "version": 1,
+  "level": "B1",
+  "title": "Taking a Restful Break",
+  "topicIds": [
+    "wellbeing"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-b1-d004-e01",
+      "surfaceForm": "break",
+      "type": "word",
+      "meaning": "giờ nghỉ",
+      "partOfSpeech": "noun",
+      "example": "Our break lasts twenty minutes.",
+      "exampleTranslation": "Giờ nghỉ của chúng tôi kéo dài hai mươi phút."
+    },
+    {
+      "entryId": "ext-b1-d004-e02",
+      "surfaceForm": "stretch",
+      "type": "word",
+      "meaning": "duỗi cơ thể",
+      "partOfSpeech": "verb",
+      "example": "I stretch after long meetings.",
+      "exampleTranslation": "Tôi duỗi người sau các buổi họp dài."
+    },
+    {
+      "entryId": "ext-b1-d004-e03",
+      "surfaceForm": "stiff",
+      "type": "word",
+      "meaning": "cứng; khó cử động",
+      "partOfSpeech": "adjective",
+      "example": "My shoulders feel stiff today.",
+      "exampleTranslation": "Hôm nay vai tôi thấy cứng."
+    },
+    {
+      "entryId": "ext-b1-d004-e04",
+      "surfaceForm": "refresh",
+      "type": "word",
+      "meaning": "làm tỉnh táo trở lại",
+      "partOfSpeech": "verb",
+      "example": "A short walk refreshes me.",
+      "exampleTranslation": "Đi bộ một lát giúp tôi tỉnh táo."
+    },
+    {
+      "entryId": "ext-b1-d004-e05",
+      "surfaceForm": "distraction",
+      "type": "word",
+      "meaning": "điều gây xao nhãng",
+      "partOfSpeech": "noun",
+      "example": "Notifications are a constant distraction.",
+      "exampleTranslation": "Thông báo liên tục gây xao nhãng."
+    },
+    {
+      "entryId": "ext-b1-d004-e06",
+      "surfaceForm": "concentrate",
+      "type": "word",
+      "meaning": "tập trung",
+      "partOfSpeech": "verb",
+      "example": "I concentrate better after resting.",
+      "exampleTranslation": "Sau khi nghỉ tôi tập trung tốt hơn."
+    },
+    {
+      "entryId": "ext-b1-d004-e07",
+      "surfaceForm": "restless",
+      "type": "word",
+      "meaning": "bồn chồn",
+      "partOfSpeech": "adjective",
+      "example": "She felt restless indoors.",
+      "exampleTranslation": "Cô ấy thấy bồn chồn khi ở trong nhà."
+    },
+    {
+      "entryId": "ext-b1-d004-e08",
+      "surfaceForm": "calm",
+      "type": "word",
+      "meaning": "bình tĩnh; yên tĩnh",
+      "partOfSpeech": "adjective",
+      "example": "The courtyard feels calm today.",
+      "exampleTranslation": "Hôm nay sân trong có vẻ yên tĩnh."
+    },
+    {
+      "entryId": "ext-b1-d004-e09",
+      "surfaceForm": "breathe",
+      "type": "word",
+      "meaning": "thở",
+      "partOfSpeech": "verb",
+      "example": "Pause and breathe slowly.",
+      "exampleTranslation": "Hãy dừng lại và thở chậm."
+    },
+    {
+      "entryId": "ext-b1-d004-e10",
+      "surfaceForm": "fresh air",
+      "type": "phrase",
+      "meaning": "không khí trong lành",
+      "partOfSpeech": "noun phrase",
+      "example": "We went outside for fresh air.",
+      "exampleTranslation": "Chúng tôi ra ngoài hít không khí trong lành."
+    },
+    {
+      "entryId": "ext-b1-d004-e11",
+      "surfaceForm": "routine",
+      "type": "word",
+      "meaning": "thói quen thường lệ",
+      "partOfSpeech": "noun",
+      "example": "A flexible routine suits me.",
+      "exampleTranslation": "Một nếp sinh hoạt linh hoạt hợp với tôi."
+    },
+    {
+      "entryId": "ext-b1-d004-e12",
+      "surfaceForm": "habit",
+      "type": "word",
+      "meaning": "thói quen",
+      "partOfSpeech": "noun",
+      "example": "Checking messages became a habit.",
+      "exampleTranslation": "Kiểm tra tin nhắn trở thành thói quen."
+    },
+    {
+      "entryId": "ext-b1-d004-e13",
+      "surfaceForm": "switch off",
+      "type": "phrase",
+      "meaning": "tắt",
+      "partOfSpeech": "phrasal verb",
+      "example": "Switch off the screen briefly.",
+      "exampleTranslation": "Hãy tắt màn hình một lúc."
+    },
+    {
+      "entryId": "ext-b1-d004-e14",
+      "surfaceForm": "step away",
+      "type": "phrase",
+      "meaning": "tạm rời khỏi",
+      "partOfSpeech": "phrasal verb",
+      "example": "Step away from your desk.",
+      "exampleTranslation": "Hãy tạm rời bàn làm việc."
+    },
+    {
+      "entryId": "ext-b1-d004-e15",
+      "surfaceForm": "recharge",
+      "type": "word",
+      "meaning": "lấy lại năng lượng",
+      "partOfSpeech": "verb",
+      "example": "Quiet time helps me recharge.",
+      "exampleTranslation": "Thời gian yên tĩnh giúp tôi lấy lại năng lượng."
+    },
+    {
+      "entryId": "ext-b1-d004-e16",
+      "surfaceForm": "energy",
+      "type": "word",
+      "meaning": "năng lượng; sức lực",
+      "partOfSpeech": "noun",
+      "example": "My energy returned after lunch.",
+      "exampleTranslation": "Sau bữa trưa tôi lấy lại sức."
+    },
+    {
+      "entryId": "ext-b1-d004-e17",
+      "surfaceForm": "comfort",
+      "type": "word",
+      "meaning": "sự thoải mái",
+      "partOfSpeech": "noun",
+      "example": "Adjust the chair for comfort.",
+      "exampleTranslation": "Hãy chỉnh ghế cho thoải mái."
+    },
+    {
+      "entryId": "ext-b1-d004-e18",
+      "surfaceForm": "balance",
+      "type": "word",
+      "meaning": "sự cân bằng",
+      "partOfSpeech": "noun",
+      "example": "I want a better daily balance.",
+      "exampleTranslation": "Tôi muốn nhịp sống hằng ngày cân bằng hơn."
+    },
+    {
+      "entryId": "ext-b1-d004-e19",
+      "surfaceForm": "regularly",
+      "type": "word",
+      "meaning": "đều đặn",
+      "partOfSpeech": "adverb",
+      "example": "We take short breaks regularly.",
+      "exampleTranslation": "Chúng tôi nghỉ ngắn đều đặn."
+    },
+    {
+      "entryId": "ext-b1-d004-e20",
+      "surfaceForm": "notice",
+      "type": "word",
+      "meaning": "nhận thấy",
+      "partOfSpeech": "verb",
+      "example": "Notice how your shoulders feel.",
+      "exampleTranslation": "Hãy chú ý cảm giác ở vai bạn."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_b1",
+    "humanReview": "not-performed; owner accepts AI review",
+    "releaseEligible": true
+  }
+}

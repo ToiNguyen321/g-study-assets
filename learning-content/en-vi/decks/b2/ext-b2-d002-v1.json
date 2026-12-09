@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-b2-d002",
+  "version": 1,
+  "level": "B2",
+  "title": "Designing a Shared Workplace",
+  "topicIds": [
+    "work"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-b2-d002-e01",
+      "surfaceForm": "workstation",
+      "type": "word",
+      "meaning": "vị trí làm việc",
+      "partOfSpeech": "noun",
+      "example": "Each workstation includes a screen and adjustable chair.",
+      "exampleTranslation": "Mỗi vị trí làm việc có màn hình và ghế điều chỉnh được."
+    },
+    {
+      "entryId": "ext-b2-d002-e02",
+      "surfaceForm": "layout",
+      "type": "word",
+      "meaning": "cách bố trí",
+      "partOfSpeech": "noun",
+      "example": "The new layout separates meetings from quiet work.",
+      "exampleTranslation": "Cách bố trí mới tách họp khỏi công việc yên tĩnh."
+    },
+    {
+      "entryId": "ext-b2-d002-e03",
+      "surfaceForm": "attendance",
+      "type": "word",
+      "meaning": "sự có mặt",
+      "partOfSpeech": "noun",
+      "example": "Friday attendance is lower than Tuesday attendance.",
+      "exampleTranslation": "Số người có mặt thứ Sáu thấp hơn thứ Ba."
+    },
+    {
+      "entryId": "ext-b2-d002-e04",
+      "surfaceForm": "average",
+      "type": "word",
+      "meaning": "giá trị trung bình",
+      "partOfSpeech": "noun",
+      "example": "The monthly average hides several extremely busy mornings.",
+      "exampleTranslation": "Giá trị trung bình tháng che khuất vài buổi sáng rất đông."
+    },
+    {
+      "entryId": "ext-b2-d002-e05",
+      "surfaceForm": "allocate",
+      "type": "word",
+      "meaning": "phân bổ",
+      "partOfSpeech": "verb",
+      "example": "Managers allocate desks according to each team's needs.",
+      "exampleTranslation": "Quản lý phân bổ bàn theo nhu cầu từng nhóm."
+    },
+    {
+      "entryId": "ext-b2-d002-e06",
+      "surfaceForm": "reserve",
+      "type": "word",
+      "meaning": "dành riêng, đặt trước",
+      "partOfSpeech": "verb",
+      "example": "Please reserve the large room for equipment checks.",
+      "exampleTranslation": "Hãy dành phòng lớn cho việc kiểm tra thiết bị."
+    },
+    {
+      "entryId": "ext-b2-d002-e07",
+      "surfaceForm": "coordinate",
+      "type": "word",
+      "meaning": "phối hợp",
+      "partOfSpeech": "verb",
+      "example": "Team leaders coordinate meeting days before publishing schedules.",
+      "exampleTranslation": "Trưởng nhóm phối hợp ngày họp trước khi công bố lịch."
+    },
+    {
+      "entryId": "ext-b2-d002-e08",
+      "surfaceForm": "concentration",
+      "type": "word",
+      "meaning": "sự tập trung",
+      "partOfSpeech": "noun",
+      "example": "Frequent conversations interrupted her concentration throughout the morning.",
+      "exampleTranslation": "Trò chuyện thường xuyên làm gián đoạn sự tập trung cả sáng của cô."
+    },
+    {
+      "entryId": "ext-b2-d002-e09",
+      "surfaceForm": "interruption",
+      "type": "word",
+      "meaning": "sự gián đoạn",
+      "partOfSpeech": "noun",
+      "example": "One interruption can delay a complicated review.",
+      "exampleTranslation": "Một lần gián đoạn có thể làm chậm việc rà soát phức tạp."
+    },
+    {
+      "entryId": "ext-b2-d002-e10",
+      "surfaceForm": "collaboration",
+      "type": "word",
+      "meaning": "sự cộng tác",
+      "partOfSpeech": "noun",
+      "example": "The shared area supports collaboration between different departments.",
+      "exampleTranslation": "Khu chung hỗ trợ cộng tác giữa các phòng ban."
+    },
+    {
+      "entryId": "ext-b2-d002-e11",
+      "surfaceForm": "privacy",
+      "type": "word",
+      "meaning": "sự riêng tư",
+      "partOfSpeech": "noun",
+      "example": "Employees need privacy for sensitive client calls.",
+      "exampleTranslation": "Nhân viên cần riêng tư khi gọi khách về việc nhạy cảm."
+    },
+    {
+      "entryId": "ext-b2-d002-e12",
+      "surfaceForm": "adjustment",
+      "type": "word",
+      "meaning": "sự điều chỉnh",
+      "partOfSpeech": "noun",
+      "example": "A small adjustment made the desk more comfortable.",
+      "exampleTranslation": "Một điều chỉnh nhỏ khiến bàn thoải mái hơn."
+    },
+    {
+      "entryId": "ext-b2-d002-e13",
+      "surfaceForm": "flexibility",
+      "type": "word",
+      "meaning": "sự linh hoạt",
+      "partOfSpeech": "noun",
+      "example": "Flexibility works best when expectations are clearly stated.",
+      "exampleTranslation": "Sự linh hoạt hiệu quả nhất khi kỳ vọng được nêu rõ."
+    },
+    {
+      "entryId": "ext-b2-d002-e14",
+      "surfaceForm": "permanent",
+      "type": "word",
+      "meaning": "cố định lâu dài",
+      "partOfSpeech": "adjective",
+      "example": "Specialist equipment needs a permanent place near the printers.",
+      "exampleTranslation": "Thiết bị chuyên dụng cần vị trí cố định gần máy in."
+    },
+    {
+      "entryId": "ext-b2-d002-e15",
+      "surfaceForm": "temporary",
+      "type": "word",
+      "meaning": "tạm thời",
+      "partOfSpeech": "adjective",
+      "example": "The temporary seating plan lasts until repairs finish.",
+      "exampleTranslation": "Sơ đồ chỗ ngồi tạm thời kéo dài đến khi sửa xong."
+    },
+    {
+      "entryId": "ext-b2-d002-e16",
+      "surfaceForm": "suitable",
+      "type": "word",
+      "meaning": "phù hợp",
+      "partOfSpeech": "adjective",
+      "example": "This room is suitable for reviewing large drawings.",
+      "exampleTranslation": "Phòng này phù hợp để xem xét bản vẽ khổ lớn."
+    },
+    {
+      "entryId": "ext-b2-d002-e17",
+      "surfaceForm": "disruption",
+      "type": "word",
+      "meaning": "sự xáo trộn",
+      "partOfSpeech": "noun",
+      "example": "The move caused less disruption than staff expected.",
+      "exampleTranslation": "Việc chuyển chỗ gây ít xáo trộn hơn nhân viên dự kiến."
+    },
+    {
+      "entryId": "ext-b2-d002-e18",
+      "surfaceForm": "efficient",
+      "type": "word",
+      "meaning": "hiệu quả, ít lãng phí",
+      "partOfSpeech": "adjective",
+      "example": "An efficient office still needs space for unexpected visitors.",
+      "exampleTranslation": "Văn phòng hiệu quả vẫn cần chỗ cho khách bất ngờ."
+    },
+    {
+      "entryId": "ext-b2-d002-e19",
+      "surfaceForm": "proposal",
+      "type": "word",
+      "meaning": "đề xuất",
+      "partOfSpeech": "noun",
+      "example": "The proposal includes fewer desks and better meeting rooms.",
+      "exampleTranslation": "Đề xuất gồm ít bàn hơn và phòng họp tốt hơn."
+    },
+    {
+      "entryId": "ext-b2-d002-e20",
+      "surfaceForm": "compromise",
+      "type": "word",
+      "meaning": "sự thỏa hiệp",
+      "partOfSpeech": "noun",
+      "example": "The final compromise preserved both savings and quiet areas.",
+      "exampleTranslation": "Thỏa hiệp cuối giữ được cả tiết kiệm lẫn khu yên tĩnh."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy expansion B2",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

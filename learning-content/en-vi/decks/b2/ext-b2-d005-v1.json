@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-b2-d005",
+  "version": 1,
+  "level": "B2",
+  "title": "Repair before Replacement",
+  "topicIds": [
+    "technology"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-b2-d005-e01",
+      "surfaceForm": "fault",
+      "type": "word",
+      "meaning": "lỗi hỏng",
+      "partOfSpeech": "noun",
+      "example": "The fault appears only when the device gets warm.",
+      "exampleTranslation": "Lỗi chỉ xuất hiện khi thiết bị nóng lên."
+    },
+    {
+      "entryId": "ext-b2-d005-e02",
+      "surfaceForm": "switch",
+      "type": "word",
+      "meaning": "công tắc",
+      "partOfSpeech": "noun",
+      "example": "A damaged switch prevented the lamp from working.",
+      "exampleTranslation": "Công tắc hỏng khiến đèn không hoạt động."
+    },
+    {
+      "entryId": "ext-b2-d005-e03",
+      "surfaceForm": "component",
+      "type": "word",
+      "meaning": "linh kiện",
+      "partOfSpeech": "noun",
+      "example": "This component is no longer available from the supplier.",
+      "exampleTranslation": "Linh kiện này không còn được nhà cung cấp bán."
+    },
+    {
+      "entryId": "ext-b2-d005-e04",
+      "surfaceForm": "replacement",
+      "type": "word",
+      "meaning": "bộ phận thay thế",
+      "partOfSpeech": "noun",
+      "example": "The replacement costs less than a new lamp.",
+      "exampleTranslation": "Bộ phận thay thế rẻ hơn đèn mới."
+    },
+    {
+      "entryId": "ext-b2-d005-e05",
+      "surfaceForm": "diagnose",
+      "type": "word",
+      "meaning": "chẩn đoán, xác định lỗi",
+      "partOfSpeech": "verb",
+      "example": "A technician helped diagnose the repeated shutdowns.",
+      "exampleTranslation": "Kỹ thuật viên giúp xác định lỗi tắt máy lặp lại."
+    },
+    {
+      "entryId": "ext-b2-d005-e06",
+      "surfaceForm": "inspect",
+      "type": "word",
+      "meaning": "kiểm tra kỹ",
+      "partOfSpeech": "verb",
+      "example": "Professionals inspect the equipment before approving further use.",
+      "exampleTranslation": "Người có chuyên môn kiểm tra thiết bị trước khi cho dùng tiếp."
+    },
+    {
+      "entryId": "ext-b2-d005-e07",
+      "surfaceForm": "qualified",
+      "type": "word",
+      "meaning": "đủ chuyên môn",
+      "partOfSpeech": "adjective",
+      "example": "A qualified electrician handled the dangerous wiring problem.",
+      "exampleTranslation": "Thợ điện đủ chuyên môn xử lý vấn đề dây điện nguy hiểm."
+    },
+    {
+      "entryId": "ext-b2-d005-e08",
+      "surfaceForm": "practical",
+      "type": "word",
+      "meaning": "khả thi trong thực tế",
+      "partOfSpeech": "adjective",
+      "example": "Repair was practical because spare parts were available.",
+      "exampleTranslation": "Sửa chữa khả thi vì có sẵn phụ tùng."
+    },
+    {
+      "entryId": "ext-b2-d005-e09",
+      "surfaceForm": "durable",
+      "type": "word",
+      "meaning": "bền",
+      "partOfSpeech": "adjective",
+      "example": "The durable case survived years of daily use.",
+      "exampleTranslation": "Vỏ bền chịu được nhiều năm sử dụng hằng ngày."
+    },
+    {
+      "entryId": "ext-b2-d005-e10",
+      "surfaceForm": "waste",
+      "type": "word",
+      "meaning": "rác thải",
+      "partOfSpeech": "noun",
+      "example": "Repairing small appliances can reduce unnecessary waste.",
+      "exampleTranslation": "Sửa đồ điện nhỏ có thể giảm rác thải không cần thiết."
+    },
+    {
+      "entryId": "ext-b2-d005-e11",
+      "surfaceForm": "maintenance",
+      "type": "word",
+      "meaning": "việc bảo dưỡng",
+      "partOfSpeech": "noun",
+      "example": "Regular maintenance keeps the shared tools in good condition.",
+      "exampleTranslation": "Bảo dưỡng thường xuyên giữ dụng cụ chung ở tình trạng tốt."
+    },
+    {
+      "entryId": "ext-b2-d005-e12",
+      "surfaceForm": "manual",
+      "type": "word",
+      "meaning": "sách hướng dẫn",
+      "partOfSpeech": "noun",
+      "example": "The manual explains how to identify the model.",
+      "exampleTranslation": "Sách hướng dẫn giải thích cách nhận biết mẫu máy."
+    },
+    {
+      "entryId": "ext-b2-d005-e13",
+      "surfaceForm": "warranty",
+      "type": "word",
+      "meaning": "bảo hành",
+      "partOfSpeech": "noun",
+      "example": "The warranty covers defects but excludes accidental damage.",
+      "exampleTranslation": "Bảo hành gồm lỗi sản phẩm nhưng không gồm hỏng do tai nạn."
+    },
+    {
+      "entryId": "ext-b2-d005-e14",
+      "surfaceForm": "expertise",
+      "type": "word",
+      "meaning": "chuyên môn",
+      "partOfSpeech": "noun",
+      "example": "Some repairs require expertise beyond the volunteers' training.",
+      "exampleTranslation": "Vài việc sửa cần chuyên môn vượt ngoài đào tạo của tình nguyện viên."
+    },
+    {
+      "entryId": "ext-b2-d005-e15",
+      "surfaceForm": "confidence",
+      "type": "word",
+      "meaning": "sự tự tin",
+      "partOfSpeech": "noun",
+      "example": "Understanding the fault increased her confidence in asking questions.",
+      "exampleTranslation": "Hiểu lỗi giúp cô tự tin hơn khi hỏi."
+    },
+    {
+      "entryId": "ext-b2-d005-e16",
+      "surfaceForm": "transaction",
+      "type": "word",
+      "meaning": "giao dịch",
+      "partOfSpeech": "noun",
+      "example": "The visit involved learning rather than a simple transaction.",
+      "exampleTranslation": "Buổi ghé thăm gồm học hỏi thay vì giao dịch đơn giản."
+    },
+    {
+      "entryId": "ext-b2-d005-e17",
+      "surfaceForm": "refer",
+      "type": "word",
+      "meaning": "giới thiệu, chuyển tới",
+      "partOfSpeech": "verb",
+      "example": "Volunteers refer complex repairs to specialist workshops.",
+      "exampleTranslation": "Tình nguyện viên chuyển việc sửa phức tạp đến xưởng chuyên dụng."
+    },
+    {
+      "entryId": "ext-b2-d005-e18",
+      "surfaceForm": "attempt",
+      "type": "word",
+      "meaning": "thử làm",
+      "partOfSpeech": "verb",
+      "example": "They will not attempt work beyond their training.",
+      "exampleTranslation": "Họ sẽ không thử việc ngoài phạm vi được đào tạo."
+    },
+    {
+      "entryId": "ext-b2-d005-e19",
+      "surfaceForm": "restore",
+      "type": "word",
+      "meaning": "khôi phục",
+      "partOfSpeech": "verb",
+      "example": "The repair helped restore the device's original function.",
+      "exampleTranslation": "Việc sửa giúp khôi phục chức năng ban đầu của thiết bị."
+    },
+    {
+      "entryId": "ext-b2-d005-e20",
+      "surfaceForm": "worthwhile",
+      "type": "word",
+      "meaning": "đáng công sức",
+      "partOfSpeech": "adjective",
+      "example": "The owner decided that repair was still worthwhile.",
+      "exampleTranslation": "Chủ đồ quyết định việc sửa vẫn đáng công."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy expansion B2",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-a1-d002",
+  "version": 1,
+  "level": "A1",
+  "title": "Face and Body",
+  "topicIds": [
+    "body"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-a1-d002-e01",
+      "surfaceForm": "head",
+      "type": "word",
+      "meaning": "đầu",
+      "partOfSpeech": "noun",
+      "example": "Put this hat on your head.",
+      "exampleTranslation": "Hãy đội chiếc mũ này lên đầu."
+    },
+    {
+      "entryId": "ext-a1-d002-e02",
+      "surfaceForm": "hair",
+      "type": "word",
+      "meaning": "tóc",
+      "partOfSpeech": "noun",
+      "example": "Her hair is short and black.",
+      "exampleTranslation": "Tóc cô ấy ngắn và đen."
+    },
+    {
+      "entryId": "ext-a1-d002-e03",
+      "surfaceForm": "face",
+      "type": "word",
+      "meaning": "khuôn mặt",
+      "partOfSpeech": "noun",
+      "example": "There is paint on your face.",
+      "exampleTranslation": "Có màu vẽ trên mặt bạn."
+    },
+    {
+      "entryId": "ext-a1-d002-e04",
+      "surfaceForm": "eye",
+      "type": "word",
+      "meaning": "mắt",
+      "partOfSpeech": "noun",
+      "example": "Close one eye and look at the star.",
+      "exampleTranslation": "Hãy nhắm một mắt rồi nhìn ngôi sao."
+    },
+    {
+      "entryId": "ext-a1-d002-e05",
+      "surfaceForm": "ear",
+      "type": "word",
+      "meaning": "tai",
+      "partOfSpeech": "noun",
+      "example": "The rabbit has one brown ear.",
+      "exampleTranslation": "Con thỏ có một tai màu nâu."
+    },
+    {
+      "entryId": "ext-a1-d002-e06",
+      "surfaceForm": "nose",
+      "type": "word",
+      "meaning": "mũi",
+      "partOfSpeech": "noun",
+      "example": "The snowman has a carrot nose.",
+      "exampleTranslation": "Người tuyết có mũi bằng cà rốt."
+    },
+    {
+      "entryId": "ext-a1-d002-e07",
+      "surfaceForm": "mouth",
+      "type": "word",
+      "meaning": "miệng",
+      "partOfSpeech": "noun",
+      "example": "Open your mouth and say hello.",
+      "exampleTranslation": "Hãy mở miệng và nói xin chào."
+    },
+    {
+      "entryId": "ext-a1-d002-e08",
+      "surfaceForm": "tooth",
+      "type": "word",
+      "meaning": "răng",
+      "partOfSpeech": "noun",
+      "example": "My little brother has a new tooth.",
+      "exampleTranslation": "Em trai tôi vừa mọc một chiếc răng mới."
+    },
+    {
+      "entryId": "ext-a1-d002-e09",
+      "surfaceForm": "neck",
+      "type": "word",
+      "meaning": "cổ",
+      "partOfSpeech": "noun",
+      "example": "The scarf keeps my neck warm.",
+      "exampleTranslation": "Khăn quàng giữ ấm cổ tôi."
+    },
+    {
+      "entryId": "ext-a1-d002-e10",
+      "surfaceForm": "shoulder",
+      "type": "word",
+      "meaning": "vai",
+      "partOfSpeech": "noun",
+      "example": "A small bird sits on her shoulder.",
+      "exampleTranslation": "Một con chim nhỏ đậu trên vai cô ấy."
+    },
+    {
+      "entryId": "ext-a1-d002-e11",
+      "surfaceForm": "arm",
+      "type": "word",
+      "meaning": "cánh tay",
+      "partOfSpeech": "noun",
+      "example": "Raise your left arm slowly.",
+      "exampleTranslation": "Hãy từ từ giơ cánh tay trái lên."
+    },
+    {
+      "entryId": "ext-a1-d002-e12",
+      "surfaceForm": "hand",
+      "type": "word",
+      "meaning": "bàn tay",
+      "partOfSpeech": "noun",
+      "example": "Hold the cup in your hand.",
+      "exampleTranslation": "Hãy cầm chiếc cốc trong tay."
+    },
+    {
+      "entryId": "ext-a1-d002-e13",
+      "surfaceForm": "finger",
+      "type": "word",
+      "meaning": "ngón tay",
+      "partOfSpeech": "noun",
+      "example": "Point to the word with your finger.",
+      "exampleTranslation": "Hãy dùng ngón tay chỉ vào từ đó."
+    },
+    {
+      "entryId": "ext-a1-d002-e14",
+      "surfaceForm": "thumb",
+      "type": "word",
+      "meaning": "ngón tay cái",
+      "partOfSpeech": "noun",
+      "example": "My glove has a hole by the thumb.",
+      "exampleTranslation": "Găng tay của tôi thủng ở chỗ ngón cái."
+    },
+    {
+      "entryId": "ext-a1-d002-e15",
+      "surfaceForm": "back",
+      "type": "word",
+      "meaning": "lưng",
+      "partOfSpeech": "noun",
+      "example": "The chair supports my back.",
+      "exampleTranslation": "Chiếc ghế đỡ lưng tôi."
+    },
+    {
+      "entryId": "ext-a1-d002-e16",
+      "surfaceForm": "stomach",
+      "type": "word",
+      "meaning": "bụng, dạ dày",
+      "partOfSpeech": "noun",
+      "example": "My stomach makes a noise before lunch.",
+      "exampleTranslation": "Bụng tôi kêu trước bữa trưa."
+    },
+    {
+      "entryId": "ext-a1-d002-e17",
+      "surfaceForm": "leg",
+      "type": "word",
+      "meaning": "chân",
+      "partOfSpeech": "noun",
+      "example": "Keep your left leg straight.",
+      "exampleTranslation": "Hãy giữ chân trái thẳng."
+    },
+    {
+      "entryId": "ext-a1-d002-e18",
+      "surfaceForm": "knee",
+      "type": "word",
+      "meaning": "đầu gối",
+      "partOfSpeech": "noun",
+      "example": "There is mud on my knee.",
+      "exampleTranslation": "Có bùn ở đầu gối tôi."
+    },
+    {
+      "entryId": "ext-a1-d002-e19",
+      "surfaceForm": "foot",
+      "type": "word",
+      "meaning": "bàn chân",
+      "partOfSpeech": "noun",
+      "example": "This shoe is too small for my foot.",
+      "exampleTranslation": "Chiếc giày này quá nhỏ so với bàn chân tôi."
+    },
+    {
+      "entryId": "ext-a1-d002-e20",
+      "surfaceForm": "toe",
+      "type": "word",
+      "meaning": "ngón chân",
+      "partOfSpeech": "noun",
+      "example": "I can see your toe through your sock.",
+      "exampleTranslation": "Tôi có thể nhìn thấy ngón chân bạn qua chiếc tất."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy expansion A1",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

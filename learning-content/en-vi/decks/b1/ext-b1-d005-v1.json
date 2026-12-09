@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-b1-d005",
+  "version": 1,
+  "level": "B1",
+  "title": "Understanding Food Labels",
+  "topicIds": [
+    "food"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-b1-d005-e01",
+      "surfaceForm": "ingredient",
+      "type": "word",
+      "meaning": "thành phần",
+      "partOfSpeech": "noun",
+      "example": "Check each ingredient before buying.",
+      "exampleTranslation": "Hãy kiểm tra từng thành phần trước khi mua."
+    },
+    {
+      "entryId": "ext-b1-d005-e02",
+      "surfaceForm": "portion",
+      "type": "word",
+      "meaning": "khẩu phần",
+      "partOfSpeech": "noun",
+      "example": "This container holds two portions.",
+      "exampleTranslation": "Hộp này chứa hai khẩu phần."
+    },
+    {
+      "entryId": "ext-b1-d005-e03",
+      "surfaceForm": "serving",
+      "type": "word",
+      "meaning": "lượng dùng cho một lần",
+      "partOfSpeech": "noun",
+      "example": "One serving fills a small bowl.",
+      "exampleTranslation": "Một lượng dùng đủ cho một bát nhỏ."
+    },
+    {
+      "entryId": "ext-b1-d005-e04",
+      "surfaceForm": "expiration date",
+      "type": "phrase",
+      "meaning": "ngày hết hạn",
+      "partOfSpeech": "noun phrase",
+      "example": "The expiration date is underneath.",
+      "exampleTranslation": "Ngày hết hạn nằm ở phía dưới."
+    },
+    {
+      "entryId": "ext-b1-d005-e05",
+      "surfaceForm": "best before",
+      "type": "phrase",
+      "meaning": "ngon nhất trước ngày",
+      "partOfSpeech": "phrase",
+      "example": "The label says best before Friday.",
+      "exampleTranslation": "Nhãn ghi ngon nhất trước thứ Sáu."
+    },
+    {
+      "entryId": "ext-b1-d005-e06",
+      "surfaceForm": "packaging",
+      "type": "word",
+      "meaning": "bao bì",
+      "partOfSpeech": "noun",
+      "example": "The packaging includes storage instructions.",
+      "exampleTranslation": "Bao bì có hướng dẫn bảo quản."
+    },
+    {
+      "entryId": "ext-b1-d005-e07",
+      "surfaceForm": "sealed",
+      "type": "word",
+      "meaning": "được niêm kín",
+      "partOfSpeech": "adjective",
+      "example": "Keep the packet sealed.",
+      "exampleTranslation": "Hãy giữ gói được niêm kín."
+    },
+    {
+      "entryId": "ext-b1-d005-e08",
+      "surfaceForm": "frozen",
+      "type": "word",
+      "meaning": "đông lạnh",
+      "partOfSpeech": "adjective",
+      "example": "The berries are sold frozen.",
+      "exampleTranslation": "Các quả mọng được bán ở dạng đông lạnh."
+    },
+    {
+      "entryId": "ext-b1-d005-e09",
+      "surfaceForm": "chilled",
+      "type": "word",
+      "meaning": "được giữ lạnh",
+      "partOfSpeech": "adjective",
+      "example": "Keep this soup chilled.",
+      "exampleTranslation": "Hãy giữ lạnh món súp này."
+    },
+    {
+      "entryId": "ext-b1-d005-e10",
+      "surfaceForm": "store",
+      "type": "word",
+      "meaning": "bảo quản",
+      "partOfSpeech": "verb",
+      "example": "Store the flour somewhere dry.",
+      "exampleTranslation": "Hãy bảo quản bột ở nơi khô ráo."
+    },
+    {
+      "entryId": "ext-b1-d005-e11",
+      "surfaceForm": "texture",
+      "type": "word",
+      "meaning": "kết cấu; độ mềm cứng",
+      "partOfSpeech": "noun",
+      "example": "The texture becomes softer overnight.",
+      "exampleTranslation": "Sau một đêm kết cấu trở nên mềm hơn."
+    },
+    {
+      "entryId": "ext-b1-d005-e12",
+      "surfaceForm": "flavor",
+      "type": "word",
+      "meaning": "hương vị",
+      "partOfSpeech": "noun",
+      "example": "Lemon adds a fresh flavor.",
+      "exampleTranslation": "Chanh thêm hương vị tươi mát."
+    },
+    {
+      "entryId": "ext-b1-d005-e13",
+      "surfaceForm": "ripe",
+      "type": "word",
+      "meaning": "chín",
+      "partOfSpeech": "adjective",
+      "example": "Choose a ripe pear.",
+      "exampleTranslation": "Hãy chọn một quả lê chín."
+    },
+    {
+      "entryId": "ext-b1-d005-e14",
+      "surfaceForm": "leftovers",
+      "type": "word",
+      "meaning": "thức ăn còn lại",
+      "partOfSpeech": "noun",
+      "example": "Refrigerate the leftovers promptly.",
+      "exampleTranslation": "Hãy sớm cho thức ăn còn lại vào tủ lạnh."
+    },
+    {
+      "entryId": "ext-b1-d005-e15",
+      "surfaceForm": "reheat",
+      "type": "word",
+      "meaning": "hâm nóng lại",
+      "partOfSpeech": "verb",
+      "example": "We reheated the soup carefully.",
+      "exampleTranslation": "Chúng tôi hâm lại súp cẩn thận."
+    },
+    {
+      "entryId": "ext-b1-d005-e16",
+      "surfaceForm": "container",
+      "type": "word",
+      "meaning": "hộp đựng",
+      "partOfSpeech": "noun",
+      "example": "Use a clean container.",
+      "exampleTranslation": "Hãy dùng hộp đựng sạch."
+    },
+    {
+      "entryId": "ext-b1-d005-e17",
+      "surfaceForm": "allergy",
+      "type": "word",
+      "meaning": "dị ứng",
+      "partOfSpeech": "noun",
+      "example": "Tell the server about your allergy.",
+      "exampleTranslation": "Hãy báo người phục vụ về dị ứng của bạn."
+    },
+    {
+      "entryId": "ext-b1-d005-e18",
+      "surfaceForm": "contains",
+      "type": "word",
+      "meaning": "có chứa",
+      "partOfSpeech": "verb",
+      "example": "This sauce contains peanuts.",
+      "exampleTranslation": "Nước sốt này có chứa đậu phộng."
+    },
+    {
+      "entryId": "ext-b1-d005-e19",
+      "surfaceForm": "plain",
+      "type": "word",
+      "meaning": "không thêm hương liệu",
+      "partOfSpeech": "adjective",
+      "example": "I chose plain yogurt.",
+      "exampleTranslation": "Tôi chọn sữa chua không thêm hương liệu."
+    },
+    {
+      "entryId": "ext-b1-d005-e20",
+      "surfaceForm": "whole grain",
+      "type": "phrase",
+      "meaning": "ngũ cốc nguyên hạt",
+      "partOfSpeech": "noun phrase",
+      "example": "This bread contains whole grain.",
+      "exampleTranslation": "Bánh mì này có ngũ cốc nguyên hạt."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_b1",
+    "humanReview": "not-performed; owner accepts AI review",
+    "releaseEligible": true
+  }
+}

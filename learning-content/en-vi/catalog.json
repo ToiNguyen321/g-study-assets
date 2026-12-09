@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "catalogVersion": "0.1.0",
+  "catalogVersion": "0.1.1",
   "targetLanguage": "en",
   "explanationLanguage": "vi",
   "lessons": [
@@ -326,6 +326,306 @@
     }
   ],
   "decks": [
+    {
+      "deckId": "ext-a1-d001",
+      "version": 1,
+      "level": "A1",
+      "title": "Classroom Objects in Use",
+      "topicIds": [
+        "study"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/a1/ext-a1-d001-v1.json",
+        "byteLength": 6747,
+        "sha256": "7483c2755fc707fa9f3d158dd49b08471b477492df1a5c35c197a3e0fd6d3037"
+      }
+    },
+    {
+      "deckId": "ext-a1-d002",
+      "version": 1,
+      "level": "A1",
+      "title": "Face and Body",
+      "topicIds": [
+        "body"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/a1/ext-a1-d002-v1.json",
+        "byteLength": 6543,
+        "sha256": "51096c21fb08a8e4f9d4a58b6229e3109e71656589a12434754a6db55ae9b842"
+      }
+    },
+    {
+      "deckId": "ext-a1-d003",
+      "version": 1,
+      "level": "A1",
+      "title": "Getting Dressed for the Day",
+      "topicIds": [
+        "clothing"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/a1/ext-a1-d003-v1.json",
+        "byteLength": 6706,
+        "sha256": "ab02c9120cbd7598a20e389095adab27a9ab9d3d866445d926aed7437c65c94f"
+      }
+    },
+    {
+      "deckId": "ext-a1-d004",
+      "version": 1,
+      "level": "A1",
+      "title": "Colors and Simple Shapes",
+      "topicIds": [
+        "description"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/a1/ext-a1-d004-v1.json",
+        "byteLength": 6753,
+        "sha256": "60027175c2eda98d171d7de48ee09d8db6317c07a6ff8b4885272da3d095ade0"
+      }
+    },
+    {
+      "deckId": "ext-a1-d005",
+      "version": 1,
+      "level": "A1",
+      "title": "Moving and Playing",
+      "topicIds": [
+        "movement"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/a1/ext-a1-d005-v1.json",
+        "byteLength": 6602,
+        "sha256": "e8cd117a920bcc14b79f3332950272d60528dc43e9d72e05f125eadf30425385"
+      }
+    },
+    {
+      "deckId": "ext-a2-d001",
+      "version": 1,
+      "level": "A2",
+      "title": "Receiving and Sending Packages",
+      "topicIds": [
+        "daily-life"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/a2/ext-a2-d001-v1.json",
+        "byteLength": 7167,
+        "sha256": "dcb8e8d31a00c7a1f8c9979123d77266a6e9319520c49349d126b43176828970"
+      }
+    },
+    {
+      "deckId": "ext-a2-d002",
+      "version": 1,
+      "level": "A2",
+      "title": "At the Swimming Pool",
+      "topicIds": [
+        "sports"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/a2/ext-a2-d002-v1.json",
+        "byteLength": 6968,
+        "sha256": "5ae661ea59599a5b91ddd9345a481eff9086ff0a3ea5a44a9f237054376313fe"
+      }
+    },
+    {
+      "deckId": "ext-a2-d003",
+      "version": 1,
+      "level": "A2",
+      "title": "Buying Used Furniture",
+      "topicIds": [
+        "shopping"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/a2/ext-a2-d003-v1.json",
+        "byteLength": 7145,
+        "sha256": "6bb6e0f5adb282e553d8bd89343c00a9a01981a1730990e5f4bcacb3a72ab2cf"
+      }
+    },
+    {
+      "deckId": "ext-a2-d004",
+      "version": 1,
+      "level": "A2",
+      "title": "Paying and Keeping Receipts",
+      "topicIds": [
+        "shopping"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/a2/ext-a2-d004-v1.json",
+        "byteLength": 7217,
+        "sha256": "99fdaaaed58adf7b9ae34d5ab8c07e33d1f709c9f52f0c918fe16acb6499ff9b"
+      }
+    },
+    {
+      "deckId": "ext-a2-d005",
+      "version": 1,
+      "level": "A2",
+      "title": "Sharing Local Photographs",
+      "topicIds": [
+        "culture"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/a2/ext-a2-d005-v1.json",
+        "byteLength": 7207,
+        "sha256": "34bb0e13be886cba3ed72b216cc2cfe261f87a57632677019b900f66783bafcd"
+      }
+    },
+    {
+      "deckId": "ext-b1-d001",
+      "version": 1,
+      "level": "B1",
+      "title": "Borrowing and Sharing Equipment",
+      "topicIds": [
+        "community"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/b1/ext-b1-d001-v1.json",
+        "byteLength": 6783,
+        "sha256": "b84cdb8f51007b51f61077e84738197d397ab970381af14758e84797d060de4c"
+      }
+    },
+    {
+      "deckId": "ext-b1-d002",
+      "version": 1,
+      "level": "B1",
+      "title": "Visiting Exhibitions",
+      "topicIds": [
+        "culture"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/b1/ext-b1-d002-v1.json",
+        "byteLength": 7128,
+        "sha256": "83de1a599489e3cc091ca062228858b1b047aca95978f53afba4f3c01240c431"
+      }
+    },
+    {
+      "deckId": "ext-b1-d003",
+      "version": 1,
+      "level": "B1",
+      "title": "Preparing a Stage Performance",
+      "topicIds": [
+        "arts"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/b1/ext-b1-d003-v1.json",
+        "byteLength": 6841,
+        "sha256": "b04fe42c2c5b2636521298330a87dc69abfe9160a51f23911187e6e1f6cc0c55"
+      }
+    },
+    {
+      "deckId": "ext-b1-d004",
+      "version": 1,
+      "level": "B1",
+      "title": "Taking a Restful Break",
+      "topicIds": [
+        "wellbeing"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/b1/ext-b1-d004-v1.json",
+        "byteLength": 6924,
+        "sha256": "219e8adb0bbb224e7335d268f807bc2bdbd6fe8ca62df2c44caca0d05a82e9fa"
+      }
+    },
+    {
+      "deckId": "ext-b1-d005",
+      "version": 1,
+      "level": "B1",
+      "title": "Understanding Food Labels",
+      "topicIds": [
+        "food"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/b1/ext-b1-d005-v1.json",
+        "byteLength": 6926,
+        "sha256": "f4a7e8f8a3cfd59e63db961818768f811fc1204aa6777696e294d2d6c6239e4a"
+      }
+    },
+    {
+      "deckId": "ext-b2-d001",
+      "version": 1,
+      "level": "B2",
+      "title": "Evaluating a Pilot Project",
+      "topicIds": [
+        "evaluation"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/b2/ext-b2-d001-v1.json",
+        "byteLength": 7687,
+        "sha256": "2b030865a6889abb20c7304ee2b2a14d12f6a58a165c04b047d144ccc4d1cf6a"
+      }
+    },
+    {
+      "deckId": "ext-b2-d002",
+      "version": 1,
+      "level": "B2",
+      "title": "Designing a Shared Workplace",
+      "topicIds": [
+        "work"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/b2/ext-b2-d002-v1.json",
+        "byteLength": 7928,
+        "sha256": "895c5e32977f8e19baab4524abca005af74da7a768d9bdf9cb71569c724511f0"
+      }
+    },
+    {
+      "deckId": "ext-b2-d003",
+      "version": 1,
+      "level": "B2",
+      "title": "Understanding Product Claims",
+      "topicIds": [
+        "consumer-awareness"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/b2/ext-b2-d003-v1.json",
+        "byteLength": 7746,
+        "sha256": "7d0ef7b3b68e97457cfc29c03e3bb88498eec3d2f2e2066805bf69e39588a7ef"
+      }
+    },
+    {
+      "deckId": "ext-b2-d004",
+      "version": 1,
+      "level": "B2",
+      "title": "Gathering Community Views",
+      "topicIds": [
+        "community"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/b2/ext-b2-d004-v1.json",
+        "byteLength": 7793,
+        "sha256": "895be85378a986c6c679316bbb39926ae1c691395fca607cf19e0102bfb2db34"
+      }
+    },
+    {
+      "deckId": "ext-b2-d005",
+      "version": 1,
+      "level": "B2",
+      "title": "Repair before Replacement",
+      "topicIds": [
+        "technology"
+      ],
+      "entryCount": 20,
+      "download": {
+        "path": "decks/b2/ext-b2-d005-v1.json",
+        "byteLength": 7843,
+        "sha256": "3a7ebea90a4a9ab6de23e77a4aca383724ddc6384a8dd1dbd378c018276d5af6"
+      }
+    },
     {
       "deckId": "ext-c1-d061",
       "version": 1,

@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-a2-d001",
+  "version": 1,
+  "level": "A2",
+  "title": "Receiving and Sending Packages",
+  "topicIds": [
+    "daily-life"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-a2-d001-01",
+      "surfaceForm": "package",
+      "meaning": "gói hàng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A small package arrived this morning.",
+      "exampleTranslation": "Một gói hàng nhỏ đã đến sáng nay."
+    },
+    {
+      "entryId": "ext-a2-d001-02",
+      "surfaceForm": "label",
+      "meaning": "nhãn",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The label has my name on it.",
+      "exampleTranslation": "Nhãn có tên tôi."
+    },
+    {
+      "entryId": "ext-a2-d001-03",
+      "surfaceForm": "delivery",
+      "meaning": "việc giao hàng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The delivery is expected after lunch.",
+      "exampleTranslation": "Hàng dự kiến được giao sau bữa trưa."
+    },
+    {
+      "entryId": "ext-a2-d001-04",
+      "surfaceForm": "driver",
+      "meaning": "tài xế",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The driver called from the front gate.",
+      "exampleTranslation": "Tài xế gọi từ cổng trước."
+    },
+    {
+      "entryId": "ext-a2-d001-05",
+      "surfaceForm": "address",
+      "meaning": "địa chỉ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Please check the address before sending it.",
+      "exampleTranslation": "Vui lòng kiểm tra địa chỉ trước khi gửi."
+    },
+    {
+      "entryId": "ext-a2-d001-06",
+      "surfaceForm": "apartment number",
+      "meaning": "số căn hộ",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "Write your apartment number below your street address.",
+      "exampleTranslation": "Hãy viết số căn hộ bên dưới địa chỉ đường phố."
+    },
+    {
+      "entryId": "ext-a2-d001-07",
+      "surfaceForm": "recipient",
+      "meaning": "người nhận",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The recipient must sign here.",
+      "exampleTranslation": "Người nhận phải ký ở đây."
+    },
+    {
+      "entryId": "ext-a2-d001-08",
+      "surfaceForm": "sender",
+      "meaning": "người gửi",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The sender forgot to include a phone number.",
+      "exampleTranslation": "Người gửi quên ghi số điện thoại."
+    },
+    {
+      "entryId": "ext-a2-d001-09",
+      "surfaceForm": "cardboard",
+      "meaning": "bìa các tông",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "This box is made of cardboard.",
+      "exampleTranslation": "Chiếc hộp này làm bằng bìa các tông."
+    },
+    {
+      "entryId": "ext-a2-d001-10",
+      "surfaceForm": "wrap",
+      "meaning": "gói, bọc",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Wrap the glass carefully.",
+      "exampleTranslation": "Hãy bọc chiếc cốc cẩn thận."
+    },
+    {
+      "entryId": "ext-a2-d001-11",
+      "surfaceForm": "packing tape",
+      "meaning": "băng dính đóng gói",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "We need packing tape to close the box.",
+      "exampleTranslation": "Chúng ta cần băng dính đóng gói để đóng hộp."
+    },
+    {
+      "entryId": "ext-a2-d001-12",
+      "surfaceForm": "fragile",
+      "meaning": "dễ vỡ",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "These cups are fragile.",
+      "exampleTranslation": "Những chiếc tách này dễ vỡ."
+    },
+    {
+      "entryId": "ext-a2-d001-13",
+      "surfaceForm": "weigh",
+      "meaning": "cân",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "The clerk will weigh your package.",
+      "exampleTranslation": "Nhân viên sẽ cân gói hàng của bạn."
+    },
+    {
+      "entryId": "ext-a2-d001-14",
+      "surfaceForm": "postage",
+      "meaning": "cước bưu chính",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The postage costs more than I expected.",
+      "exampleTranslation": "Cước bưu chính đắt hơn tôi dự tính."
+    },
+    {
+      "entryId": "ext-a2-d001-15",
+      "surfaceForm": "collect",
+      "meaning": "đến nhận",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "You can collect your package after work.",
+      "exampleTranslation": "Bạn có thể đến nhận bưu kiện sau giờ làm."
+    },
+    {
+      "entryId": "ext-a2-d001-16",
+      "surfaceForm": "sign for",
+      "meaning": "ký nhận",
+      "type": "phrase",
+      "partOfSpeech": "phrasal verb",
+      "example": "Can you sign for this box?",
+      "exampleTranslation": "Bạn có thể ký nhận chiếc hộp này không?"
+    },
+    {
+      "entryId": "ext-a2-d001-17",
+      "surfaceForm": "tracking number",
+      "meaning": "mã theo dõi",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "Keep the tracking number until the package arrives.",
+      "exampleTranslation": "Hãy giữ mã theo dõi cho đến khi gói hàng đến."
+    },
+    {
+      "entryId": "ext-a2-d001-18",
+      "surfaceForm": "counter",
+      "meaning": "quầy giao dịch",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Take the form to the counter.",
+      "exampleTranslation": "Hãy mang mẫu đơn đến quầy."
+    },
+    {
+      "entryId": "ext-a2-d001-19",
+      "surfaceForm": "return address",
+      "meaning": "địa chỉ người gửi",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "Put a return address on the envelope.",
+      "exampleTranslation": "Hãy ghi địa chỉ người gửi lên phong bì."
+    },
+    {
+      "entryId": "ext-a2-d001-20",
+      "surfaceForm": "shipping",
+      "meaning": "việc vận chuyển hàng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Shipping takes three business days.",
+      "exampleTranslation": "Việc vận chuyển mất ba ngày làm việc."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root independent language review and d004 POS peer confirmation; /root/author_a2 full contextual reread and fresh Vietnam content gate",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

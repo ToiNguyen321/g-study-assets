@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-a1-d005",
+  "version": 1,
+  "level": "A1",
+  "title": "Moving and Playing",
+  "topicIds": [
+    "movement"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-a1-d005-e01",
+      "surfaceForm": "run",
+      "type": "word",
+      "meaning": "chạy",
+      "partOfSpeech": "verb",
+      "example": "The children run toward the playground.",
+      "exampleTranslation": "Bọn trẻ chạy về phía sân chơi."
+    },
+    {
+      "entryId": "ext-a1-d005-e02",
+      "surfaceForm": "jump",
+      "type": "word",
+      "meaning": "nhảy",
+      "partOfSpeech": "verb",
+      "example": "Can you jump over this line?",
+      "exampleTranslation": "Bạn có thể nhảy qua vạch này không?"
+    },
+    {
+      "entryId": "ext-a1-d005-e03",
+      "surfaceForm": "climb",
+      "type": "word",
+      "meaning": "leo",
+      "partOfSpeech": "verb",
+      "example": "Do not climb that wet wall.",
+      "exampleTranslation": "Đừng leo lên bức tường ướt đó."
+    },
+    {
+      "entryId": "ext-a1-d005-e04",
+      "surfaceForm": "walk",
+      "type": "word",
+      "meaning": "đi bộ",
+      "partOfSpeech": "verb",
+      "example": "We walk around the pond after class.",
+      "exampleTranslation": "Chúng tôi đi bộ quanh ao sau giờ học."
+    },
+    {
+      "entryId": "ext-a1-d005-e05",
+      "surfaceForm": "sit",
+      "type": "word",
+      "meaning": "ngồi",
+      "partOfSpeech": "verb",
+      "example": "Please sit on the dry grass.",
+      "exampleTranslation": "Hãy ngồi xuống chỗ cỏ khô."
+    },
+    {
+      "entryId": "ext-a1-d005-e06",
+      "surfaceForm": "stand",
+      "type": "word",
+      "meaning": "đứng",
+      "partOfSpeech": "verb",
+      "example": "Stand behind the yellow line.",
+      "exampleTranslation": "Hãy đứng phía sau vạch vàng."
+    },
+    {
+      "entryId": "ext-a1-d005-e07",
+      "surfaceForm": "turn",
+      "type": "word",
+      "meaning": "xoay",
+      "partOfSpeech": "verb",
+      "example": "Turn your chair toward the board.",
+      "exampleTranslation": "Hãy xoay ghế về phía bảng."
+    },
+    {
+      "entryId": "ext-a1-d005-e08",
+      "surfaceForm": "stop",
+      "type": "word",
+      "meaning": "dừng",
+      "partOfSpeech": "verb",
+      "example": "The players stop when the bell rings.",
+      "exampleTranslation": "Các cầu thủ dừng lại khi chuông reo."
+    },
+    {
+      "entryId": "ext-a1-d005-e09",
+      "surfaceForm": "start",
+      "type": "word",
+      "meaning": "bắt đầu",
+      "partOfSpeech": "verb",
+      "example": "We start the game after lunch.",
+      "exampleTranslation": "Chúng tôi bắt đầu trò chơi sau bữa trưa."
+    },
+    {
+      "entryId": "ext-a1-d005-e10",
+      "surfaceForm": "throw",
+      "type": "word",
+      "meaning": "ném",
+      "partOfSpeech": "verb",
+      "example": "Throw the ball to your partner.",
+      "exampleTranslation": "Hãy ném bóng cho bạn cùng chơi."
+    },
+    {
+      "entryId": "ext-a1-d005-e11",
+      "surfaceForm": "catch",
+      "type": "word",
+      "meaning": "bắt, chụp",
+      "partOfSpeech": "verb",
+      "example": "I can catch the big ball.",
+      "exampleTranslation": "Tôi có thể bắt quả bóng lớn."
+    },
+    {
+      "entryId": "ext-a1-d005-e12",
+      "surfaceForm": "kick",
+      "type": "word",
+      "meaning": "đá",
+      "partOfSpeech": "verb",
+      "example": "Kick the ball toward the red cone.",
+      "exampleTranslation": "Hãy đá bóng về phía chiếc cọc nón đỏ."
+    },
+    {
+      "entryId": "ext-a1-d005-e13",
+      "surfaceForm": "hold",
+      "type": "word",
+      "meaning": "cầm, giữ",
+      "partOfSpeech": "verb",
+      "example": "Hold the rope with both hands.",
+      "exampleTranslation": "Hãy giữ dây bằng cả hai tay."
+    },
+    {
+      "entryId": "ext-a1-d005-e14",
+      "surfaceForm": "pull",
+      "type": "word",
+      "meaning": "kéo",
+      "partOfSpeech": "verb",
+      "example": "Pull the small cart slowly.",
+      "exampleTranslation": "Hãy kéo chiếc xe nhỏ chậm thôi."
+    },
+    {
+      "entryId": "ext-a1-d005-e15",
+      "surfaceForm": "push",
+      "type": "word",
+      "meaning": "đẩy",
+      "partOfSpeech": "verb",
+      "example": "Can you push this door open?",
+      "exampleTranslation": "Bạn có thể đẩy cửa này ra không?"
+    },
+    {
+      "entryId": "ext-a1-d005-e16",
+      "surfaceForm": "dance",
+      "type": "word",
+      "meaning": "nhảy múa",
+      "partOfSpeech": "verb",
+      "example": "We dance to a fast song.",
+      "exampleTranslation": "Chúng tôi nhảy theo một bài hát nhanh."
+    },
+    {
+      "entryId": "ext-a1-d005-e17",
+      "surfaceForm": "swim",
+      "type": "word",
+      "meaning": "bơi",
+      "partOfSpeech": "verb",
+      "example": "My aunt can swim across the pool.",
+      "exampleTranslation": "Dì tôi có thể bơi sang bên kia bể."
+    },
+    {
+      "entryId": "ext-a1-d005-e18",
+      "surfaceForm": "skip",
+      "type": "word",
+      "meaning": "nhảy chân sáo",
+      "partOfSpeech": "verb",
+      "example": "The girl skips along the path.",
+      "exampleTranslation": "Cô bé nhảy chân sáo dọc lối đi."
+    },
+    {
+      "entryId": "ext-a1-d005-e19",
+      "surfaceForm": "slide",
+      "type": "word",
+      "meaning": "cầu trượt",
+      "partOfSpeech": "noun",
+      "example": "The little boy waits by the slide.",
+      "exampleTranslation": "Cậu bé đợi cạnh cầu trượt."
+    },
+    {
+      "entryId": "ext-a1-d005-e20",
+      "surfaceForm": "swing",
+      "type": "word",
+      "meaning": "xích đu",
+      "partOfSpeech": "noun",
+      "example": "There is one empty swing in the park.",
+      "exampleTranslation": "Có một chiếc xích đu trống trong công viên."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy expansion A1",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

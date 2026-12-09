@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-b1-d001",
+  "version": 1,
+  "level": "B1",
+  "title": "Borrowing and Sharing Equipment",
+  "topicIds": [
+    "community"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-b1-d001-e01",
+      "surfaceForm": "borrow",
+      "type": "word",
+      "meaning": "mượn",
+      "partOfSpeech": "verb",
+      "example": "May I borrow your ladder?",
+      "exampleTranslation": "Tôi mượn thang của bạn được không?"
+    },
+    {
+      "entryId": "ext-b1-d001-e02",
+      "surfaceForm": "lend",
+      "type": "word",
+      "meaning": "cho mượn",
+      "partOfSpeech": "verb",
+      "example": "We lend tools to neighbors.",
+      "exampleTranslation": "Chúng tôi cho hàng xóm mượn dụng cụ."
+    },
+    {
+      "entryId": "ext-b1-d001-e03",
+      "surfaceForm": "return",
+      "type": "word",
+      "meaning": "trả lại",
+      "partOfSpeech": "verb",
+      "example": "Return the saw on Monday.",
+      "exampleTranslation": "Hãy trả cưa vào thứ Hai."
+    },
+    {
+      "entryId": "ext-b1-d001-e04",
+      "surfaceForm": "deposit",
+      "type": "word",
+      "meaning": "tiền đặt cọc",
+      "partOfSpeech": "noun",
+      "example": "The deposit covers possible damage.",
+      "exampleTranslation": "Tiền cọc dùng để bù hư hỏng có thể xảy ra."
+    },
+    {
+      "entryId": "ext-b1-d001-e05",
+      "surfaceForm": "available",
+      "type": "word",
+      "meaning": "có sẵn",
+      "partOfSpeech": "adjective",
+      "example": "Is a hammer available today?",
+      "exampleTranslation": "Hôm nay có sẵn búa không?"
+    },
+    {
+      "entryId": "ext-b1-d001-e06",
+      "surfaceForm": "reserve",
+      "type": "word",
+      "meaning": "đặt trước",
+      "partOfSpeech": "verb",
+      "example": "Please reserve the ladder online.",
+      "exampleTranslation": "Hãy đặt trước thang trên mạng."
+    },
+    {
+      "entryId": "ext-b1-d001-e07",
+      "surfaceForm": "equipment",
+      "type": "word",
+      "meaning": "thiết bị",
+      "partOfSpeech": "noun",
+      "example": "Keep the equipment dry.",
+      "exampleTranslation": "Hãy giữ thiết bị khô ráo."
+    },
+    {
+      "entryId": "ext-b1-d001-e08",
+      "surfaceForm": "manual",
+      "type": "word",
+      "meaning": "sách hướng dẫn",
+      "partOfSpeech": "noun",
+      "example": "Read the manual before starting.",
+      "exampleTranslation": "Hãy đọc hướng dẫn trước khi bắt đầu."
+    },
+    {
+      "entryId": "ext-b1-d001-e09",
+      "surfaceForm": "attachment",
+      "type": "word",
+      "meaning": "phụ kiện gắn vào",
+      "partOfSpeech": "noun",
+      "example": "This attachment fits the drill.",
+      "exampleTranslation": "Phụ kiện này vừa với máy khoan."
+    },
+    {
+      "entryId": "ext-b1-d001-e10",
+      "surfaceForm": "handle",
+      "type": "word",
+      "meaning": "tay cầm",
+      "partOfSpeech": "noun",
+      "example": "The handle feels loose.",
+      "exampleTranslation": "Tay cầm có vẻ lỏng."
+    },
+    {
+      "entryId": "ext-b1-d001-e11",
+      "surfaceForm": "blade",
+      "type": "word",
+      "meaning": "lưỡi dao hoặc cưa",
+      "partOfSpeech": "noun",
+      "example": "Do not touch the blade.",
+      "exampleTranslation": "Đừng chạm vào lưỡi cưa."
+    },
+    {
+      "entryId": "ext-b1-d001-e12",
+      "surfaceForm": "condition",
+      "type": "word",
+      "meaning": "tình trạng",
+      "partOfSpeech": "noun",
+      "example": "Check its condition before borrowing.",
+      "exampleTranslation": "Hãy kiểm tra tình trạng trước khi mượn."
+    },
+    {
+      "entryId": "ext-b1-d001-e13",
+      "surfaceForm": "inspect",
+      "type": "word",
+      "meaning": "kiểm tra kỹ",
+      "partOfSpeech": "verb",
+      "example": "We inspect every returned tool.",
+      "exampleTranslation": "Chúng tôi kiểm tra kỹ từng dụng cụ được trả."
+    },
+    {
+      "entryId": "ext-b1-d001-e14",
+      "surfaceForm": "fault",
+      "type": "word",
+      "meaning": "lỗi; chỗ hỏng",
+      "partOfSpeech": "noun",
+      "example": "Report any fault immediately.",
+      "exampleTranslation": "Hãy báo ngay mọi chỗ hỏng."
+    },
+    {
+      "entryId": "ext-b1-d001-e15",
+      "surfaceForm": "replace",
+      "type": "word",
+      "meaning": "thay thế",
+      "partOfSpeech": "verb",
+      "example": "We must replace this cable.",
+      "exampleTranslation": "Chúng ta phải thay dây cáp này."
+    },
+    {
+      "entryId": "ext-b1-d001-e16",
+      "surfaceForm": "due",
+      "type": "word",
+      "meaning": "đến hạn",
+      "partOfSpeech": "adjective",
+      "example": "The drill is due tomorrow.",
+      "exampleTranslation": "Máy khoan phải được trả vào ngày mai."
+    },
+    {
+      "entryId": "ext-b1-d001-e17",
+      "surfaceForm": "overdue",
+      "type": "word",
+      "meaning": "quá hạn",
+      "partOfSpeech": "adjective",
+      "example": "Your library loan is overdue.",
+      "exampleTranslation": "Món bạn mượn ở thư viện đã quá hạn."
+    },
+    {
+      "entryId": "ext-b1-d001-e18",
+      "surfaceForm": "permission",
+      "type": "word",
+      "meaning": "sự cho phép",
+      "partOfSpeech": "noun",
+      "example": "Ask permission before taking it.",
+      "exampleTranslation": "Hãy xin phép trước khi lấy nó."
+    },
+    {
+      "entryId": "ext-b1-d001-e19",
+      "surfaceForm": "receipt",
+      "type": "word",
+      "meaning": "biên nhận",
+      "partOfSpeech": "noun",
+      "example": "Keep the receipt for your deposit.",
+      "exampleTranslation": "Hãy giữ biên nhận tiền cọc."
+    },
+    {
+      "entryId": "ext-b1-d001-e20",
+      "surfaceForm": "shared",
+      "type": "word",
+      "meaning": "dùng chung",
+      "partOfSpeech": "adjective",
+      "example": "Clean the shared workspace afterward.",
+      "exampleTranslation": "Sau đó hãy dọn sạch chỗ làm việc chung."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original GStudy learning material; public distribution authorized by the repository user after editorial review on 2026-12-09.",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_b1",
+    "humanReview": "not-performed; owner accepts AI review",
+    "releaseEligible": true
+  }
+}
