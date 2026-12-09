@@ -26,6 +26,7 @@ test('packs are deterministic with exact per-level/kind/all membership and origi
   assert.equal(packs.length,4);
   assert.deepEqual(buildPacks(f.bytes(),f.read),packs);
   for(const {descriptor:d,bytes} of packs){
+    assert.equal(bytes[9],255,'gzip OS header must be platform independent');
     const plain=gunzipSync(bytes), envelope=JSON.parse(plain);
     assert.equal(hash(bytes),d.sha256);assert.equal(bytes.length,d.byteLength);
     assert.equal(plain.length,d.uncompressedByteLength);assert.equal(hash(f.bytes()),d.catalogSha256);

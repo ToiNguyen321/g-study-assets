@@ -49,6 +49,9 @@ export function buildPacks(catalogBytes,readItem){
     const plain=Buffer.from('{"schemaVersion":1,"items":[\n'+rows.join(',\n')+'\n]}\n');
     assert(plain.length<=128*1024*1024,'Pack output exceeds cap');
     const compressed=gzipSync(plain,{level:9,mtime:0});
+    // zlib writes a platform-specific OS byte in the gzip header. Normalize it
+    // before hashing so macOS authoring and Linux CI publish identical bytes.
+    compressed[9]=255;
     assert(compressed.length<=32*1024*1024,'Compressed pack exceeds cap');
     const sha256=digest(compressed), id=group.level.toLowerCase()+'-'+group.kind+'-'+sha256;
     return {descriptor:{id,level:group.level,kind:group.kind,path:'learning-content/en-vi/packs/'+id+'.json.gz',byteLength:compressed.length,sha256,uncompressedByteLength:plain.length,itemCount:group.items.length,catalogSha256},bytes:compressed};
