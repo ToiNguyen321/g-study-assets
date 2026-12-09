@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r098",
+  "version": 1,
+  "level": "C1",
+  "title": "The Day We Did Not Take Turns",
+  "descriptionVi": "Tình huống về sự công bằng và phân vai trong một hoạt động sáng tạo chung.",
+  "topicIds": [
+    "collaboration"
+  ],
+  "tier": "full",
+  "sourceText": "For a small shadow play, our group initially agreed that everyone would spend an equal amount of time moving the figures behind the screen. The arrangement sounded fair until rehearsal showed that changing operators halfway through a scene made a character's movements suddenly unfamiliar. Some members enjoyed manipulating several figures, while another preferred shaping the light and could create effects the rest of us struggled to reproduce. We could preserve equal turns by requiring everyone to practice every task, but that would use most of the remaining time and still might not make the experience equally rewarding. Instead, we discussed which parts each person wanted and what kinds of less visible work needed recognition alongside the movements on the screen. The resulting roles were unequal in duration and visibility, though everyone could explain both their own contribution and the choices through which it had been assigned. We also agreed to reconsider the arrangement for another production rather than letting one successful division harden into permanent labels about ability. The performance improved, but its smoothness alone would not have shown whether everyone considered the division acceptable. Fairness depended on the discussion and revisability of the roles, not on equal minutes or on a good result that might have hidden someone's exclusion.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r098-s01",
+      "startOffset": 0,
+      "endOffset": 139,
+      "text": "For a small shadow play, our group initially agreed that everyone would spend an equal amount of time moving the figures behind the screen.",
+      "translationVi": "Để làm một vở múa rối bóng nhỏ, ban đầu nhóm chúng tôi thống nhất mỗi người có thời lượng bằng nhau để điều khiển các hình phía sau màn."
+    },
+    {
+      "segmentId": "ext-c1-r098-s02",
+      "startOffset": 140,
+      "endOffset": 289,
+      "text": "The arrangement sounded fair until rehearsal showed that changing operators halfway through a scene made a character's movements suddenly unfamiliar.",
+      "translationVi": "Cách chia nghe công bằng cho đến khi tập thử cho thấy đổi người giữa cảnh khiến cử động nhân vật đột nhiên trở nên lạ lẫm."
+    },
+    {
+      "segmentId": "ext-c1-r098-s03",
+      "startOffset": 290,
+      "endOffset": 446,
+      "text": "Some members enjoyed manipulating several figures, while another preferred shaping the light and could create effects the rest of us struggled to reproduce.",
+      "translationVi": "Một số thành viên thích điều khiển nhiều hình, còn một người thích tạo ánh sáng và làm được những hiệu ứng mà người khác khó tái hiện."
+    },
+    {
+      "segmentId": "ext-c1-r098-s04",
+      "startOffset": 447,
+      "endOffset": 627,
+      "text": "We could preserve equal turns by requiring everyone to practice every task, but that would use most of the remaining time and still might not make the experience equally rewarding.",
+      "translationVi": "Chúng tôi có thể giữ lượt bằng nhau bằng cách bắt mọi người tập mọi việc, nhưng cách ấy sẽ dùng gần hết thời gian còn lại mà vẫn chưa chắc khiến trải nghiệm đem lại sự hài lòng ngang nhau."
+    },
+    {
+      "segmentId": "ext-c1-r098-s05",
+      "startOffset": 628,
+      "endOffset": 774,
+      "text": "Instead, we discussed which parts each person wanted and what kinds of less visible work needed recognition alongside the movements on the screen.",
+      "translationVi": "Thay vào đó, chúng tôi bàn mỗi người muốn làm phần nào và những việc ít thấy nào cần được ghi nhận bên cạnh chuyển động trên màn."
+    },
+    {
+      "segmentId": "ext-c1-r098-s06",
+      "startOffset": 775,
+      "endOffset": 945,
+      "text": "The resulting roles were unequal in duration and visibility, though everyone could explain both their own contribution and the choices through which it had been assigned.",
+      "translationVi": "Các vai sau đó không bằng nhau về thời lượng và độ nổi bật, nhưng ai cũng giải thích được đóng góp của mình lẫn cách lựa chọn đã dẫn đến phân vai ấy."
+    },
+    {
+      "segmentId": "ext-c1-r098-s07",
+      "startOffset": 946,
+      "endOffset": 1101,
+      "text": "We also agreed to reconsider the arrangement for another production rather than letting one successful division harden into permanent labels about ability.",
+      "translationVi": "Chúng tôi còn thống nhất sẽ xem lại cách chia trong vở khác, thay vì để một lần phân công thành công đông cứng thành nhãn năng lực vĩnh viễn."
+    },
+    {
+      "segmentId": "ext-c1-r098-s08",
+      "startOffset": 1102,
+      "endOffset": 1226,
+      "text": "The performance improved, but its smoothness alone would not have shown whether everyone considered the division acceptable.",
+      "translationVi": "Buổi diễn tốt hơn, nhưng chỉ sự trôi chảy không thể cho biết mọi người có thấy phân công chấp nhận được hay không."
+    },
+    {
+      "segmentId": "ext-c1-r098-s09",
+      "startOffset": 1227,
+      "endOffset": 1378,
+      "text": "Fairness depended on the discussion and revisability of the roles, not on equal minutes or on a good result that might have hidden someone's exclusion.",
+      "translationVi": "Sự công bằng phụ thuộc vào thảo luận và khả năng sửa phân vai, không chỉ số phút bằng nhau hay kết quả tốt có thể che sự bị gạt ra của ai đó."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "manipulating",
+      "meaning": "điều khiển bằng tay",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Some members enjoyed manipulating several figures, while another preferred shaping the light and could create effects the rest of us struggled to reproduce.",
+      "exampleTranslation": "Một số thành viên thích điều khiển nhiều hình, còn một người thích tạo ánh sáng và làm được những hiệu ứng mà người khác khó tái hiện.",
+      "sourceSegmentId": "ext-c1-r098-s03"
+    },
+    {
+      "surfaceForm": "reproduce",
+      "meaning": "tái hiện",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Some members enjoyed manipulating several figures, while another preferred shaping the light and could create effects the rest of us struggled to reproduce.",
+      "exampleTranslation": "Một số thành viên thích điều khiển nhiều hình, còn một người thích tạo ánh sáng và làm được những hiệu ứng mà người khác khó tái hiện.",
+      "sourceSegmentId": "ext-c1-r098-s03"
+    },
+    {
+      "surfaceForm": "rewarding",
+      "meaning": "đem lại sự hài lòng",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "We could preserve equal turns by requiring everyone to practice every task, but that would use most of the remaining time and still might not make the experience equally rewarding.",
+      "exampleTranslation": "Chúng tôi có thể giữ lượt bằng nhau bằng cách bắt mọi người tập mọi việc, nhưng cách ấy sẽ dùng gần hết thời gian còn lại mà vẫn chưa chắc khiến trải nghiệm đem lại sự hài lòng ngang nhau.",
+      "sourceSegmentId": "ext-c1-r098-s04"
+    },
+    {
+      "surfaceForm": "visibility",
+      "meaning": "mức độ được nhìn thấy",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The resulting roles were unequal in duration and visibility, though everyone could explain both their own contribution and the choices through which it had been assigned.",
+      "exampleTranslation": "Các vai sau đó không bằng nhau về thời lượng và độ nổi bật, nhưng ai cũng giải thích được đóng góp của mình lẫn cách lựa chọn đã dẫn đến phân vai ấy.",
+      "sourceSegmentId": "ext-c1-r098-s06"
+    },
+    {
+      "surfaceForm": "harden",
+      "meaning": "trở nên cố định khó thay đổi",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "We also agreed to reconsider the arrangement for another production rather than letting one successful division harden into permanent labels about ability.",
+      "exampleTranslation": "Chúng tôi còn thống nhất sẽ xem lại cách chia trong vở khác, thay vì để một lần phân công thành công đông cứng thành nhãn năng lực vĩnh viễn.",
+      "sourceSegmentId": "ext-c1-r098-s07"
+    },
+    {
+      "surfaceForm": "revisability",
+      "meaning": "khả năng được xem xét và sửa lại",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Fairness depended on the discussion and revisability of the roles, not on equal minutes or on a good result that might have hidden someone's exclusion.",
+      "exampleTranslation": "Sự công bằng phụ thuộc vào thảo luận và khả năng sửa phân vai, không chỉ số phút bằng nhau hay kết quả tốt có thể che sự bị gạt ra của ai đó.",
+      "sourceSegmentId": "ext-c1-r098-s09"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r098-q01",
+      "prompt": "Why is equal operating time insufficient as a definition of fairness?",
+      "options": [
+        {
+          "optionId": "ext-c1-r098-q01-o1",
+          "text": "The group has too few figures to let every member participate during the production."
+        },
+        {
+          "optionId": "ext-c1-r098-q01-o2",
+          "text": "The most experienced members have already agreed to perform every important task."
+        },
+        {
+          "optionId": "ext-c1-r098-q01-o3",
+          "text": "The audience can identify which operator is working behind the screen at each moment."
+        },
+        {
+          "optionId": "ext-c1-r098-q01-o4",
+          "text": "Tasks differ in continuity, interest, and contribution, so identical minutes do not ensure a worthwhile role."
+        }
+      ],
+      "correctOptionId": "ext-c1-r098-q01-o4",
+      "rationaleVi": "Các việc có yêu cầu và sức hấp dẫn khác nhau; chia thời gian bằng nhau chưa bảo đảm mỗi người có vai trò có ý nghĩa."
+    },
+    {
+      "itemId": "ext-c1-r098-q02",
+      "prompt": "Why must the roles remain open to reconsideration?",
+      "options": [
+        {
+          "optionId": "ext-c1-r098-q02-o1",
+          "text": "A useful division should not become a permanent assumption about who is allowed to develop which ability."
+        },
+        {
+          "optionId": "ext-c1-r098-q02-o2",
+          "text": "The current performance cannot improve until all members have exchanged roles once."
+        },
+        {
+          "optionId": "ext-c1-r098-q02-o3",
+          "text": "The lighting effects are unreliable unless another member repeats them immediately."
+        },
+        {
+          "optionId": "ext-c1-r098-q02-o4",
+          "text": "The group expects every later production to use identical figures and scenes."
+        }
+      ],
+      "correctOptionId": "ext-c1-r098-q02-o1",
+      "rationaleVi": "Nhóm muốn tránh biến một cách chia hữu ích thành giới hạn năng lực và cơ hội cố định."
+    },
+    {
+      "itemId": "ext-c1-r098-q03",
+      "prompt": "What does the distinction about smoothness emphasize?",
+      "options": [
+        {
+          "optionId": "ext-c1-r098-q03-o1",
+          "text": "Audience response is less important than equal recognition of every technical task."
+        },
+        {
+          "optionId": "ext-c1-r098-q03-o2",
+          "text": "A good collective result does not by itself establish that participation was acceptable to everyone."
+        },
+        {
+          "optionId": "ext-c1-r098-q03-o3",
+          "text": "A successful performance proves that the original equal-turn agreement was unreasonable."
+        },
+        {
+          "optionId": "ext-c1-r098-q03-o4",
+          "text": "Fairness should be judged before practical rehearsal reveals what each role involves."
+        }
+      ],
+      "correctOptionId": "ext-c1-r098-q03-o2",
+      "rationaleVi": "Kết quả tốt có thể che tiếng nói bị bỏ qua; muốn đánh giá công bằng phải xét quá trình đồng ý và khả năng sửa."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 210
+}

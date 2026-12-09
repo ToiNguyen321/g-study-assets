@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-c1-d069",
+  "version": 1,
+  "level": "C1",
+  "title": "Reading a Fable beyond Its Moral",
+  "topicIds": [
+    "culture"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-c1-d069-01",
+      "surfaceForm": "allegory",
+      "meaning": "truyện hoặc hình ảnh có tầng nghĩa biểu tượng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The allegory connects an ordinary village dispute with a wider question of power.",
+      "exampleTranslation": "Câu chuyện biểu tượng nối tranh chấp bình thường trong làng với câu hỏi rộng hơn về quyền lực."
+    },
+    {
+      "entryId": "ext-c1-d069-02",
+      "surfaceForm": "fable",
+      "meaning": "truyện ngụ ngôn",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The fable ends with negotiation rather than a neatly stated lesson.",
+      "exampleTranslation": "Truyện ngụ ngôn kết bằng thương lượng thay vì bài học được nêu gọn."
+    },
+    {
+      "entryId": "ext-c1-d069-03",
+      "surfaceForm": "premise",
+      "meaning": "giả thiết hoặc ý tưởng xuất phát",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Accepting the magical premise allows us to examine its social consequences.",
+      "exampleTranslation": "Chấp nhận giả thiết phép thuật cho phép xem xét hệ quả xã hội của nó."
+    },
+    {
+      "entryId": "ext-c1-d069-04",
+      "surfaceForm": "implication",
+      "meaning": "hệ quả hoặc điều ngầm gợi ra",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "One implication of the wish becomes visible only when the viewpoint changes.",
+      "exampleTranslation": "Một hệ quả của điều ước chỉ hiện rõ khi góc nhìn đổi."
+    },
+    {
+      "entryId": "ext-c1-d069-05",
+      "surfaceForm": "unintended consequence",
+      "meaning": "hậu quả không chủ ý",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "The unintended consequence challenges the apparent simplicity of the solution.",
+      "exampleTranslation": "Hậu quả không chủ ý thách thức vẻ đơn giản của giải pháp."
+    },
+    {
+      "entryId": "ext-c1-d069-06",
+      "surfaceForm": "viewpoint",
+      "meaning": "góc nhìn",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A shift in viewpoint makes the same silence feel protective and threatening.",
+      "exampleTranslation": "Đổi góc nhìn khiến cùng sự im lặng vừa có vẻ bảo vệ vừa đe dọa."
+    },
+    {
+      "entryId": "ext-c1-d069-07",
+      "surfaceForm": "ambiguous",
+      "meaning": "có thể hiểu theo nhiều cách",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The ambiguous ending leaves the characters' next decision open.",
+      "exampleTranslation": "Kết thúc đa nghĩa để ngỏ quyết định tiếp theo của nhân vật."
+    },
+    {
+      "entryId": "ext-c1-d069-08",
+      "surfaceForm": "unsettling",
+      "meaning": "gây cảm giác bất an",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The unsettling detail is not the magic but the ease with which everyone accepts its cost.",
+      "exampleTranslation": "Chi tiết gây bất an không phải phép thuật mà là việc mọi người dễ dàng chấp nhận cái giá của nó."
+    },
+    {
+      "entryId": "ext-c1-d069-09",
+      "surfaceForm": "utopian",
+      "meaning": "mang lý tưởng về xã hội hoàn hảo",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The utopian promise becomes less convincing when one resident begins to speak.",
+      "exampleTranslation": "Lời hứa về xã hội hoàn hảo bớt thuyết phục khi một cư dân bắt đầu lên tiếng."
+    },
+    {
+      "entryId": "ext-c1-d069-10",
+      "surfaceForm": "coercive",
+      "meaning": "mang tính ép buộc",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The peaceful arrangement turns coercive when disagreement can no longer be heard.",
+      "exampleTranslation": "Cách sắp xếp yên bình thành ép buộc khi bất đồng không còn được nghe."
+    },
+    {
+      "entryId": "ext-c1-d069-11",
+      "surfaceForm": "dissonance",
+      "meaning": "sự xung đột giữa những điều không hòa hợp",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The narrator's cheerful tone creates dissonance with the scene being described.",
+      "exampleTranslation": "Giọng vui của người kể tạo xung đột với cảnh được mô tả."
+    },
+    {
+      "entryId": "ext-c1-d069-12",
+      "surfaceForm": "satirical",
+      "meaning": "mang tính châm biếm",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "A satirical reading draws attention to the villagers' self-congratulation.",
+      "exampleTranslation": "Cách đọc theo hướng châm biếm chú ý việc dân làng tự tán thưởng."
+    },
+    {
+      "entryId": "ext-c1-d069-13",
+      "surfaceForm": "literal",
+      "meaning": "theo nghĩa đen",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "A literal reading explains the wish but misses the question behind it.",
+      "exampleTranslation": "Cách đọc nghĩa đen giải thích điều ước nhưng bỏ lỡ câu hỏi đằng sau."
+    },
+    {
+      "entryId": "ext-c1-d069-14",
+      "surfaceForm": "figurative",
+      "meaning": "theo nghĩa hình tượng",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The figurative meaning depends on how the characters use the gift.",
+      "exampleTranslation": "Nghĩa hình tượng phụ thuộc cách nhân vật dùng món quà."
+    },
+    {
+      "entryId": "ext-c1-d069-15",
+      "surfaceForm": "resolution",
+      "meaning": "cách giải quyết ở cuối truyện",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The absence of a final resolution keeps the conflict available for thought.",
+      "exampleTranslation": "Việc không có cách giải quyết cuối cùng giữ xung đột để người đọc suy nghĩ."
+    },
+    {
+      "entryId": "ext-c1-d069-16",
+      "surfaceForm": "subvert",
+      "meaning": "đảo ngược hoặc làm lung lay kỳ vọng",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "The last scene can subvert the reassuring pattern established at the beginning.",
+      "exampleTranslation": "Cảnh cuối có thể đảo ngược mạch trấn an được tạo từ đầu."
+    },
+    {
+      "entryId": "ext-c1-d069-17",
+      "surfaceForm": "moral certainty",
+      "meaning": "sự chắc chắn về phán xét đúng sai",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "The story questions moral certainty without suggesting that every choice is equivalent.",
+      "exampleTranslation": "Truyện đặt nghi vấn về sự chắc chắn khi phán xét nhưng không cho rằng mọi lựa chọn ngang nhau."
+    },
+    {
+      "entryId": "ext-c1-d069-18",
+      "surfaceForm": "interpretive leap",
+      "meaning": "bước suy diễn vượt khỏi dữ kiện trực tiếp",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "Calling the stranger malicious requires an interpretive leap the text does not support.",
+      "exampleTranslation": "Gọi người lạ là ác ý đòi bước suy diễn mà văn bản không hỗ trợ."
+    },
+    {
+      "entryId": "ext-c1-d069-19",
+      "surfaceForm": "narrative distance",
+      "meaning": "khoảng cách giữa cách kể và nhân vật hoặc sự kiện",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "The narrative distance lets us notice a contradiction the protagonist overlooks.",
+      "exampleTranslation": "Khoảng cách trong cách kể giúp thấy mâu thuẫn nhân vật chính bỏ qua."
+    },
+    {
+      "entryId": "ext-c1-d069-20",
+      "surfaceForm": "leave open",
+      "meaning": "để ngỏ",
+      "type": "phrase",
+      "partOfSpeech": "verb phrase",
+      "example": "The author chose to leave open whether the villagers would reach an agreement.",
+      "exampleTranslation": "Tác giả chọn để ngỏ liệu dân làng có đạt thỏa thuận hay không."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

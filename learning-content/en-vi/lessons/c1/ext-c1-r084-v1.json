@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r084",
+  "version": 1,
+  "level": "C1",
+  "title": "What Counts as an Invitation",
+  "descriptionVi": "Tình huống về cách một lời mời rộng được hiểu trong quan hệ thân thiết.",
+  "topicIds": [
+    "pragmatics"
+  ],
+  "tier": "full",
+  "sourceText": "When an old friend moved nearby, I ended our first phone call by saying that she should come over anytime, pleased to offer a welcome without ceremony. The following afternoon she arrived with a bag of fruit while I was preparing for an online interview that required the apartment to remain quiet. I was startled by the timing, then embarrassed by my surprise, because she had acted on the freedom my own words appeared to provide. She had understood anytime as removing the need to check, whereas I had used it to express affection while assuming that a brief message would naturally come first. Neither interpretation was made explicit during the call, and invoking the dictionary would not settle what kind of welcome each of us had imagined. I explained the interview and suggested an evening visit, taking care not to describe her arrival as a failure to respect a condition I had left unstated. Later we joked about the phrase and agreed that an invitation could be warm without promising immediate availability on every possible occasion. The adjustment did not make our friendship less spontaneous; it gave spontaneity a setting in which neither person had to guess whether a welcome would become an inconvenience. What needed clarification was not whether I wanted her company, but how a generous expression was meant to fit the ordinary demands of our days.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r084-s01",
+      "startOffset": 0,
+      "endOffset": 151,
+      "text": "When an old friend moved nearby, I ended our first phone call by saying that she should come over anytime, pleased to offer a welcome without ceremony.",
+      "translationVi": "Khi một người bạn cũ chuyển đến gần, tôi kết thúc cuộc gọi đầu bằng lời mời cô cứ ghé bất cứ lúc nào, vui vì mình có thể đón bạn không cần khách sáo."
+    },
+    {
+      "segmentId": "ext-c1-r084-s02",
+      "startOffset": 152,
+      "endOffset": 298,
+      "text": "The following afternoon she arrived with a bag of fruit while I was preparing for an online interview that required the apartment to remain quiet.",
+      "translationVi": "Chiều hôm sau, cô đến với một túi trái cây đúng lúc tôi chuẩn bị một cuộc phỏng vấn trực tuyến cần căn hộ yên tĩnh."
+    },
+    {
+      "segmentId": "ext-c1-r084-s03",
+      "startOffset": 299,
+      "endOffset": 432,
+      "text": "I was startled by the timing, then embarrassed by my surprise, because she had acted on the freedom my own words appeared to provide.",
+      "translationVi": "Tôi giật mình vì thời điểm ấy rồi lại xấu hổ vì phản ứng của mình, bởi cô đã hành động theo sự tự do mà chính lời tôi dường như cho phép."
+    },
+    {
+      "segmentId": "ext-c1-r084-s04",
+      "startOffset": 433,
+      "endOffset": 597,
+      "text": "She had understood anytime as removing the need to check, whereas I had used it to express affection while assuming that a brief message would naturally come first.",
+      "translationVi": "Cô hiểu bất cứ lúc nào là không cần hỏi trước, còn tôi dùng nó để thể hiện tình cảm nhưng mặc nhiên cho rằng sẽ có một tin nhắn ngắn trước khi ghé."
+    },
+    {
+      "segmentId": "ext-c1-r084-s05",
+      "startOffset": 598,
+      "endOffset": 746,
+      "text": "Neither interpretation was made explicit during the call, and invoking the dictionary would not settle what kind of welcome each of us had imagined.",
+      "translationVi": "Không cách hiểu nào được nói rõ trong cuộc gọi, và viện đến từ điển cũng không giải quyết được mỗi người đã hình dung kiểu đón tiếp nào."
+    },
+    {
+      "segmentId": "ext-c1-r084-s06",
+      "startOffset": 747,
+      "endOffset": 901,
+      "text": "I explained the interview and suggested an evening visit, taking care not to describe her arrival as a failure to respect a condition I had left unstated.",
+      "translationVi": "Tôi giải thích về cuộc phỏng vấn và đề nghị cô đến buổi tối, đồng thời tránh xem lần ghé này là việc cô không tôn trọng một điều kiện mà tôi chưa nói."
+    },
+    {
+      "segmentId": "ext-c1-r084-s07",
+      "startOffset": 902,
+      "endOffset": 1046,
+      "text": "Later we joked about the phrase and agreed that an invitation could be warm without promising immediate availability on every possible occasion.",
+      "translationVi": "Sau đó, chúng tôi đùa về cụm từ ấy và thống nhất rằng lời mời vẫn có thể nồng nhiệt mà không hứa lúc nào cũng sẵn sàng ngay."
+    },
+    {
+      "segmentId": "ext-c1-r084-s08",
+      "startOffset": 1047,
+      "endOffset": 1223,
+      "text": "The adjustment did not make our friendship less spontaneous; it gave spontaneity a setting in which neither person had to guess whether a welcome would become an inconvenience.",
+      "translationVi": "Sự điều chỉnh không khiến tình bạn bớt tự nhiên; nó tạo bối cảnh để sự tự nhiên không đòi một người đoán xem lời đón chào có trở thành điều bất tiện hay không."
+    },
+    {
+      "segmentId": "ext-c1-r084-s09",
+      "startOffset": 1224,
+      "endOffset": 1368,
+      "text": "What needed clarification was not whether I wanted her company, but how a generous expression was meant to fit the ordinary demands of our days.",
+      "translationVi": "Điều cần làm rõ không phải tôi có muốn bầu bạn với cô hay không, mà là một cách nói hào phóng nên phù hợp thế nào với những đòi hỏi thường ngày của cả hai."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "ceremony",
+      "meaning": "sự khách sáo hoặc nghi thức",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "When an old friend moved nearby, I ended our first phone call by saying that she should come over anytime, pleased to offer a welcome without ceremony.",
+      "exampleTranslation": "Khi một người bạn cũ chuyển đến gần, tôi kết thúc cuộc gọi đầu bằng lời mời cô cứ ghé bất cứ lúc nào, vui vì mình có thể đón bạn không cần khách sáo.",
+      "sourceSegmentId": "ext-c1-r084-s01"
+    },
+    {
+      "surfaceForm": "startled",
+      "meaning": "giật mình",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "I was startled by the timing, then embarrassed by my surprise, because she had acted on the freedom my own words appeared to provide.",
+      "exampleTranslation": "Tôi giật mình vì thời điểm ấy rồi lại xấu hổ vì phản ứng của mình, bởi cô đã hành động theo sự tự do mà chính lời tôi dường như cho phép.",
+      "sourceSegmentId": "ext-c1-r084-s03"
+    },
+    {
+      "surfaceForm": "invoking",
+      "meaning": "viện đến",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Neither interpretation was made explicit during the call, and invoking the dictionary would not settle what kind of welcome each of us had imagined.",
+      "exampleTranslation": "Không cách hiểu nào được nói rõ trong cuộc gọi, và viện đến từ điển cũng không giải quyết được mỗi người đã hình dung kiểu đón tiếp nào.",
+      "sourceSegmentId": "ext-c1-r084-s05"
+    },
+    {
+      "surfaceForm": "unstated",
+      "meaning": "chưa được nói ra",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "I explained the interview and suggested an evening visit, taking care not to describe her arrival as a failure to respect a condition I had left unstated.",
+      "exampleTranslation": "Tôi giải thích về cuộc phỏng vấn và đề nghị cô đến buổi tối, đồng thời tránh xem lần ghé này là việc cô không tôn trọng một điều kiện mà tôi chưa nói.",
+      "sourceSegmentId": "ext-c1-r084-s06"
+    },
+    {
+      "surfaceForm": "spontaneous",
+      "meaning": "tự nhiên không sắp đặt trước",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The adjustment did not make our friendship less spontaneous; it gave spontaneity a setting in which neither person had to guess whether a welcome would become an inconvenience.",
+      "exampleTranslation": "Sự điều chỉnh không khiến tình bạn bớt tự nhiên; nó tạo bối cảnh để sự tự nhiên không đòi một người đoán xem lời đón chào có trở thành điều bất tiện hay không.",
+      "sourceSegmentId": "ext-c1-r084-s08"
+    },
+    {
+      "surfaceForm": "clarification",
+      "meaning": "sự làm rõ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "What needed clarification was not whether I wanted her company, but how a generous expression was meant to fit the ordinary demands of our days.",
+      "exampleTranslation": "Điều cần làm rõ không phải tôi có muốn bầu bạn với cô hay không, mà là một cách nói hào phóng nên phù hợp thế nào với những đòi hỏi thường ngày của cả hai.",
+      "sourceSegmentId": "ext-c1-r084-s09"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r084-q01",
+      "prompt": "What causes the awkward visit?",
+      "options": [
+        {
+          "optionId": "ext-c1-r084-q01-o1",
+          "text": "The visitor has forgotten that the narrator works from a different city."
+        },
+        {
+          "optionId": "ext-c1-r084-q01-o2",
+          "text": "The friends attach different practical expectations to the same warm expression."
+        },
+        {
+          "optionId": "ext-c1-r084-q01-o3",
+          "text": "The narrator uses the interview as an excuse to avoid an unwanted friendship."
+        },
+        {
+          "optionId": "ext-c1-r084-q01-o4",
+          "text": "The visitor considers bringing fruit sufficient payment for an extended stay."
+        }
+      ],
+      "correctOptionId": "ext-c1-r084-q01-o2",
+      "rationaleVi": "Hai người cùng hiểu là lời mời thân tình nhưng khác nhau về việc có cần nhắn trước hay không."
+    },
+    {
+      "itemId": "ext-c1-r084-q02",
+      "prompt": "Why would a dictionary definition not settle the issue?",
+      "options": [
+        {
+          "optionId": "ext-c1-r084-q02-o1",
+          "text": "The friends are using two languages whose dictionaries define the phrase differently."
+        },
+        {
+          "optionId": "ext-c1-r084-q02-o2",
+          "text": "The visitor's arrival proves that the expression has no recognizable meaning."
+        },
+        {
+          "optionId": "ext-c1-r084-q02-o3",
+          "text": "The disagreement concerns how the expression functions within their relationship and routines."
+        },
+        {
+          "optionId": "ext-c1-r084-q02-o4",
+          "text": "The narrator believes affectionate expressions should never carry practical implications."
+        }
+      ],
+      "correctOptionId": "ext-c1-r084-q02-o3",
+      "rationaleVi": "Vấn đề là kỳ vọng giao tiếp và sinh hoạt, không chỉ nghĩa trực tiếp của các từ."
+    },
+    {
+      "itemId": "ext-c1-r084-q03",
+      "prompt": "What is significant about the narrator's explanation?",
+      "options": [
+        {
+          "optionId": "ext-c1-r084-q03-o1",
+          "text": "It withdraws the original welcome until the visitor agrees to apologize."
+        },
+        {
+          "optionId": "ext-c1-r084-q03-o2",
+          "text": "It treats checking in advance as a rule all friends should already know."
+        },
+        {
+          "optionId": "ext-c1-r084-q03-o3",
+          "text": "It makes evening visits the only acceptable form of contact in their friendship."
+        },
+        {
+          "optionId": "ext-c1-r084-q03-o4",
+          "text": "It states a present limit without retroactively blaming the visitor for an unspoken condition."
+        }
+      ],
+      "correctOptionId": "ext-c1-r084-q03-o4",
+      "rationaleVi": "Người kể làm rõ giới hạn nhưng không gán cho bạn lỗi vi phạm điều kiện chưa hề được nói."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 230
+}

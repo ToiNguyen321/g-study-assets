@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r086",
+  "version": 1,
+  "level": "C1",
+  "title": "The City Heard from Indoors",
+  "descriptionVi": "Tùy bút về âm thanh đô thị và sự khác nhau giữa ghé qua với sinh sống.",
+  "topicIds": [
+    "urban-experience"
+  ],
+  "tier": "full",
+  "sourceText": "On a short visit to a coastal town, I praised the market's lively morning sounds in a note I later sent to a friend who lived above it. She replied that she enjoyed the market too, but asked whether I had heard it through a bedroom window after returning from a late shift. I had encountered the calls as an invitation to explore, with coffee in my hand and no obligation to remain if the bustle became tiring. For her, the same sounds belonged to a place she valued and to a daily timetable that did not always accommodate her own. I initially felt that her reply corrected my pleasure, as though I should withdraw the description of the town as lively. But she had not denied the pleasure; she had challenged the ease with which a visitor could turn one encounter into the place's defining quality. When I returned, we walked through the market together, and her greetings to familiar sellers made clear that discomfort had not canceled attachment. My next description kept the sounds but located the listener more carefully, noting when I heard them and how freely I could leave. A place can welcome someone briefly while making complicated demands on another person, and neither account becomes complete merely by being more affectionate or more critical.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r086-s01",
+      "startOffset": 0,
+      "endOffset": 135,
+      "text": "On a short visit to a coastal town, I praised the market's lively morning sounds in a note I later sent to a friend who lived above it.",
+      "translationVi": "Trong chuyến thăm ngắn một thị trấn ven biển, tôi khen âm thanh nhộn nhịp của chợ buổi sáng trong lời nhắn sau đó gửi cho người bạn sống phía trên chợ."
+    },
+    {
+      "segmentId": "ext-c1-r086-s02",
+      "startOffset": 136,
+      "endOffset": 273,
+      "text": "She replied that she enjoyed the market too, but asked whether I had heard it through a bedroom window after returning from a late shift.",
+      "translationVi": "Cô đáp rằng mình cũng thích khu chợ, nhưng hỏi liệu tôi đã từng nghe nó qua cửa sổ phòng ngủ sau một ca làm muộn hay chưa."
+    },
+    {
+      "segmentId": "ext-c1-r086-s03",
+      "startOffset": 274,
+      "endOffset": 410,
+      "text": "I had encountered the calls as an invitation to explore, with coffee in my hand and no obligation to remain if the bustle became tiring.",
+      "translationVi": "Tôi tiếp nhận tiếng rao như lời mời khám phá, với cà phê trên tay và không có nghĩa vụ phải ở lại nếu sự náo nhiệt làm mình mệt."
+    },
+    {
+      "segmentId": "ext-c1-r086-s04",
+      "startOffset": 411,
+      "endOffset": 532,
+      "text": "For her, the same sounds belonged to a place she valued and to a daily timetable that did not always accommodate her own.",
+      "translationVi": "Với cô, những âm thanh ấy vừa thuộc một nơi mình quý mến, vừa thuộc lịch sinh hoạt hằng ngày không phải lúc nào cũng phù hợp lịch của cô."
+    },
+    {
+      "segmentId": "ext-c1-r086-s05",
+      "startOffset": 533,
+      "endOffset": 654,
+      "text": "I initially felt that her reply corrected my pleasure, as though I should withdraw the description of the town as lively.",
+      "translationVi": "Ban đầu, tôi thấy lời đáp như sửa lại niềm vui của mình, như thể phải rút lời miêu tả thị trấn nhộn nhịp."
+    },
+    {
+      "segmentId": "ext-c1-r086-s06",
+      "startOffset": 655,
+      "endOffset": 800,
+      "text": "But she had not denied the pleasure; she had challenged the ease with which a visitor could turn one encounter into the place's defining quality.",
+      "translationVi": "Nhưng cô không phủ nhận niềm vui ấy; cô chất vấn việc một du khách quá dễ biến một lần tiếp xúc thành đặc điểm định nghĩa cả nơi chốn."
+    },
+    {
+      "segmentId": "ext-c1-r086-s07",
+      "startOffset": 801,
+      "endOffset": 950,
+      "text": "When I returned, we walked through the market together, and her greetings to familiar sellers made clear that discomfort had not canceled attachment.",
+      "translationVi": "Khi tôi quay lại, chúng tôi cùng đi qua chợ, và lời cô chào những người bán quen cho thấy sự khó chịu không hề xóa đi gắn bó."
+    },
+    {
+      "segmentId": "ext-c1-r086-s08",
+      "startOffset": 951,
+      "endOffset": 1082,
+      "text": "My next description kept the sounds but located the listener more carefully, noting when I heard them and how freely I could leave.",
+      "translationVi": "Lời miêu tả tiếp theo của tôi vẫn giữ âm thanh nhưng xác định người nghe cẩn thận hơn, ghi rõ lúc mình nghe và mức độ tự do rời đi."
+    },
+    {
+      "segmentId": "ext-c1-r086-s09",
+      "startOffset": 1083,
+      "endOffset": 1259,
+      "text": "A place can welcome someone briefly while making complicated demands on another person, and neither account becomes complete merely by being more affectionate or more critical.",
+      "translationVi": "Một nơi có thể chào đón ai đó trong thời gian ngắn nhưng lại đặt ra những đòi hỏi phức tạp với người khác; không lời kể nào trở nên đầy đủ chỉ vì giàu tình cảm hơn hoặc phê phán hơn."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "bustle",
+      "meaning": "sự náo nhiệt",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "I had encountered the calls as an invitation to explore, with coffee in my hand and no obligation to remain if the bustle became tiring.",
+      "exampleTranslation": "Tôi tiếp nhận tiếng rao như lời mời khám phá, với cà phê trên tay và không có nghĩa vụ phải ở lại nếu sự náo nhiệt làm mình mệt.",
+      "sourceSegmentId": "ext-c1-r086-s03"
+    },
+    {
+      "surfaceForm": "accommodate",
+      "meaning": "đáp ứng hoặc phù hợp với",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "For her, the same sounds belonged to a place she valued and to a daily timetable that did not always accommodate her own.",
+      "exampleTranslation": "Với cô, những âm thanh ấy vừa thuộc một nơi mình quý mến, vừa thuộc lịch sinh hoạt hằng ngày không phải lúc nào cũng phù hợp lịch của cô.",
+      "sourceSegmentId": "ext-c1-r086-s04"
+    },
+    {
+      "surfaceForm": "defining",
+      "meaning": "có tính định hình đặc trưng",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "But she had not denied the pleasure; she had challenged the ease with which a visitor could turn one encounter into the place's defining quality.",
+      "exampleTranslation": "Nhưng cô không phủ nhận niềm vui ấy; cô chất vấn việc một du khách quá dễ biến một lần tiếp xúc thành đặc điểm định nghĩa cả nơi chốn.",
+      "sourceSegmentId": "ext-c1-r086-s06"
+    },
+    {
+      "surfaceForm": "attachment",
+      "meaning": "sự gắn bó",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "When I returned, we walked through the market together, and her greetings to familiar sellers made clear that discomfort had not canceled attachment.",
+      "exampleTranslation": "Khi tôi quay lại, chúng tôi cùng đi qua chợ, và lời cô chào những người bán quen cho thấy sự khó chịu không hề xóa đi gắn bó.",
+      "sourceSegmentId": "ext-c1-r086-s07"
+    },
+    {
+      "surfaceForm": "affectionate",
+      "meaning": "giàu tình cảm",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "A place can welcome someone briefly while making complicated demands on another person, and neither account becomes complete merely by being more affectionate or more critical.",
+      "exampleTranslation": "Một nơi có thể chào đón ai đó trong thời gian ngắn nhưng lại đặt ra những đòi hỏi phức tạp với người khác; không lời kể nào trở nên đầy đủ chỉ vì giàu tình cảm hơn hoặc phê phán hơn.",
+      "sourceSegmentId": "ext-c1-r086-s09"
+    },
+    {
+      "surfaceForm": "critical",
+      "meaning": "mang tính phê phán",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "A place can welcome someone briefly while making complicated demands on another person, and neither account becomes complete merely by being more affectionate or more critical.",
+      "exampleTranslation": "Một nơi có thể chào đón ai đó trong thời gian ngắn nhưng lại đặt ra những đòi hỏi phức tạp với người khác; không lời kể nào trở nên đầy đủ chỉ vì giàu tình cảm hơn hoặc phê phán hơn.",
+      "sourceSegmentId": "ext-c1-r086-s09"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r086-q01",
+      "prompt": "What asymmetry does the friend's question identify?",
+      "options": [
+        {
+          "optionId": "ext-c1-r086-q01-o1",
+          "text": "The visitor hears a different market from the one beneath the friend's apartment."
+        },
+        {
+          "optionId": "ext-c1-r086-q01-o2",
+          "text": "The resident knows too much about the sellers to enjoy their morning conversations."
+        },
+        {
+          "optionId": "ext-c1-r086-q01-o3",
+          "text": "The visitor's account gives more attention to sounds than to the market's appearance."
+        },
+        {
+          "optionId": "ext-c1-r086-q01-o4",
+          "text": "The visitor can choose the encounter's timing and duration more freely than a resident can."
+        }
+      ],
+      "correctOptionId": "ext-c1-r086-q01-o4",
+      "rationaleVi": "Du khách có thể đến khi thích và rời đi khi mệt, khác người sống ở đó sau một ca làm muộn."
+    },
+    {
+      "itemId": "ext-c1-r086-q02",
+      "prompt": "What do the friend's greetings to sellers contribute?",
+      "options": [
+        {
+          "optionId": "ext-c1-r086-q02-o1",
+          "text": "They show that discomfort and attachment can coexist in the same relationship with a place."
+        },
+        {
+          "optionId": "ext-c1-r086-q02-o2",
+          "text": "They establish that the market's noise is only troublesome to unfamiliar visitors."
+        },
+        {
+          "optionId": "ext-c1-r086-q02-o3",
+          "text": "They demonstrate that the friend's earlier criticism was intended as a joke."
+        },
+        {
+          "optionId": "ext-c1-r086-q02-o4",
+          "text": "They reveal that the visitor had mistaken private conversations for public calls."
+        }
+      ],
+      "correctOptionId": "ext-c1-r086-q02-o1",
+      "rationaleVi": "Chi tiết này tránh biến lời phê bình thành phủ nhận tình cảm; cô vừa gắn bó vừa chịu bất tiện."
+    },
+    {
+      "itemId": "ext-c1-r086-q03",
+      "prompt": "How does the later description become more responsible?",
+      "options": [
+        {
+          "optionId": "ext-c1-r086-q03-o1",
+          "text": "It replaces an appreciative account with the resident's more authoritative criticism."
+        },
+        {
+          "optionId": "ext-c1-r086-q03-o2",
+          "text": "It situates the pleasure within the listener's particular access and freedom."
+        },
+        {
+          "optionId": "ext-c1-r086-q03-o3",
+          "text": "It omits sound because sensory impressions cannot be compared fairly."
+        },
+        {
+          "optionId": "ext-c1-r086-q03-o4",
+          "text": "It treats the two accounts as stages leading toward one shared evaluation."
+        }
+      ],
+      "correctOptionId": "ext-c1-r086-q03-o2",
+      "rationaleVi": "Người kể giữ trải nghiệm vui nhưng nói rõ vị trí và điều kiện nghe của mình, không dùng nó định nghĩa toàn bộ thị trấn."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 219
+}

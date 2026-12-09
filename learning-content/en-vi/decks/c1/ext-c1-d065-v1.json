@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-c1-d065",
+  "version": 1,
+  "level": "C1",
+  "title": "Discussing Fairness and Participation",
+  "topicIds": [
+    "sports"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-c1-d065-01",
+      "surfaceForm": "handicap",
+      "meaning": "điểm chấp hoặc bất lợi được áp dụng để cân bằng cơ hội thi đấu",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A handicap can make a contest closer without making abilities identical.",
+      "exampleTranslation": "Điểm chấp có thể khiến cuộc đấu sát hơn mà không làm năng lực giống nhau."
+    },
+    {
+      "entryId": "ext-c1-d065-02",
+      "surfaceForm": "agency",
+      "meaning": "khả năng tự lựa chọn và hành động",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The helpful arrangement still left each player some agency.",
+      "exampleTranslation": "Cách sắp xếp hỗ trợ vẫn để mỗi người chơi có quyền tự lựa chọn."
+    },
+    {
+      "entryId": "ext-c1-d065-03",
+      "surfaceForm": "paternalistic",
+      "meaning": "quyết định thay người khác vì cho rằng tốt cho họ",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The offer became paternalistic when refusal was treated as unreasonable.",
+      "exampleTranslation": "Lời đề nghị trở thành áp đặt vì cho là tốt khi việc từ chối bị xem là vô lý."
+    },
+    {
+      "entryId": "ext-c1-d065-04",
+      "surfaceForm": "parity",
+      "meaning": "mức ngang bằng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Parity in starting points did not produce parity in experience.",
+      "exampleTranslation": "Ngang điểm xuất phát không tạo ra trải nghiệm ngang nhau."
+    },
+    {
+      "entryId": "ext-c1-d065-05",
+      "surfaceForm": "procedural",
+      "meaning": "thuộc về cách thức tiến hành",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Their objection was procedural: nobody had asked before changing the rules.",
+      "exampleTranslation": "Sự phản đối của họ liên quan thủ tục: không ai được hỏi trước khi luật đổi."
+    },
+    {
+      "entryId": "ext-c1-d065-06",
+      "surfaceForm": "equitable",
+      "meaning": "công bằng có xét hoàn cảnh khác nhau",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "An equitable arrangement considered what each participant hoped to practice.",
+      "exampleTranslation": "Cách sắp xếp công bằng xét điều mỗi người tham gia muốn luyện."
+    },
+    {
+      "entryId": "ext-c1-d065-07",
+      "surfaceForm": "voluntary",
+      "meaning": "tự nguyện",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The modification remained voluntary rather than becoming a condition of entry.",
+      "exampleTranslation": "Điều chỉnh vẫn tự nguyện thay vì thành điều kiện tham gia."
+    },
+    {
+      "entryId": "ext-c1-d065-08",
+      "surfaceForm": "reciprocity",
+      "meaning": "sự có đi có lại",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Reciprocity did not require the two players to contribute in identical ways.",
+      "exampleTranslation": "Sự có đi có lại không đòi hai người chơi đóng góp giống hệt nhau."
+    },
+    {
+      "entryId": "ext-c1-d065-09",
+      "surfaceForm": "accommodation",
+      "meaning": "sự điều chỉnh để đáp ứng nhu cầu",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The accommodation worked because the person using it helped design it.",
+      "exampleTranslation": "Sự điều chỉnh hiệu quả vì người sử dụng cùng tham gia thiết kế."
+    },
+    {
+      "entryId": "ext-c1-d065-10",
+      "surfaceForm": "competitive balance",
+      "meaning": "sự cân bằng sức cạnh tranh",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "Competitive balance was one aim of the evening, not its only possible aim.",
+      "exampleTranslation": "Cân bằng sức cạnh tranh là một mục tiêu của buổi tối, không phải mục tiêu duy nhất có thể có."
+    },
+    {
+      "entryId": "ext-c1-d065-11",
+      "surfaceForm": "consent",
+      "meaning": "sự đồng ý",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Earlier consent did not settle every later change in the arrangement.",
+      "exampleTranslation": "Sự đồng ý trước đó không quyết định mọi thay đổi về sau."
+    },
+    {
+      "entryId": "ext-c1-d065-12",
+      "surfaceForm": "asymmetry",
+      "meaning": "sự không cân xứng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The asymmetry in experience was obvious without being embarrassing.",
+      "exampleTranslation": "Sự chênh lệch kinh nghiệm rõ ràng mà không gây xấu hổ."
+    },
+    {
+      "entryId": "ext-c1-d065-13",
+      "surfaceForm": "compensatory",
+      "meaning": "nhằm bù lại bất lợi",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The compensatory points addressed the score but not the purpose of the match.",
+      "exampleTranslation": "Điểm bù xử lý điểm số nhưng chưa xử lý mục đích trận đấu."
+    },
+    {
+      "entryId": "ext-c1-d065-14",
+      "surfaceForm": "legitimacy",
+      "meaning": "tính chính đáng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The rule's legitimacy depended partly on whether participants had accepted it.",
+      "exampleTranslation": "Tính chính đáng của luật phần nào phụ thuộc việc người tham gia đã chấp nhận chưa."
+    },
+    {
+      "entryId": "ext-c1-d065-15",
+      "surfaceForm": "discretion",
+      "meaning": "quyền linh hoạt quyết định",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The organizer used discretion to adapt the session to the group.",
+      "exampleTranslation": "Người tổ chức linh hoạt quyết định cách điều chỉnh buổi chơi cho nhóm."
+    },
+    {
+      "entryId": "ext-c1-d065-16",
+      "surfaceForm": "entitlement",
+      "meaning": "quyền được hưởng một điều",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Winning a round did not create an entitlement to choose the next opponent.",
+      "exampleTranslation": "Thắng một vòng không tạo quyền chọn đối thủ tiếp theo."
+    },
+    {
+      "entryId": "ext-c1-d065-17",
+      "surfaceForm": "presumption",
+      "meaning": "giả định chưa được xác nhận",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The presumption that everyone wanted a close score proved mistaken.",
+      "exampleTranslation": "Giả định rằng ai cũng muốn điểm số sát nhau hóa ra sai."
+    },
+    {
+      "entryId": "ext-c1-d065-18",
+      "surfaceForm": "participatory",
+      "meaning": "có sự tham gia quyết định của người liên quan",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "A participatory discussion produced an arrangement the players understood.",
+      "exampleTranslation": "Cuộc thảo luận có người chơi tham gia quyết định tạo ra cách sắp xếp họ hiểu rõ."
+    },
+    {
+      "entryId": "ext-c1-d065-19",
+      "surfaceForm": "unequal footing",
+      "meaning": "vị thế xuất phát không ngang nhau",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "They began on unequal footing but agreed on what would make the practice useful.",
+      "exampleTranslation": "Họ bắt đầu ở vị thế không ngang nhau nhưng thống nhất điều khiến buổi tập hữu ích."
+    },
+    {
+      "entryId": "ext-c1-d065-20",
+      "surfaceForm": "opt out",
+      "meaning": "chọn không tham gia",
+      "type": "phrase",
+      "partOfSpeech": "phrasal verb",
+      "example": "Players could opt out of the handicap without having to defend their pride.",
+      "exampleTranslation": "Người chơi có thể chọn không nhận điểm chấp mà không phải giải thích về lòng tự trọng."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

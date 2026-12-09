@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r085",
+  "version": 1,
+  "level": "C1",
+  "title": "A Building Experienced in Miniature",
+  "descriptionVi": "Bài bình luận về mô hình kiến trúc và giới hạn của điểm nhìn.",
+  "topicIds": [
+    "architecture-and-design"
+  ],
+  "tier": "full",
+  "sourceText": "At an exhibition of imaginary buildings, I spent several minutes admiring a model whose open central space appeared to connect every room effortlessly. From above, I could see the whole arrangement at once, and this visual command made circulation through the building seem equally straightforward. The designer then invited me to look through a small opening at the height of a person standing beside the entrance. The central space disappeared behind a wall, while two identical passages offered no obvious clue about which one led toward it. Nothing in the model had changed, but the comprehensive view I had mistaken for the visitor's experience was no longer available. The designer was not presenting this as a hidden defect she had accidentally overlooked; she used the model to explore whether uncertainty at the entrance could serve a deliberate purpose. A gradual discovery might suit one kind of exhibition, she suggested, while frustrating people who needed to reach a particular room without exploring. We discussed those differences rather than assuming that a pleasing arrangement seen from above would provide a universally pleasing way of moving through it. The miniature was most useful when it interrupted my confidence in the view it first made so satisfyingly easy to possess.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r085-s01",
+      "startOffset": 0,
+      "endOffset": 151,
+      "text": "At an exhibition of imaginary buildings, I spent several minutes admiring a model whose open central space appeared to connect every room effortlessly.",
+      "translationVi": "Tại một triển lãm các tòa nhà tưởng tượng, tôi dành vài phút ngắm mô hình có khoảng trung tâm mở dường như nối mọi phòng một cách nhẹ nhàng."
+    },
+    {
+      "segmentId": "ext-c1-r085-s02",
+      "startOffset": 152,
+      "endOffset": 298,
+      "text": "From above, I could see the whole arrangement at once, and this visual command made circulation through the building seem equally straightforward.",
+      "translationVi": "Nhìn từ trên, tôi thấy toàn bộ cách bố trí cùng lúc, và khả năng bao quát ấy khiến việc di chuyển trong tòa nhà cũng có vẻ đơn giản tương tự."
+    },
+    {
+      "segmentId": "ext-c1-r085-s03",
+      "startOffset": 299,
+      "endOffset": 415,
+      "text": "The designer then invited me to look through a small opening at the height of a person standing beside the entrance.",
+      "translationVi": "Sau đó, nhà thiết kế mời tôi nhìn qua một khe nhỏ ngang tầm mắt người đứng cạnh lối vào."
+    },
+    {
+      "segmentId": "ext-c1-r085-s04",
+      "startOffset": 416,
+      "endOffset": 544,
+      "text": "The central space disappeared behind a wall, while two identical passages offered no obvious clue about which one led toward it.",
+      "translationVi": "Khoảng trung tâm biến mất sau tường, còn hai hành lang giống nhau không đưa ra dấu hiệu rõ ràng cho biết lối nào dẫn đến đó."
+    },
+    {
+      "segmentId": "ext-c1-r085-s05",
+      "startOffset": 545,
+      "endOffset": 674,
+      "text": "Nothing in the model had changed, but the comprehensive view I had mistaken for the visitor's experience was no longer available.",
+      "translationVi": "Mô hình không thay đổi, nhưng góc nhìn bao quát mà tôi đã nhầm với trải nghiệm của khách không còn tồn tại."
+    },
+    {
+      "segmentId": "ext-c1-r085-s06",
+      "startOffset": 675,
+      "endOffset": 863,
+      "text": "The designer was not presenting this as a hidden defect she had accidentally overlooked; she used the model to explore whether uncertainty at the entrance could serve a deliberate purpose.",
+      "translationVi": "Nhà thiết kế không giới thiệu điều này như một khuyết điểm tiềm ẩn mà mình đã vô tình bỏ sót; cô dùng mô hình để tìm hiểu liệu sự chưa rõ ràng ở lối vào có thể phục vụ một dụng ý hay không."
+    },
+    {
+      "segmentId": "ext-c1-r085-s07",
+      "startOffset": 864,
+      "endOffset": 1015,
+      "text": "A gradual discovery might suit one kind of exhibition, she suggested, while frustrating people who needed to reach a particular room without exploring.",
+      "translationVi": "Cô gợi ý rằng khám phá dần có thể hợp với một kiểu triển lãm nhưng làm khó những người cần đến phòng cụ thể mà không muốn khám phá."
+    },
+    {
+      "segmentId": "ext-c1-r085-s08",
+      "startOffset": 1016,
+      "endOffset": 1174,
+      "text": "We discussed those differences rather than assuming that a pleasing arrangement seen from above would provide a universally pleasing way of moving through it.",
+      "translationVi": "Chúng tôi bàn về những khác biệt ấy, thay vì cho rằng cách bố trí đẹp khi nhìn từ trên sẽ đem lại cách di chuyển dễ chịu cho tất cả mọi người."
+    },
+    {
+      "segmentId": "ext-c1-r085-s09",
+      "startOffset": 1175,
+      "endOffset": 1297,
+      "text": "The miniature was most useful when it interrupted my confidence in the view it first made so satisfyingly easy to possess.",
+      "translationVi": "Mô hình hữu ích nhất khi nó làm gián đoạn sự tự tin của tôi vào chính góc nhìn mà ban đầu nó khiến tôi dễ dàng nắm giữ đến thỏa mãn."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "circulation",
+      "meaning": "sự di chuyển qua một không gian",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "From above, I could see the whole arrangement at once, and this visual command made circulation through the building seem equally straightforward.",
+      "exampleTranslation": "Nhìn từ trên, tôi thấy toàn bộ cách bố trí cùng lúc, và khả năng bao quát ấy khiến việc di chuyển trong tòa nhà cũng có vẻ đơn giản tương tự.",
+      "sourceSegmentId": "ext-c1-r085-s02"
+    },
+    {
+      "surfaceForm": "comprehensive",
+      "meaning": "bao quát",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Nothing in the model had changed, but the comprehensive view I had mistaken for the visitor's experience was no longer available.",
+      "exampleTranslation": "Mô hình không thay đổi, nhưng góc nhìn bao quát mà tôi đã nhầm với trải nghiệm của khách không còn tồn tại.",
+      "sourceSegmentId": "ext-c1-r085-s05"
+    },
+    {
+      "surfaceForm": "defect",
+      "meaning": "khuyết điểm",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The designer was not presenting this as a hidden defect she had accidentally overlooked; she used the model to explore whether uncertainty at the entrance could serve a deliberate purpose.",
+      "exampleTranslation": "Nhà thiết kế không giới thiệu điều này như một khuyết điểm tiềm ẩn mà mình đã vô tình bỏ sót; cô dùng mô hình để tìm hiểu liệu sự chưa rõ ràng ở lối vào có thể phục vụ một dụng ý hay không.",
+      "sourceSegmentId": "ext-c1-r085-s06"
+    },
+    {
+      "surfaceForm": "deliberate",
+      "meaning": "có chủ đích",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The designer was not presenting this as a hidden defect she had accidentally overlooked; she used the model to explore whether uncertainty at the entrance could serve a deliberate purpose.",
+      "exampleTranslation": "Nhà thiết kế không giới thiệu điều này như một khuyết điểm tiềm ẩn mà mình đã vô tình bỏ sót; cô dùng mô hình để tìm hiểu liệu sự chưa rõ ràng ở lối vào có thể phục vụ một dụng ý hay không.",
+      "sourceSegmentId": "ext-c1-r085-s06"
+    },
+    {
+      "surfaceForm": "frustrating",
+      "meaning": "gây khó chịu hoặc trở ngại",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "A gradual discovery might suit one kind of exhibition, she suggested, while frustrating people who needed to reach a particular room without exploring.",
+      "exampleTranslation": "Cô gợi ý rằng khám phá dần có thể hợp với một kiểu triển lãm nhưng làm khó những người cần đến phòng cụ thể mà không muốn khám phá.",
+      "sourceSegmentId": "ext-c1-r085-s07"
+    },
+    {
+      "surfaceForm": "miniature",
+      "meaning": "mô hình thu nhỏ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The miniature was most useful when it interrupted my confidence in the view it first made so satisfyingly easy to possess.",
+      "exampleTranslation": "Mô hình hữu ích nhất khi nó làm gián đoạn sự tự tin của tôi vào chính góc nhìn mà ban đầu nó khiến tôi dễ dàng nắm giữ đến thỏa mãn.",
+      "sourceSegmentId": "ext-c1-r085-s09"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r085-q01",
+      "prompt": "What does the lower viewpoint reveal?",
+      "options": [
+        {
+          "optionId": "ext-c1-r085-q01-o1",
+          "text": "The model has omitted the central space that the designer intended to build."
+        },
+        {
+          "optionId": "ext-c1-r085-q01-o2",
+          "text": "The two passages lead to different exhibitions with incompatible opening hours."
+        },
+        {
+          "optionId": "ext-c1-r085-q01-o3",
+          "text": "The overview available to the observer is not the same information available to an entering visitor."
+        },
+        {
+          "optionId": "ext-c1-r085-q01-o4",
+          "text": "The apparent connection between rooms depends on moving a wall after entry."
+        }
+      ],
+      "correctOptionId": "ext-c1-r085-q01-o3",
+      "rationaleVi": "Tầm nhìn của người bước vào bị giới hạn, khác khả năng bao quát toàn bộ của người nhìn mô hình từ trên."
+    },
+    {
+      "itemId": "ext-c1-r085-q02",
+      "prompt": "Why is the uncertainty not automatically treated as a defect?",
+      "options": [
+        {
+          "optionId": "ext-c1-r085-q02-o1",
+          "text": "The building is imaginary and therefore cannot be evaluated through practical questions."
+        },
+        {
+          "optionId": "ext-c1-r085-q02-o2",
+          "text": "The designer has already established that visitors prefer discovering rooms gradually."
+        },
+        {
+          "optionId": "ext-c1-r085-q02-o3",
+          "text": "The model's attractive appearance compensates for any difficulty visitors might encounter."
+        },
+        {
+          "optionId": "ext-c1-r085-q02-o4",
+          "text": "Its suitability depends on the experience and practical needs the building is meant to support."
+        }
+      ],
+      "correctOptionId": "ext-c1-r085-q02-o4",
+      "rationaleVi": "Sự không rõ lối có thể phục vụ trải nghiệm khám phá nhưng bất lợi khi người dùng cần đến đúng phòng nhanh chóng."
+    },
+    {
+      "itemId": "ext-c1-r085-q03",
+      "prompt": "What is the model's greatest value in the reviewer's account?",
+      "options": [
+        {
+          "optionId": "ext-c1-r085-q03-o1",
+          "text": "It makes the limits of an initially persuasive perspective available for examination."
+        },
+        {
+          "optionId": "ext-c1-r085-q03-o2",
+          "text": "It proves that visual harmony and ease of movement usually require the same arrangement."
+        },
+        {
+          "optionId": "ext-c1-r085-q03-o3",
+          "text": "It replaces the need to consider people who would use a completed building."
+        },
+        {
+          "optionId": "ext-c1-r085-q03-o4",
+          "text": "It supplies a complete visitor experience through a single controlled viewpoint."
+        }
+      ],
+      "correctOptionId": "ext-c1-r085-q03-o1",
+      "rationaleVi": "Mô hình giúp người kể xét lại giới hạn của góc nhìn thuyết phục ban đầu, không chỉ thưởng thức hình thức đẹp."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 206
+}

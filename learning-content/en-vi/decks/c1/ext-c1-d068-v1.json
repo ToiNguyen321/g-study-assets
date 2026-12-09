@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-c1-d068",
+  "version": 1,
+  "level": "C1",
+  "title": "Making Room in a Familiar Conversation",
+  "topicIds": [
+    "communication"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-c1-d068-01",
+      "surfaceForm": "presuppose",
+      "meaning": "mặc nhiên giả định trước",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Your question seems to presuppose that I still want the same kind of work.",
+      "exampleTranslation": "Câu hỏi của bạn dường như mặc nhiên cho rằng tôi vẫn muốn cùng kiểu công việc như trước."
+    },
+    {
+      "entryId": "ext-c1-d068-02",
+      "surfaceForm": "preempt",
+      "meaning": "chặn trước, không để điều khác có cơ hội xuất hiện",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "A confident prediction can preempt the explanation someone intended to offer.",
+      "exampleTranslation": "Dự đoán tự tin có thể chặn lời giải thích người khác định đưa ra."
+    },
+    {
+      "entryId": "ext-c1-d068-03",
+      "surfaceForm": "interlocutor",
+      "meaning": "người cùng tham gia đối thoại",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A patient interlocutor leaves room for an answer that changes direction.",
+      "exampleTranslation": "Người đối thoại kiên nhẫn chừa chỗ cho câu trả lời đổi hướng."
+    },
+    {
+      "entryId": "ext-c1-d068-04",
+      "surfaceForm": "attunement",
+      "meaning": "sự nhạy cảm hòa theo người khác",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Attunement involves noticing change as well as remembering old preferences.",
+      "exampleTranslation": "Sự nhạy cảm với người khác gồm cả nhận ra thay đổi lẫn nhớ sở thích cũ."
+    },
+    {
+      "entryId": "ext-c1-d068-05",
+      "surfaceForm": "familiarity",
+      "meaning": "sự quen thuộc",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Familiarity made her guess plausible but did not make it correct.",
+      "exampleTranslation": "Sự quen thuộc khiến phỏng đoán của cô có vẻ hợp lý nhưng không làm nó đúng."
+    },
+    {
+      "entryId": "ext-c1-d068-06",
+      "surfaceForm": "projection",
+      "meaning": "việc gán suy nghĩ hoặc cảm xúc của mình cho người khác",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The imagined response was partly a projection of his own relief.",
+      "exampleTranslation": "Phản ứng được tưởng tượng phần nào là việc anh gán sự nhẹ nhõm của mình cho người khác."
+    },
+    {
+      "entryId": "ext-c1-d068-07",
+      "surfaceForm": "reticence",
+      "meaning": "sự dè dặt khi bộc lộ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Her reticence should not be treated as agreement with our account.",
+      "exampleTranslation": "Không nên coi sự dè dặt của cô là đồng ý với lời kể của chúng tôi."
+    },
+    {
+      "entryId": "ext-c1-d068-08",
+      "surfaceForm": "articulate",
+      "meaning": "diễn đạt rõ ràng",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "He needed time to articulate a view he had only recently begun to form.",
+      "exampleTranslation": "Anh cần thời gian diễn đạt quan điểm chỉ mới bắt đầu hình thành."
+    },
+    {
+      "entryId": "ext-c1-d068-09",
+      "surfaceForm": "provisional",
+      "meaning": "còn tạm thời, có thể thay đổi",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The provisional answer invited discussion rather than ending it.",
+      "exampleTranslation": "Câu trả lời tạm thời mở ra thảo luận thay vì kết thúc."
+    },
+    {
+      "entryId": "ext-c1-d068-10",
+      "surfaceForm": "receptive",
+      "meaning": "sẵn sàng đón nhận",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Being receptive meant allowing her account to complicate mine.",
+      "exampleTranslation": "Sẵn sàng đón nhận nghĩa là để lời kể của cô làm câu chuyện của tôi phức tạp hơn."
+    },
+    {
+      "entryId": "ext-c1-d068-11",
+      "surfaceForm": "patronizing",
+      "meaning": "tỏ vẻ bề trên khi giúp hoặc nói chuyện",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The reassurance sounded patronizing because it answered a concern she had not expressed.",
+      "exampleTranslation": "Lời trấn an có vẻ bề trên vì trả lời điều cô chưa bày tỏ lo ngại."
+    },
+    {
+      "entryId": "ext-c1-d068-12",
+      "surfaceForm": "unspoken",
+      "meaning": "không được nói ra",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "An unspoken expectation shaped the conversation before either person noticed it.",
+      "exampleTranslation": "Kỳ vọng không được nói ra chi phối cuộc trò chuyện trước khi ai nhận thấy."
+    },
+    {
+      "entryId": "ext-c1-d068-13",
+      "surfaceForm": "construe",
+      "meaning": "hiểu hoặc diễn giải theo một cách",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "He might construe the correction as rejection unless I explain why it matters.",
+      "exampleTranslation": "Anh có thể hiểu lời sửa là sự chối bỏ nếu tôi không giải thích vì sao nó quan trọng."
+    },
+    {
+      "entryId": "ext-c1-d068-14",
+      "surfaceForm": "qualification",
+      "meaning": "phần bổ sung giới hạn cho nhận định",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The qualification made her answer more precise rather than less sincere.",
+      "exampleTranslation": "Phần bổ sung giới hạn khiến câu trả lời chính xác hơn chứ không kém chân thành."
+    },
+    {
+      "entryId": "ext-c1-d068-15",
+      "surfaceForm": "misalignment",
+      "meaning": "sự không khớp trong cách hiểu hoặc phản ứng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The awkward exchange revealed misalignment rather than a lack of affection.",
+      "exampleTranslation": "Cuộc trao đổi khó xử cho thấy sự chưa hiểu đúng nhau chứ không phải thiếu tình thương."
+    },
+    {
+      "entryId": "ext-c1-d068-16",
+      "surfaceForm": "interruption",
+      "meaning": "sự ngắt lời",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The interruption was brief, but it redirected a story she had not finished telling.",
+      "exampleTranslation": "Lần ngắt lời ngắn nhưng làm đổi hướng câu chuyện cô chưa kể xong."
+    },
+    {
+      "entryId": "ext-c1-d068-17",
+      "surfaceForm": "self-disclosure",
+      "meaning": "việc bộc lộ điều riêng về bản thân",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The invitation did not require self-disclosure as the price of participation.",
+      "exampleTranslation": "Lời mời không đòi bộc lộ chuyện riêng như cái giá để tham gia."
+    },
+    {
+      "entryId": "ext-c1-d068-18",
+      "surfaceForm": "conversational space",
+      "meaning": "khoảng để một người trình bày trong đối thoại",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "Giving him conversational space did not mean withholding all questions.",
+      "exampleTranslation": "Dành chỗ cho anh trình bày không có nghĩa giữ lại mọi câu hỏi."
+    },
+    {
+      "entryId": "ext-c1-d068-19",
+      "surfaceForm": "recalibrate",
+      "meaning": "điều chỉnh lại cách đánh giá hoặc phản ứng",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "We had to recalibrate our assumptions as the friendship changed.",
+      "exampleTranslation": "Chúng tôi phải điều chỉnh lại giả định khi tình bạn thay đổi."
+    },
+    {
+      "entryId": "ext-c1-d068-20",
+      "surfaceForm": "hold back",
+      "meaning": "kiềm lại, chưa nói hoặc làm",
+      "type": "phrase",
+      "partOfSpeech": "phrasal verb",
+      "example": "I chose to hold back my familiar answer and hear the rest of her thought.",
+      "exampleTranslation": "Tôi chọn kiềm câu trả lời quen thuộc để nghe hết suy nghĩ của cô."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

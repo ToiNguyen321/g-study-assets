@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-c1-d062",
+  "version": 1,
+  "level": "C1",
+  "title": "Trust and the Story of an Object",
+  "topicIds": [
+    "family"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-c1-d062-01",
+      "surfaceForm": "provenance",
+      "meaning": "nguồn gốc và quá trình sở hữu",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The note established the photograph's provenance without explaining its emotional value.",
+      "exampleTranslation": "Ghi chú xác lập nguồn gốc bức ảnh nhưng không giải thích giá trị tình cảm."
+    },
+    {
+      "entryId": "ext-c1-d062-02",
+      "surfaceForm": "authenticity",
+      "meaning": "tính xác thực",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The discovery challenged the signature's authenticity, not the affection behind the gift.",
+      "exampleTranslation": "Phát hiện đặt nghi vấn về tính xác thực của chữ ký, không phải tình thương đằng sau món quà."
+    },
+    {
+      "entryId": "ext-c1-d062-03",
+      "surfaceForm": "forgery",
+      "meaning": "bản giả mạo tài liệu hoặc tác phẩm được tạo để mạo nhận là thật nhằm đánh lừa",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The forgery was convincing enough to survive years of casual inspection.",
+      "exampleTranslation": "Vật giả giống thật đủ để qua nhiều năm xem xét sơ qua."
+    },
+    {
+      "entryId": "ext-c1-d062-04",
+      "surfaceForm": "deception",
+      "meaning": "sự đánh lừa",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A generous motive did not remove the deception from the account.",
+      "exampleTranslation": "Động cơ hào phóng không xóa đi yếu tố đánh lừa trong câu chuyện."
+    },
+    {
+      "entryId": "ext-c1-d062-05",
+      "surfaceForm": "misrepresentation",
+      "meaning": "sự trình bày sai bản chất",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The description became a misrepresentation when an invented detail was presented as fact.",
+      "exampleTranslation": "Mô tả trở thành trình bày sai khi chi tiết bịa được coi là sự thật."
+    },
+    {
+      "entryId": "ext-c1-d062-06",
+      "surfaceForm": "complicity",
+      "meaning": "sự đồng lõa",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Remaining silent would have drawn her into complicity with a story she knew was false.",
+      "exampleTranslation": "Im lặng sẽ khiến cô đồng lõa với câu chuyện cô biết là sai."
+    },
+    {
+      "entryId": "ext-c1-d062-07",
+      "surfaceForm": "credible",
+      "meaning": "đáng tin",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The explanation sounded credible until we compared it with the dated letter.",
+      "exampleTranslation": "Lời giải thích nghe đáng tin cho đến khi chúng tôi đối chiếu với thư ghi ngày."
+    },
+    {
+      "entryId": "ext-c1-d062-08",
+      "surfaceForm": "corroborate",
+      "meaning": "xác nhận bằng bằng chứng bổ sung",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "A second photograph could corroborate the location but not the date.",
+      "exampleTranslation": "Bức ảnh thứ hai có thể xác nhận địa điểm nhưng không xác nhận ngày."
+    },
+    {
+      "entryId": "ext-c1-d062-09",
+      "surfaceForm": "repudiate",
+      "meaning": "bác bỏ hoặc không thừa nhận",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "She could repudiate the false account without rejecting the person who told it.",
+      "exampleTranslation": "Cô có thể bác câu chuyện sai mà không chối bỏ người kể."
+    },
+    {
+      "entryId": "ext-c1-d062-10",
+      "surfaceForm": "reconcile",
+      "meaning": "dung hòa những điều có vẻ mâu thuẫn",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "He struggled to reconcile the kindness he remembered with the lie he had discovered.",
+      "exampleTranslation": "Anh khó dung hòa lòng tốt mình nhớ với lời nói dối vừa phát hiện."
+    },
+    {
+      "entryId": "ext-c1-d062-11",
+      "surfaceForm": "ambivalent",
+      "meaning": "có cảm xúc mâu thuẫn",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Her ambivalent response included gratitude as well as disappointment.",
+      "exampleTranslation": "Phản ứng đầy mâu thuẫn của cô gồm cả biết ơn và thất vọng."
+    },
+    {
+      "entryId": "ext-c1-d062-12",
+      "surfaceForm": "exonerate",
+      "meaning": "minh oan hoặc xác nhận không có lỗi",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Good intentions alone do not exonerate someone who knowingly invents evidence.",
+      "exampleTranslation": "Chỉ ý định tốt không đủ xác nhận người cố ý bịa bằng chứng là không có lỗi."
+    },
+    {
+      "entryId": "ext-c1-d062-13",
+      "surfaceForm": "concealment",
+      "meaning": "sự che giấu",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The years of concealment troubled him more than the original mistake.",
+      "exampleTranslation": "Những năm che giấu khiến anh bận tâm hơn sai sót ban đầu."
+    },
+    {
+      "entryId": "ext-c1-d062-14",
+      "surfaceForm": "reassurance",
+      "meaning": "lời hoặc sự trấn an",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The reassurance helped only after the speaker acknowledged what had happened.",
+      "exampleTranslation": "Sự trấn an chỉ có ích sau khi người nói thừa nhận việc đã xảy ra."
+    },
+    {
+      "entryId": "ext-c1-d062-15",
+      "surfaceForm": "redress",
+      "meaning": "bù đắp hoặc khắc phục điều sai",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "An apology could begin to redress the harm without restoring the old certainty.",
+      "exampleTranslation": "Lời xin lỗi có thể bắt đầu khắc phục tổn hại mà không khôi phục sự tin chắc cũ."
+    },
+    {
+      "entryId": "ext-c1-d062-16",
+      "surfaceForm": "disillusionment",
+      "meaning": "sự vỡ mộng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "His disillusionment concerned a family story rather than the object itself.",
+      "exampleTranslation": "Sự vỡ mộng của anh liên quan câu chuyện gia đình chứ không phải bản thân đồ vật."
+    },
+    {
+      "entryId": "ext-c1-d062-17",
+      "surfaceForm": "qualify",
+      "meaning": "bổ sung giới hạn cho một nhận định",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "The new evidence forced us to qualify our earlier praise.",
+      "exampleTranslation": "Bằng chứng mới buộc chúng tôi thêm giới hạn vào lời khen trước đó."
+    },
+    {
+      "entryId": "ext-c1-d062-18",
+      "surfaceForm": "intentional",
+      "meaning": "có chủ ý",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The false date was intentional, although the writer called it a harmless improvement.",
+      "exampleTranslation": "Ngày sai được ghi có chủ ý, dù người viết gọi đó là cải thiện vô hại."
+    },
+    {
+      "entryId": "ext-c1-d062-19",
+      "surfaceForm": "on balance",
+      "meaning": "sau khi cân nhắc các mặt",
+      "type": "phrase",
+      "partOfSpeech": "adverbial phrase",
+      "example": "On balance, she chose to keep the object with an accurate explanation attached.",
+      "exampleTranslation": "Sau khi cân nhắc các mặt, cô chọn giữ vật kèm lời giải thích chính xác."
+    },
+    {
+      "entryId": "ext-c1-d062-20",
+      "surfaceForm": "mixed significance",
+      "meaning": "ý nghĩa gồm nhiều mặt khác nhau",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "The gift retained a mixed significance that a simple label could not capture.",
+      "exampleTranslation": "Món quà giữ ý nghĩa nhiều mặt mà nhãn đơn giản không diễn đạt được."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

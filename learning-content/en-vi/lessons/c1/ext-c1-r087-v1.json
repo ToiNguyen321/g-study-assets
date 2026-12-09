@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r087",
+  "version": 1,
+  "level": "C1",
+  "title": "A Memo Addressed to Everyone",
+  "descriptionVi": "Bản phân tích về người nhận thư và người thực sự được yêu cầu hành động.",
+  "topicIds": [
+    "organizational-language"
+  ],
+  "tier": "full",
+  "sourceText": "The memo arrived in every member's inbox with a friendly request that we prepare a short account of the workshop before the committee met on Friday. I read it as information about a task already being organized, since I had contributed notes but had never been responsible for the final account. Another member assumed the coordinator would combine our earlier messages, while the coordinator thought the word “we” had made the invitation to take responsibility sufficiently clear. By Thursday, several people had reread the memo without anyone producing the document its writer believed had been requested. The failure was not simply that the message had disappeared among too many others; it had been noticed and interpreted as assigning action somewhere else. In the follow-up, the coordinator named the person drafting the account, the people checking details, and the decision that the committee needed the account to support. The wording was less companionable, but nobody had to infer an individual commitment from membership in a general audience. This distinction matters because making everyone a reader can create the appearance of shared responsibility without establishing who has agreed to do what. A message is not fully directed merely because its address list is complete; its requested action also needs an intelligible destination.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r087-s01",
+      "startOffset": 0,
+      "endOffset": 148,
+      "text": "The memo arrived in every member's inbox with a friendly request that we prepare a short account of the workshop before the committee met on Friday.",
+      "translationVi": "Bản ghi nhớ đến hộp thư của mọi thành viên cùng lời đề nghị thân thiện rằng chúng tôi chuẩn bị một bản tường thuật ngắn về buổi tập huấn trước cuộc họp hội đồng thứ Sáu."
+    },
+    {
+      "segmentId": "ext-c1-r087-s02",
+      "startOffset": 149,
+      "endOffset": 295,
+      "text": "I read it as information about a task already being organized, since I had contributed notes but had never been responsible for the final account.",
+      "translationVi": "Tôi hiểu đó là thông tin về một việc đã có người tổ chức, vì mình có đóng góp ghi chép nhưng chưa từng phụ trách bản cuối."
+    },
+    {
+      "segmentId": "ext-c1-r087-s03",
+      "startOffset": 296,
+      "endOffset": 481,
+      "text": "Another member assumed the coordinator would combine our earlier messages, while the coordinator thought the word “we” had made the invitation to take responsibility sufficiently clear.",
+      "translationVi": "Một thành viên khác cho rằng điều phối viên sẽ tổng hợp thư trước, còn điều phối viên nghĩ từ “chúng ta” đã làm đủ rõ lời mời nhận trách nhiệm."
+    },
+    {
+      "segmentId": "ext-c1-r087-s04",
+      "startOffset": 482,
+      "endOffset": 607,
+      "text": "By Thursday, several people had reread the memo without anyone producing the document its writer believed had been requested.",
+      "translationVi": "Đến thứ Năm, nhiều người đã đọc lại bản ghi nhớ nhưng chưa ai tạo văn bản mà người viết tưởng mình đã yêu cầu."
+    },
+    {
+      "segmentId": "ext-c1-r087-s05",
+      "startOffset": 608,
+      "endOffset": 762,
+      "text": "The failure was not simply that the message had disappeared among too many others; it had been noticed and interpreted as assigning action somewhere else.",
+      "translationVi": "Vấn đề không đơn thuần là tin nhắn bị chìm giữa quá nhiều thư; nó đã được chú ý và được hiểu là giao hành động cho nơi khác."
+    },
+    {
+      "segmentId": "ext-c1-r087-s06",
+      "startOffset": 763,
+      "endOffset": 931,
+      "text": "In the follow-up, the coordinator named the person drafting the account, the people checking details, and the decision that the committee needed the account to support.",
+      "translationVi": "Trong thư tiếp theo, điều phối viên nêu người soạn bản tường thuật, người kiểm tra chi tiết và quyết định mà hội đồng cần bản ấy để cân nhắc."
+    },
+    {
+      "segmentId": "ext-c1-r087-s07",
+      "startOffset": 932,
+      "endOffset": 1055,
+      "text": "The wording was less companionable, but nobody had to infer an individual commitment from membership in a general audience.",
+      "translationVi": "Cách viết bớt thân mật kiểu cùng hội, nhưng không ai phải suy ra cam kết cá nhân chỉ từ việc thuộc một nhóm người nhận chung."
+    },
+    {
+      "segmentId": "ext-c1-r087-s08",
+      "startOffset": 1056,
+      "endOffset": 1212,
+      "text": "This distinction matters because making everyone a reader can create the appearance of shared responsibility without establishing who has agreed to do what.",
+      "translationVi": "Sự phân biệt ấy quan trọng vì biến mọi người thành người đọc có thể tạo vẻ cùng chịu trách nhiệm mà chưa xác lập ai đã đồng ý làm gì."
+    },
+    {
+      "segmentId": "ext-c1-r087-s09",
+      "startOffset": 1213,
+      "endOffset": 1350,
+      "text": "A message is not fully directed merely because its address list is complete; its requested action also needs an intelligible destination.",
+      "translationVi": "Một thông điệp chưa được hướng đến nơi đầy đủ chỉ vì danh sách người nhận đã đủ; hành động được yêu cầu cũng cần có đích đến rõ ràng."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "inbox",
+      "meaning": "hộp thư đến",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The memo arrived in every member's inbox with a friendly request that we prepare a short account of the workshop before the committee met on Friday.",
+      "exampleTranslation": "Bản ghi nhớ đến hộp thư của mọi thành viên cùng lời đề nghị thân thiện rằng chúng tôi chuẩn bị một bản tường thuật ngắn về buổi tập huấn trước cuộc họp hội đồng thứ Sáu.",
+      "sourceSegmentId": "ext-c1-r087-s01"
+    },
+    {
+      "surfaceForm": "coordinator",
+      "meaning": "người điều phối",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Another member assumed the coordinator would combine our earlier messages, while the coordinator thought the word “we” had made the invitation to take responsibility sufficiently clear.",
+      "exampleTranslation": "Một thành viên khác cho rằng điều phối viên sẽ tổng hợp thư trước, còn điều phối viên nghĩ từ “chúng ta” đã làm đủ rõ lời mời nhận trách nhiệm.",
+      "sourceSegmentId": "ext-c1-r087-s03"
+    },
+    {
+      "surfaceForm": "infer",
+      "meaning": "suy ra",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "The wording was less companionable, but nobody had to infer an individual commitment from membership in a general audience.",
+      "exampleTranslation": "Cách viết bớt thân mật kiểu cùng hội, nhưng không ai phải suy ra cam kết cá nhân chỉ từ việc thuộc một nhóm người nhận chung.",
+      "sourceSegmentId": "ext-c1-r087-s07"
+    },
+    {
+      "surfaceForm": "companionable",
+      "meaning": "thân mật dễ chịu như giữa bạn bè",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The wording was less companionable, but nobody had to infer an individual commitment from membership in a general audience.",
+      "exampleTranslation": "Cách viết bớt thân mật kiểu cùng hội, nhưng không ai phải suy ra cam kết cá nhân chỉ từ việc thuộc một nhóm người nhận chung.",
+      "sourceSegmentId": "ext-c1-r087-s07"
+    },
+    {
+      "surfaceForm": "commitment",
+      "meaning": "cam kết",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The wording was less companionable, but nobody had to infer an individual commitment from membership in a general audience.",
+      "exampleTranslation": "Cách viết bớt thân mật kiểu cùng hội, nhưng không ai phải suy ra cam kết cá nhân chỉ từ việc thuộc một nhóm người nhận chung.",
+      "sourceSegmentId": "ext-c1-r087-s07"
+    },
+    {
+      "surfaceForm": "intelligible",
+      "meaning": "có thể hiểu rõ",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "A message is not fully directed merely because its address list is complete; its requested action also needs an intelligible destination.",
+      "exampleTranslation": "Một thông điệp chưa được hướng đến nơi đầy đủ chỉ vì danh sách người nhận đã đủ; hành động được yêu cầu cũng cần có đích đến rõ ràng.",
+      "sourceSegmentId": "ext-c1-r087-s09"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r087-q01",
+      "prompt": "Why is this more than a problem of message visibility?",
+      "options": [
+        {
+          "optionId": "ext-c1-r087-q01-o1",
+          "text": "Members read the memo but located the expected action with someone else."
+        },
+        {
+          "optionId": "ext-c1-r087-q01-o2",
+          "text": "The coordinator had sent the memo to several people outside the committee."
+        },
+        {
+          "optionId": "ext-c1-r087-q01-o3",
+          "text": "The final account was completed but remained hidden in an earlier message."
+        },
+        {
+          "optionId": "ext-c1-r087-q01-o4",
+          "text": "The address list included people unable to attend the Friday meeting."
+        }
+      ],
+      "correctOptionId": "ext-c1-r087-q01-o1",
+      "rationaleVi": "Tin nhắn không bị bỏ sót; mọi người thấy nhưng hiểu rằng trách nhiệm hành động thuộc người khác."
+    },
+    {
+      "itemId": "ext-c1-r087-q02",
+      "prompt": "What is misleading about the original use of we?",
+      "options": [
+        {
+          "optionId": "ext-c1-r087-q02-o1",
+          "text": "It implies that the coordinator will personally write every section of the account."
+        },
+        {
+          "optionId": "ext-c1-r087-q02-o2",
+          "text": "It suggests collective involvement without specifying an accepted allocation of work."
+        },
+        {
+          "optionId": "ext-c1-r087-q02-o3",
+          "text": "It excludes members whose contribution was limited to checking facts."
+        },
+        {
+          "optionId": "ext-c1-r087-q02-o4",
+          "text": "It makes the intended audience smaller than the people needing the information."
+        }
+      ],
+      "correctOptionId": "ext-c1-r087-q02-o2",
+      "rationaleVi": "Từ tập thể tạo cảm giác cùng làm mà không làm rõ ai nhận phần nào."
+    },
+    {
+      "itemId": "ext-c1-r087-q03",
+      "prompt": "What does the final distinction emphasize?",
+      "options": [
+        {
+          "optionId": "ext-c1-r087-q03-o1",
+          "text": "A complete mailing list is less useful than a smaller group with similar opinions."
+        },
+        {
+          "optionId": "ext-c1-r087-q03-o2",
+          "text": "Friendly language should be avoided whenever a message concerns practical work."
+        },
+        {
+          "optionId": "ext-c1-r087-q03-o3",
+          "text": "Receiving a request and having a clear responsibility for acting on it are different things."
+        },
+        {
+          "optionId": "ext-c1-r087-q03-o4",
+          "text": "Written requests become binding only when the committee has approved their wording."
+        }
+      ],
+      "correctOptionId": "ext-c1-r087-q03-o3",
+      "rationaleVi": "Được nhận thư chưa đồng nghĩa biết và nhận trách nhiệm đối với hành động cụ thể được yêu cầu."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 210
+}

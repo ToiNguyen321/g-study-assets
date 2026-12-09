@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r097",
+  "version": 1,
+  "level": "C1",
+  "title": "The Email without a Greeting",
+  "descriptionVi": "Tự sự về cách quan hệ giao tiếp làm thay đổi ý nghĩa của một câu ngắn.",
+  "topicIds": [
+    "workplace-language"
+  ],
+  "tier": "full",
+  "sourceText": "During a busy project, my colleague often sent messages consisting of a file name and a short instruction, without a greeting or a closing line. I began reading this economy as irritation, especially on afternoons when I had already struggled with tasks that should have been straightforward. Because I answered with elaborate politeness, I imagined that the contrast between our styles would make my dissatisfaction gently apparent. When we finally discussed the messages, she explained that she had shortened them after I once said I appreciated being able to find the requested action quickly. She had interpreted my longer replies as a sign that I enjoyed writing, not as criticism expressed through an extra paragraph of courtesy. Neither of us could recover the other's intended message simply by inspecting which version contained more polite words. We agreed on concise instructions and an explicit note when a concern needed discussion, while leaving ordinary greetings to the circumstances of the exchange. I still prefer warmth in correspondence, but I no longer expect a colleague to infer my unease from a style she has good reason to read differently. Politeness was not absent from our exchange; it was being attempted through two incompatible guesses about what the other person needed.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r097-s01",
+      "startOffset": 0,
+      "endOffset": 144,
+      "text": "During a busy project, my colleague often sent messages consisting of a file name and a short instruction, without a greeting or a closing line.",
+      "translationVi": "Trong một dự án bận rộn, đồng nghiệp thường gửi cho tôi thư chỉ có tên tệp và một chỉ dẫn ngắn, không lời chào hay câu kết."
+    },
+    {
+      "segmentId": "ext-c1-r097-s02",
+      "startOffset": 145,
+      "endOffset": 292,
+      "text": "I began reading this economy as irritation, especially on afternoons when I had already struggled with tasks that should have been straightforward.",
+      "translationVi": "Tôi bắt đầu xem sự ngắn gọn ấy là dấu hiệu cô đang bực bội, nhất là những chiều mình đã chật vật với các việc đáng lẽ đơn giản."
+    },
+    {
+      "segmentId": "ext-c1-r097-s03",
+      "startOffset": 293,
+      "endOffset": 433,
+      "text": "Because I answered with elaborate politeness, I imagined that the contrast between our styles would make my dissatisfaction gently apparent.",
+      "translationVi": "Vì trả lời rất lịch sự và dài dòng, tôi tưởng sự tương phản giữa hai cách viết sẽ nhẹ nhàng làm lộ sự không hài lòng của mình."
+    },
+    {
+      "segmentId": "ext-c1-r097-s04",
+      "startOffset": 434,
+      "endOffset": 596,
+      "text": "When we finally discussed the messages, she explained that she had shortened them after I once said I appreciated being able to find the requested action quickly.",
+      "translationVi": "Cuối cùng, khi chúng tôi bàn về các tin nhắn, cô giải thích mình đã viết ngắn từ lúc tôi từng nói thích tìm nhanh được hành động cần làm."
+    },
+    {
+      "segmentId": "ext-c1-r097-s05",
+      "startOffset": 597,
+      "endOffset": 735,
+      "text": "She had interpreted my longer replies as a sign that I enjoyed writing, not as criticism expressed through an extra paragraph of courtesy.",
+      "translationVi": "Cô hiểu câu trả lời dài hơn là dấu hiệu tôi thích viết, chứ không phải lời phê bình được thể hiện bằng một đoạn lịch sự thêm vào."
+    },
+    {
+      "segmentId": "ext-c1-r097-s06",
+      "startOffset": 736,
+      "endOffset": 856,
+      "text": "Neither of us could recover the other's intended message simply by inspecting which version contained more polite words.",
+      "translationVi": "Không ai có thể tìm lại đúng thông điệp người kia định gửi chỉ bằng cách xem phiên bản nào chứa nhiều từ lịch sự hơn."
+    },
+    {
+      "segmentId": "ext-c1-r097-s07",
+      "startOffset": 857,
+      "endOffset": 1016,
+      "text": "We agreed on concise instructions and an explicit note when a concern needed discussion, while leaving ordinary greetings to the circumstances of the exchange.",
+      "translationVi": "Chúng tôi thống nhất dùng chỉ dẫn gọn và ghi rõ khi có điều cần bàn, còn lời chào thông thường tùy hoàn cảnh trao đổi."
+    },
+    {
+      "segmentId": "ext-c1-r097-s08",
+      "startOffset": 1017,
+      "endOffset": 1165,
+      "text": "I still prefer warmth in correspondence, but I no longer expect a colleague to infer my unease from a style she has good reason to read differently.",
+      "translationVi": "Tôi vẫn thích sự ấm áp trong thư từ, nhưng không còn chờ đồng nghiệp suy ra sự bất an của mình từ một lối viết mà cô có lý do để hiểu khác."
+    },
+    {
+      "segmentId": "ext-c1-r097-s09",
+      "startOffset": 1166,
+      "endOffset": 1302,
+      "text": "Politeness was not absent from our exchange; it was being attempted through two incompatible guesses about what the other person needed.",
+      "translationVi": "Phép lịch sự không vắng mặt trong trao đổi; nó đang được thể hiện qua hai phỏng đoán không tương thích về điều người kia cần."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "economy",
+      "meaning": "sự tiết chế ngôn từ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "I began reading this economy as irritation, especially on afternoons when I had already struggled with tasks that should have been straightforward.",
+      "exampleTranslation": "Tôi bắt đầu xem sự ngắn gọn ấy là dấu hiệu cô đang bực bội, nhất là những chiều mình đã chật vật với các việc đáng lẽ đơn giản.",
+      "sourceSegmentId": "ext-c1-r097-s02"
+    },
+    {
+      "surfaceForm": "irritation",
+      "meaning": "sự khó chịu",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "I began reading this economy as irritation, especially on afternoons when I had already struggled with tasks that should have been straightforward.",
+      "exampleTranslation": "Tôi bắt đầu xem sự ngắn gọn ấy là dấu hiệu cô đang bực bội, nhất là những chiều mình đã chật vật với các việc đáng lẽ đơn giản.",
+      "sourceSegmentId": "ext-c1-r097-s02"
+    },
+    {
+      "surfaceForm": "elaborate",
+      "meaning": "tỉ mỉ và có nhiều chi tiết",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Because I answered with elaborate politeness, I imagined that the contrast between our styles would make my dissatisfaction gently apparent.",
+      "exampleTranslation": "Vì trả lời rất lịch sự và dài dòng, tôi tưởng sự tương phản giữa hai cách viết sẽ nhẹ nhàng làm lộ sự không hài lòng của mình.",
+      "sourceSegmentId": "ext-c1-r097-s03"
+    },
+    {
+      "surfaceForm": "courtesy",
+      "meaning": "phép lịch sự",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "She had interpreted my longer replies as a sign that I enjoyed writing, not as criticism expressed through an extra paragraph of courtesy.",
+      "exampleTranslation": "Cô hiểu câu trả lời dài hơn là dấu hiệu tôi thích viết, chứ không phải lời phê bình được thể hiện bằng một đoạn lịch sự thêm vào.",
+      "sourceSegmentId": "ext-c1-r097-s05"
+    },
+    {
+      "surfaceForm": "correspondence",
+      "meaning": "thư từ trao đổi",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "I still prefer warmth in correspondence, but I no longer expect a colleague to infer my unease from a style she has good reason to read differently.",
+      "exampleTranslation": "Tôi vẫn thích sự ấm áp trong thư từ, nhưng không còn chờ đồng nghiệp suy ra sự bất an của mình từ một lối viết mà cô có lý do để hiểu khác.",
+      "sourceSegmentId": "ext-c1-r097-s08"
+    },
+    {
+      "surfaceForm": "unease",
+      "meaning": "sự bất an hoặc không thoải mái",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "I still prefer warmth in correspondence, but I no longer expect a colleague to infer my unease from a style she has good reason to read differently.",
+      "exampleTranslation": "Tôi vẫn thích sự ấm áp trong thư từ, nhưng không còn chờ đồng nghiệp suy ra sự bất an của mình từ một lối viết mà cô có lý do để hiểu khác.",
+      "sourceSegmentId": "ext-c1-r097-s08"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r097-q01",
+      "prompt": "Why has the colleague shortened her messages?",
+      "options": [
+        {
+          "optionId": "ext-c1-r097-q01-o1",
+          "text": "She wants to signal dissatisfaction without directly discussing the project."
+        },
+        {
+          "optionId": "ext-c1-r097-q01-o2",
+          "text": "She assumes a file name is enough to explain every action the narrator must take."
+        },
+        {
+          "optionId": "ext-c1-r097-q01-o3",
+          "text": "She believes brevity responds to the narrator's previously stated preference."
+        },
+        {
+          "optionId": "ext-c1-r097-q01-o4",
+          "text": "She has mistaken the narrator's formal replies for requests to stop writing."
+        }
+      ],
+      "correctOptionId": "ext-c1-r097-q01-o3",
+      "rationaleVi": "Cô viết gọn để đáp lại điều người kể từng nói về việc tìm nhanh yêu cầu, không phải cố biểu lộ bực bội."
+    },
+    {
+      "itemId": "ext-c1-r097-q02",
+      "prompt": "What prevents the narrator's elaborate politeness from conveying criticism?",
+      "options": [
+        {
+          "optionId": "ext-c1-r097-q02-o1",
+          "text": "The messages never reach the colleague before she finishes each task."
+        },
+        {
+          "optionId": "ext-c1-r097-q02-o2",
+          "text": "The narrator has omitted the instructions that would make the criticism relevant."
+        },
+        {
+          "optionId": "ext-c1-r097-q02-o3",
+          "text": "The colleague considers politeness inappropriate during a demanding project."
+        },
+        {
+          "optionId": "ext-c1-r097-q02-o4",
+          "text": "The colleague has a plausible alternative interpretation of the longer replies."
+        }
+      ],
+      "correctOptionId": "ext-c1-r097-q02-o4",
+      "rationaleVi": "Cô có cách hiểu khác hợp lý rằng người kể thích viết dài; dấu hiệu ngầm không tự bảo đảm thông điệp."
+    },
+    {
+      "itemId": "ext-c1-r097-q03",
+      "prompt": "What does the ending suggest about politeness?",
+      "options": [
+        {
+          "optionId": "ext-c1-r097-q03-o1",
+          "text": "Its function depends partly on assumptions about the recipient, not just the number of courteous expressions."
+        },
+        {
+          "optionId": "ext-c1-r097-q03-o2",
+          "text": "It should be removed from work messages once clear instructions are established."
+        },
+        {
+          "optionId": "ext-c1-r097-q03-o3",
+          "text": "It is most effective when both correspondents adopt identical sentence lengths."
+        },
+        {
+          "optionId": "ext-c1-r097-q03-o4",
+          "text": "It can be evaluated independently of the history of the relationship."
+        }
+      ],
+      "correctOptionId": "ext-c1-r097-q03-o1",
+      "rationaleVi": "Cả hai đều cố lịch sự theo điều họ nghĩ người kia cần, nên không thể chỉ đếm từ khách sáo để đánh giá."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 207
+}

@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r099",
+  "version": 1,
+  "level": "C1",
+  "title": "The Fragrance We Could Not Name",
+  "descriptionVi": "Tình huống về miêu tả cảm giác và xây dựng một cách so sánh chung.",
+  "topicIds": [
+    "language-and-experience"
+  ],
+  "tier": "full",
+  "sourceText": "At a fictional workshop on descriptive writing, we were given an unlabeled fragrance and asked to describe it without looking at one another's notes. My first words concerned a wooden cupboard, while a classmate wrote about warm fruit and another remembered a room prepared for guests. The instructor did not reveal a correct list of associations, but asked us to explain which feature each comparison was intended to help another person notice. I discovered that the cupboard mattered because of a dry, enclosed quality, not because I believed the mixture literally contained the same material. The fruit comparison pointed toward sweetness, while the guest room involved an impression of careful preparation that was harder to separate from memory. As we discussed the descriptions, some became useful across the group and others remained vivid mainly for the person who had offered them. This did not establish that everyone experienced an identical sensation behind the different words, nor that communication had failed whenever an association was private. It showed us working toward comparisons that could guide attention, testing them through replies rather than treating their initial vividness as sufficient proof of precision. The exercise made description feel less like naming a hidden object correctly and more like constructing a path another person might actually be able to follow.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r099-s01",
+      "startOffset": 0,
+      "endOffset": 149,
+      "text": "At a fictional workshop on descriptive writing, we were given an unlabeled fragrance and asked to describe it without looking at one another's notes.",
+      "translationVi": "Trong một buổi học viết miêu tả hư cấu, chúng tôi được đưa một mùi hương không nhãn và yêu cầu tả nó mà không xem ghi chép của nhau."
+    },
+    {
+      "segmentId": "ext-c1-r099-s02",
+      "startOffset": 150,
+      "endOffset": 285,
+      "text": "My first words concerned a wooden cupboard, while a classmate wrote about warm fruit and another remembered a room prepared for guests.",
+      "translationVi": "Những từ đầu của tôi nói về tủ gỗ, còn một bạn viết về trái cây ấm và người khác nhớ một căn phòng đã chuẩn bị đón khách."
+    },
+    {
+      "segmentId": "ext-c1-r099-s03",
+      "startOffset": 286,
+      "endOffset": 445,
+      "text": "The instructor did not reveal a correct list of associations, but asked us to explain which feature each comparison was intended to help another person notice.",
+      "translationVi": "Người hướng dẫn không đưa danh sách liên tưởng đúng mà yêu cầu chúng tôi giải thích mỗi phép so sánh muốn giúp người khác nhận ra đặc điểm nào."
+    },
+    {
+      "segmentId": "ext-c1-r099-s04",
+      "startOffset": 446,
+      "endOffset": 595,
+      "text": "I discovered that the cupboard mattered because of a dry, enclosed quality, not because I believed the mixture literally contained the same material.",
+      "translationVi": "Tôi nhận ra chiếc tủ quan trọng vì cảm giác khô và khép kín, chứ không phải vì mình tin hỗn hợp thực sự chứa cùng vật liệu ấy."
+    },
+    {
+      "segmentId": "ext-c1-r099-s05",
+      "startOffset": 596,
+      "endOffset": 750,
+      "text": "The fruit comparison pointed toward sweetness, while the guest room involved an impression of careful preparation that was harder to separate from memory.",
+      "translationVi": "So sánh với trái cây gợi cảm giác ngọt của mùi hương, còn căn phòng đón khách gợi sự chuẩn bị chu đáo khó tách khỏi ký ức hơn."
+    },
+    {
+      "segmentId": "ext-c1-r099-s06",
+      "startOffset": 751,
+      "endOffset": 890,
+      "text": "As we discussed the descriptions, some became useful across the group and others remained vivid mainly for the person who had offered them.",
+      "translationVi": "Khi thảo luận, một số miêu tả trở nên hữu ích với cả nhóm, còn một số chủ yếu vẫn sống động với người đã đưa ra."
+    },
+    {
+      "segmentId": "ext-c1-r099-s07",
+      "startOffset": 891,
+      "endOffset": 1061,
+      "text": "This did not establish that everyone experienced an identical sensation behind the different words, nor that communication had failed whenever an association was private.",
+      "translationVi": "Điều này không xác lập rằng ai cũng có cảm giác giống hệt phía sau những từ khác nhau, cũng không cho thấy giao tiếp thất bại mỗi khi một liên tưởng mang tính riêng tư."
+    },
+    {
+      "segmentId": "ext-c1-r099-s08",
+      "startOffset": 1062,
+      "endOffset": 1237,
+      "text": "It showed us working toward comparisons that could guide attention, testing them through replies rather than treating their initial vividness as sufficient proof of precision.",
+      "translationVi": "Nó cho thấy chúng tôi đang xây dựng các so sánh có thể hướng sự chú ý, kiểm tra qua phản hồi thay vì coi sự sống động ban đầu là đủ chứng minh tính chính xác."
+    },
+    {
+      "segmentId": "ext-c1-r099-s09",
+      "startOffset": 1238,
+      "endOffset": 1398,
+      "text": "The exercise made description feel less like naming a hidden object correctly and more like constructing a path another person might actually be able to follow.",
+      "translationVi": "Bài tập khiến miêu tả bớt giống việc gọi đúng tên vật ẩn, mà giống xây một con đường người khác thực sự có thể theo."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "unlabeled",
+      "meaning": "không có nhãn",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "At a fictional workshop on descriptive writing, we were given an unlabeled fragrance and asked to describe it without looking at one another's notes.",
+      "exampleTranslation": "Trong một buổi học viết miêu tả hư cấu, chúng tôi được đưa một mùi hương không nhãn và yêu cầu tả nó mà không xem ghi chép của nhau.",
+      "sourceSegmentId": "ext-c1-r099-s01"
+    },
+    {
+      "surfaceForm": "fragrance",
+      "meaning": "mùi hương",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "At a fictional workshop on descriptive writing, we were given an unlabeled fragrance and asked to describe it without looking at one another's notes.",
+      "exampleTranslation": "Trong một buổi học viết miêu tả hư cấu, chúng tôi được đưa một mùi hương không nhãn và yêu cầu tả nó mà không xem ghi chép của nhau.",
+      "sourceSegmentId": "ext-c1-r099-s01"
+    },
+    {
+      "surfaceForm": "enclosed",
+      "meaning": "khép kín",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "I discovered that the cupboard mattered because of a dry, enclosed quality, not because I believed the mixture literally contained the same material.",
+      "exampleTranslation": "Tôi nhận ra chiếc tủ quan trọng vì cảm giác khô và khép kín, chứ không phải vì mình tin hỗn hợp thực sự chứa cùng vật liệu ấy.",
+      "sourceSegmentId": "ext-c1-r099-s04"
+    },
+    {
+      "surfaceForm": "literally",
+      "meaning": "theo nghĩa đen",
+      "type": "word",
+      "partOfSpeech": "adverb",
+      "example": "I discovered that the cupboard mattered because of a dry, enclosed quality, not because I believed the mixture literally contained the same material.",
+      "exampleTranslation": "Tôi nhận ra chiếc tủ quan trọng vì cảm giác khô và khép kín, chứ không phải vì mình tin hỗn hợp thực sự chứa cùng vật liệu ấy.",
+      "sourceSegmentId": "ext-c1-r099-s04"
+    },
+    {
+      "surfaceForm": "vividness",
+      "meaning": "sự sống động",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "It showed us working toward comparisons that could guide attention, testing them through replies rather than treating their initial vividness as sufficient proof of precision.",
+      "exampleTranslation": "Nó cho thấy chúng tôi đang xây dựng các so sánh có thể hướng sự chú ý, kiểm tra qua phản hồi thay vì coi sự sống động ban đầu là đủ chứng minh tính chính xác.",
+      "sourceSegmentId": "ext-c1-r099-s08"
+    },
+    {
+      "surfaceForm": "precision",
+      "meaning": "tính chính xác",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "It showed us working toward comparisons that could guide attention, testing them through replies rather than treating their initial vividness as sufficient proof of precision.",
+      "exampleTranslation": "Nó cho thấy chúng tôi đang xây dựng các so sánh có thể hướng sự chú ý, kiểm tra qua phản hồi thay vì coi sự sống động ban đầu là đủ chứng minh tính chính xác.",
+      "sourceSegmentId": "ext-c1-r099-s08"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r099-q01",
+      "prompt": "What changes when the instructor asks which feature a comparison highlights?",
+      "options": [
+        {
+          "optionId": "ext-c1-r099-q01-o1",
+          "text": "The students examine how their descriptions might guide someone else's attention."
+        },
+        {
+          "optionId": "ext-c1-r099-q01-o2",
+          "text": "The students replace their first associations with the ingredients actually used."
+        },
+        {
+          "optionId": "ext-c1-r099-q01-o3",
+          "text": "The exercise becomes a competition to identify the fragrance's commercial name."
+        },
+        {
+          "optionId": "ext-c1-r099-q01-o4",
+          "text": "The instructor confirms that personal memories are irrelevant to descriptive writing."
+        }
+      ],
+      "correctOptionId": "ext-c1-r099-q01-o1",
+      "rationaleVi": "Người học chuyển từ ghi liên tưởng riêng sang xét cách liên tưởng giúp người khác chú ý điều gì."
+    },
+    {
+      "itemId": "ext-c1-r099-q02",
+      "prompt": "Why clarify the cupboard comparison's dry, enclosed quality?",
+      "options": [
+        {
+          "optionId": "ext-c1-r099-q02-o1",
+          "text": "It establishes that the narrator has recognized the only objectively correct description."
+        },
+        {
+          "optionId": "ext-c1-r099-q02-o2",
+          "text": "It distinguishes a useful perceptual comparison from a literal claim about composition."
+        },
+        {
+          "optionId": "ext-c1-r099-q02-o3",
+          "text": "It explains why comparisons involving fruit should be removed from the discussion."
+        },
+        {
+          "optionId": "ext-c1-r099-q02-o4",
+          "text": "It proves that the fragrance was originally intended for use inside furniture."
+        }
+      ],
+      "correctOptionId": "ext-c1-r099-q02-o2",
+      "rationaleVi": "Chiếc tủ giúp gợi một đặc điểm cảm nhận, không phải khẳng định hỗn hợp có vật liệu làm tủ."
+    },
+    {
+      "itemId": "ext-c1-r099-q03",
+      "prompt": "What view of description does the ending develop?",
+      "options": [
+        {
+          "optionId": "ext-c1-r099-q03-o1",
+          "text": "It succeeds when every participant reports the same private memory."
+        },
+        {
+          "optionId": "ext-c1-r099-q03-o2",
+          "text": "It is most precise when it avoids comparisons and uses only ingredient names."
+        },
+        {
+          "optionId": "ext-c1-r099-q03-o3",
+          "text": "It is a communicative process whose usefulness can be tested through others' responses."
+        },
+        {
+          "optionId": "ext-c1-r099-q03-o4",
+          "text": "It should preserve initial associations even when others cannot follow them."
+        }
+      ],
+      "correctOptionId": "ext-c1-r099-q03-o3",
+      "rationaleVi": "Kết bài xem miêu tả như tạo lối cho người khác hiểu, có thể thử qua phản hồi, chứ không chỉ đặt tên cảm giác riêng."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 216
+}

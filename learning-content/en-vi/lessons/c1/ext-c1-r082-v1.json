@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r082",
+  "version": 1,
+  "level": "C1",
+  "title": "The Tune in the Advertisement",
+  "descriptionVi": "Bình luận về một giai điệu quen thuộc được đặt vào ngữ cảnh thương mại.",
+  "topicIds": [
+    "culture-and-media"
+  ],
+  "tier": "full",
+  "sourceText": "A fictional furniture advertisement used a gentle tune that I associated with the end of childhood visits to my grandparents' apartment. I recognized it before noticing the product, and for a moment the room on the screen seemed to possess the warmth of a place it did not resemble. My older sister heard the same passage and remembered long waits in a school corridor where it had played from an office radio. The advertiser could arrange a reassuring tempo and soft lighting, but could not specify the private occasions through which each listener would encounter the sound. This did not make the choice random: the music still worked with the images to suggest a calm domestic life, whether or not that suggestion persuaded us. What interested me was the speed with which my own remembered affection seemed to become evidence about a sofa I had never sat on. Once I noticed the transfer, I could enjoy the association without pretending that it told me anything about the fabric or comfort of the advertised object. My sister remained unmoved, and neither response gave us grounds to accuse the other of hearing the tune incorrectly. The advertisement addressed a shared capacity for association while depending on memories that were never as shared as its inviting room appeared to promise.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r082-s01",
+      "startOffset": 0,
+      "endOffset": 136,
+      "text": "A fictional furniture advertisement used a gentle tune that I associated with the end of childhood visits to my grandparents' apartment.",
+      "translationVi": "Một quảng cáo nội thất hư cấu dùng giai điệu dịu nhẹ mà tôi liên hệ với lúc kết thúc những lần đến căn hộ của ông bà thời nhỏ."
+    },
+    {
+      "segmentId": "ext-c1-r082-s02",
+      "startOffset": 137,
+      "endOffset": 282,
+      "text": "I recognized it before noticing the product, and for a moment the room on the screen seemed to possess the warmth of a place it did not resemble.",
+      "translationVi": "Tôi nhận ra nhạc trước khi chú ý sản phẩm, và trong chốc lát căn phòng trên màn hình dường như mang hơi ấm của một nơi nó chẳng hề giống."
+    },
+    {
+      "segmentId": "ext-c1-r082-s03",
+      "startOffset": 283,
+      "endOffset": 410,
+      "text": "My older sister heard the same passage and remembered long waits in a school corridor where it had played from an office radio.",
+      "translationVi": "Chị gái tôi nghe cùng đoạn nhạc nhưng nhớ những lần chờ đợi dài ở hành lang trường học, nơi nó từng vang lên từ chiếc radio trong văn phòng."
+    },
+    {
+      "segmentId": "ext-c1-r082-s04",
+      "startOffset": 411,
+      "endOffset": 576,
+      "text": "The advertiser could arrange a reassuring tempo and soft lighting, but could not specify the private occasions through which each listener would encounter the sound.",
+      "translationVi": "Nhà quảng cáo có thể chọn nhịp điệu êm và ánh sáng dịu, nhưng không thể ấn định những hoàn cảnh riêng mà qua đó mỗi người nghe tiếp nhận âm thanh."
+    },
+    {
+      "segmentId": "ext-c1-r082-s05",
+      "startOffset": 577,
+      "endOffset": 730,
+      "text": "This did not make the choice random: the music still worked with the images to suggest a calm domestic life, whether or not that suggestion persuaded us.",
+      "translationVi": "Điều đó không khiến lựa chọn thành ngẫu nhiên: âm nhạc vẫn kết hợp với hình ảnh để gợi đời sống gia đình thanh bình, dù gợi ý ấy có thuyết phục được chúng tôi hay không."
+    },
+    {
+      "segmentId": "ext-c1-r082-s06",
+      "startOffset": 731,
+      "endOffset": 861,
+      "text": "What interested me was the speed with which my own remembered affection seemed to become evidence about a sofa I had never sat on.",
+      "translationVi": "Điều khiến tôi chú ý là tốc độ mà tình cảm trong ký ức của mình dường như biến thành bằng chứng về chiếc ghế sofa tôi chưa từng ngồi."
+    },
+    {
+      "segmentId": "ext-c1-r082-s07",
+      "startOffset": 862,
+      "endOffset": 1018,
+      "text": "Once I noticed the transfer, I could enjoy the association without pretending that it told me anything about the fabric or comfort of the advertised object.",
+      "translationVi": "Khi nhận ra sự chuyển dịch ấy, tôi có thể tận hưởng liên tưởng mà không giả vờ nó cho biết điều gì về chất vải hay độ thoải mái của món đồ được quảng cáo."
+    },
+    {
+      "segmentId": "ext-c1-r082-s08",
+      "startOffset": 1019,
+      "endOffset": 1136,
+      "text": "My sister remained unmoved, and neither response gave us grounds to accuse the other of hearing the tune incorrectly.",
+      "translationVi": "Chị tôi vẫn không xúc động, và phản ứng của mỗi người đều không cho phép kết luận người kia đã nghe sai giai điệu."
+    },
+    {
+      "segmentId": "ext-c1-r082-s09",
+      "startOffset": 1137,
+      "endOffset": 1294,
+      "text": "The advertisement addressed a shared capacity for association while depending on memories that were never as shared as its inviting room appeared to promise.",
+      "translationVi": "Quảng cáo hướng tới khả năng liên tưởng chung của con người, nhưng lại dựa vào những ký ức không hề chung đến mức căn phòng đầy mời gọi của nó dường như hứa hẹn."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "resemble",
+      "meaning": "giống với",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "I recognized it before noticing the product, and for a moment the room on the screen seemed to possess the warmth of a place it did not resemble.",
+      "exampleTranslation": "Tôi nhận ra nhạc trước khi chú ý sản phẩm, và trong chốc lát căn phòng trên màn hình dường như mang hơi ấm của một nơi nó chẳng hề giống.",
+      "sourceSegmentId": "ext-c1-r082-s02"
+    },
+    {
+      "surfaceForm": "reassuring",
+      "meaning": "tạo cảm giác yên tâm",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The advertiser could arrange a reassuring tempo and soft lighting, but could not specify the private occasions through which each listener would encounter the sound.",
+      "exampleTranslation": "Nhà quảng cáo có thể chọn nhịp điệu êm và ánh sáng dịu, nhưng không thể ấn định những hoàn cảnh riêng mà qua đó mỗi người nghe tiếp nhận âm thanh.",
+      "sourceSegmentId": "ext-c1-r082-s04"
+    },
+    {
+      "surfaceForm": "tempo",
+      "meaning": "nhịp độ âm nhạc",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The advertiser could arrange a reassuring tempo and soft lighting, but could not specify the private occasions through which each listener would encounter the sound.",
+      "exampleTranslation": "Nhà quảng cáo có thể chọn nhịp điệu êm và ánh sáng dịu, nhưng không thể ấn định những hoàn cảnh riêng mà qua đó mỗi người nghe tiếp nhận âm thanh.",
+      "sourceSegmentId": "ext-c1-r082-s04"
+    },
+    {
+      "surfaceForm": "domestic",
+      "meaning": "thuộc đời sống trong nhà",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "This did not make the choice random: the music still worked with the images to suggest a calm domestic life, whether or not that suggestion persuaded us.",
+      "exampleTranslation": "Điều đó không khiến lựa chọn thành ngẫu nhiên: âm nhạc vẫn kết hợp với hình ảnh để gợi đời sống gia đình thanh bình, dù gợi ý ấy có thuyết phục được chúng tôi hay không.",
+      "sourceSegmentId": "ext-c1-r082-s05"
+    },
+    {
+      "surfaceForm": "transfer",
+      "meaning": "sự chuyển dịch",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Once I noticed the transfer, I could enjoy the association without pretending that it told me anything about the fabric or comfort of the advertised object.",
+      "exampleTranslation": "Khi nhận ra sự chuyển dịch ấy, tôi có thể tận hưởng liên tưởng mà không giả vờ nó cho biết điều gì về chất vải hay độ thoải mái của món đồ được quảng cáo.",
+      "sourceSegmentId": "ext-c1-r082-s07"
+    },
+    {
+      "surfaceForm": "unmoved",
+      "meaning": "không bị tác động về cảm xúc",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "My sister remained unmoved, and neither response gave us grounds to accuse the other of hearing the tune incorrectly.",
+      "exampleTranslation": "Chị tôi vẫn không xúc động, và phản ứng của mỗi người đều không cho phép kết luận người kia đã nghe sai giai điệu.",
+      "sourceSegmentId": "ext-c1-r082-s08"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r082-q01",
+      "prompt": "What does the narrator recognize about the initial response?",
+      "options": [
+        {
+          "optionId": "ext-c1-r082-q01-o1",
+          "text": "The advertisement reproduces the grandparents' apartment in precise visual detail."
+        },
+        {
+          "optionId": "ext-c1-r082-q01-o2",
+          "text": "The tune was selected specifically to appeal to the narrator's family."
+        },
+        {
+          "optionId": "ext-c1-r082-q01-o3",
+          "text": "The sofa's appearance confirms that the remembered childhood visits were comfortable."
+        },
+        {
+          "optionId": "ext-c1-r082-q01-o4",
+          "text": "Personal affection is being allowed to suggest qualities of an unfamiliar product."
+        }
+      ],
+      "correctOptionId": "ext-c1-r082-q01-o4",
+      "rationaleVi": "Cảm xúc từ ký ức đang được chuyển sang đánh giá chiếc ghế chưa từng được trải nghiệm."
+    },
+    {
+      "itemId": "ext-c1-r082-q02",
+      "prompt": "Why include the sister's different association?",
+      "options": [
+        {
+          "optionId": "ext-c1-r082-q02-o1",
+          "text": "To show that a coordinated emotional appeal does not determine identical private responses."
+        },
+        {
+          "optionId": "ext-c1-r082-q02-o2",
+          "text": "To establish that her memory of the tune is less accurate than the narrator's."
+        },
+        {
+          "optionId": "ext-c1-r082-q02-o3",
+          "text": "To suggest that the advertising music was chosen without any coherent intention."
+        },
+        {
+          "optionId": "ext-c1-r082-q02-o4",
+          "text": "To show that school memories are generally stronger than memories of home."
+        }
+      ],
+      "correctOptionId": "ext-c1-r082-q02-o1",
+      "rationaleVi": "Cùng nhạc và hình vẫn gặp những lịch sử riêng khác nhau, nên không bảo đảm cùng phản ứng."
+    },
+    {
+      "itemId": "ext-c1-r082-q03",
+      "prompt": "What attitude does the ending support toward the advertisement?",
+      "options": [
+        {
+          "optionId": "ext-c1-r082-q03-o1",
+          "text": "Rejection of the music because private memories should never accompany commercial images."
+        },
+        {
+          "optionId": "ext-c1-r082-q03-o2",
+          "text": "Awareness of the appeal without confusing association with product knowledge."
+        },
+        {
+          "optionId": "ext-c1-r082-q03-o3",
+          "text": "Acceptance of the sofa's comfort provided that the music remains enjoyable."
+        },
+        {
+          "optionId": "ext-c1-r082-q03-o4",
+          "text": "Preference for advertisements that avoid relying on any audience interpretation."
+        }
+      ],
+      "correctOptionId": "ext-c1-r082-q03-o2",
+      "rationaleVi": "Người kể có thể hưởng cảm xúc nhưng không coi liên tưởng là kiến thức về sản phẩm."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 217
+}

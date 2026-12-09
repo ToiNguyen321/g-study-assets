@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r092",
+  "version": 1,
+  "level": "C1",
+  "title": "A Ticket for the Final Day",
+  "descriptionVi": "Tự sự về thời hạn triển lãm và áp lực phải có một trải nghiệm đáng nhớ.",
+  "topicIds": [
+    "arts-and-experience"
+  ],
+  "tier": "full",
+  "sourceText": "I visited the installation on its final afternoon, carrying the slightly anxious expectation that I was about to encounter something I would never have another chance to see. The room contained slow projections and a sequence of ordinary recorded sounds, none of which immediately produced the intensity I had imagined. Other visitors sat quietly, while I kept checking whether enough of the afternoon remained for the important part to begin. Only after moving away from the entrance did I notice that the images were changing too gradually to divide into an opening, a climax, and a conclusion. My awareness of the closing date had made me expect a decisive experience, as though an opportunity's scarcity guaranteed that it would announce its value unmistakably. The installation offered no such guarantee, and I might have disliked it even if I had visited with unlimited time. But once I stopped asking it to justify the urgency of my arrival, I began hearing relations among sounds that had initially seemed merely repetitive. I left without feeling transformed and without the disappointment that had accompanied my first impatient circuit of the room. The deadline had helped me make the visit; it was less helpful when I allowed it to dictate what the visit ought to feel like.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r092-s01",
+      "startOffset": 0,
+      "endOffset": 174,
+      "text": "I visited the installation on its final afternoon, carrying the slightly anxious expectation that I was about to encounter something I would never have another chance to see.",
+      "translationVi": "Tôi đến xem tác phẩm sắp đặt vào chiều cuối cùng, mang theo kỳ vọng hơi lo lắng rằng mình sắp gặp một điều sẽ chẳng còn cơ hội nào khác để thấy."
+    },
+    {
+      "segmentId": "ext-c1-r092-s02",
+      "startOffset": 175,
+      "endOffset": 319,
+      "text": "The room contained slow projections and a sequence of ordinary recorded sounds, none of which immediately produced the intensity I had imagined.",
+      "translationVi": "Căn phòng có những hình chiếu chuyển chậm và một chuỗi âm thanh đời thường được ghi lại; không yếu tố nào lập tức tạo cảm giác mạnh như tôi hình dung."
+    },
+    {
+      "segmentId": "ext-c1-r092-s03",
+      "startOffset": 320,
+      "endOffset": 443,
+      "text": "Other visitors sat quietly, while I kept checking whether enough of the afternoon remained for the important part to begin.",
+      "translationVi": "Những khách khác ngồi yên, còn tôi liên tục xem buổi chiều còn đủ thời gian để phần quan trọng bắt đầu hay không."
+    },
+    {
+      "segmentId": "ext-c1-r092-s04",
+      "startOffset": 444,
+      "endOffset": 596,
+      "text": "Only after moving away from the entrance did I notice that the images were changing too gradually to divide into an opening, a climax, and a conclusion.",
+      "translationVi": "Chỉ sau khi rời xa cửa vào, tôi mới nhận ra hình ảnh thay đổi quá chậm để chia thành mở đầu, cao trào và kết luận."
+    },
+    {
+      "segmentId": "ext-c1-r092-s05",
+      "startOffset": 597,
+      "endOffset": 765,
+      "text": "My awareness of the closing date had made me expect a decisive experience, as though an opportunity's scarcity guaranteed that it would announce its value unmistakably.",
+      "translationVi": "Việc biết ngày đóng cửa khiến tôi chờ một trải nghiệm dứt khoát, như thể cơ hội càng hiếm thì càng chắc nó sẽ công bố giá trị của mình thật rõ ràng."
+    },
+    {
+      "segmentId": "ext-c1-r092-s06",
+      "startOffset": 766,
+      "endOffset": 881,
+      "text": "The installation offered no such guarantee, and I might have disliked it even if I had visited with unlimited time.",
+      "translationVi": "Tác phẩm không đưa ra bảo đảm ấy, và ngay cả có vô hạn thời gian, tôi vẫn có thể không thích nó."
+    },
+    {
+      "segmentId": "ext-c1-r092-s07",
+      "startOffset": 882,
+      "endOffset": 1032,
+      "text": "But once I stopped asking it to justify the urgency of my arrival, I began hearing relations among sounds that had initially seemed merely repetitive.",
+      "translationVi": "Nhưng khi thôi đòi nó biện minh cho sự vội vã của mình, tôi bắt đầu nghe những liên hệ giữa các âm thanh mà ban đầu chỉ thấy lặp lại."
+    },
+    {
+      "segmentId": "ext-c1-r092-s08",
+      "startOffset": 1033,
+      "endOffset": 1159,
+      "text": "I left without feeling transformed and without the disappointment that had accompanied my first impatient circuit of the room.",
+      "translationVi": "Tôi ra về mà không thấy bản thân được biến đổi, cũng không còn thất vọng như trong vòng đi đầu tiên đầy sốt ruột quanh phòng."
+    },
+    {
+      "segmentId": "ext-c1-r092-s09",
+      "startOffset": 1160,
+      "endOffset": 1286,
+      "text": "The deadline had helped me make the visit; it was less helpful when I allowed it to dictate what the visit ought to feel like.",
+      "translationVi": "Hạn cuối giúp tôi quyết định đến xem, nhưng kém hữu ích hơn khi tôi để nó quy định buổi xem phải mang lại cảm giác gì."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "installation",
+      "meaning": "tác phẩm sắp đặt",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "I visited the installation on its final afternoon, carrying the slightly anxious expectation that I was about to encounter something I would never have another chance to see.",
+      "exampleTranslation": "Tôi đến xem tác phẩm sắp đặt vào chiều cuối cùng, mang theo kỳ vọng hơi lo lắng rằng mình sắp gặp một điều sẽ chẳng còn cơ hội nào khác để thấy.",
+      "sourceSegmentId": "ext-c1-r092-s01"
+    },
+    {
+      "surfaceForm": "projections",
+      "meaning": "các hình ảnh được chiếu",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The room contained slow projections and a sequence of ordinary recorded sounds, none of which immediately produced the intensity I had imagined.",
+      "exampleTranslation": "Căn phòng có những hình chiếu chuyển chậm và một chuỗi âm thanh đời thường được ghi lại; không yếu tố nào lập tức tạo cảm giác mạnh như tôi hình dung.",
+      "sourceSegmentId": "ext-c1-r092-s02"
+    },
+    {
+      "surfaceForm": "climax",
+      "meaning": "cao trào",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Only after moving away from the entrance did I notice that the images were changing too gradually to divide into an opening, a climax, and a conclusion.",
+      "exampleTranslation": "Chỉ sau khi rời xa cửa vào, tôi mới nhận ra hình ảnh thay đổi quá chậm để chia thành mở đầu, cao trào và kết luận.",
+      "sourceSegmentId": "ext-c1-r092-s04"
+    },
+    {
+      "surfaceForm": "scarcity",
+      "meaning": "sự khan hiếm",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "My awareness of the closing date had made me expect a decisive experience, as though an opportunity's scarcity guaranteed that it would announce its value unmistakably.",
+      "exampleTranslation": "Việc biết ngày đóng cửa khiến tôi chờ một trải nghiệm dứt khoát, như thể cơ hội càng hiếm thì càng chắc nó sẽ công bố giá trị của mình thật rõ ràng.",
+      "sourceSegmentId": "ext-c1-r092-s05"
+    },
+    {
+      "surfaceForm": "unmistakably",
+      "meaning": "một cách không thể nhầm",
+      "type": "word",
+      "partOfSpeech": "adverb",
+      "example": "My awareness of the closing date had made me expect a decisive experience, as though an opportunity's scarcity guaranteed that it would announce its value unmistakably.",
+      "exampleTranslation": "Việc biết ngày đóng cửa khiến tôi chờ một trải nghiệm dứt khoát, như thể cơ hội càng hiếm thì càng chắc nó sẽ công bố giá trị của mình thật rõ ràng.",
+      "sourceSegmentId": "ext-c1-r092-s05"
+    },
+    {
+      "surfaceForm": "circuit",
+      "meaning": "một vòng đi quanh",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "I left without feeling transformed and without the disappointment that had accompanied my first impatient circuit of the room.",
+      "exampleTranslation": "Tôi ra về mà không thấy bản thân được biến đổi, cũng không còn thất vọng như trong vòng đi đầu tiên đầy sốt ruột quanh phòng.",
+      "sourceSegmentId": "ext-c1-r092-s08"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r092-q01",
+      "prompt": "What expectation does the deadline encourage?",
+      "options": [
+        {
+          "optionId": "ext-c1-r092-q01-o1",
+          "text": "That the installation will present its final sequence only on the closing afternoon."
+        },
+        {
+          "optionId": "ext-c1-r092-q01-o2",
+          "text": "That a rare opportunity should produce a clearly significant emotional event."
+        },
+        {
+          "optionId": "ext-c1-r092-q01-o3",
+          "text": "That other visitors have already identified a hidden meaning in the recorded sounds."
+        },
+        {
+          "optionId": "ext-c1-r092-q01-o4",
+          "text": "That the narrator can assess the work only by comparing several separate visits."
+        }
+      ],
+      "correctOptionId": "ext-c1-r092-q01-o2",
+      "rationaleVi": "Người kể gán cho cơ hội hiếm yêu cầu phải đem lại một khoảnh khắc cảm xúc rõ rệt và quan trọng."
+    },
+    {
+      "itemId": "ext-c1-r092-q02",
+      "prompt": "Why acknowledge the possibility of disliking the work with unlimited time?",
+      "options": [
+        {
+          "optionId": "ext-c1-r092-q02-o1",
+          "text": "To explain why the installation's closing date is irrelevant to the narrator's decision to attend."
+        },
+        {
+          "optionId": "ext-c1-r092-q02-o2",
+          "text": "To show that the recorded sounds are less important than the room's visual arrangement."
+        },
+        {
+          "optionId": "ext-c1-r092-q02-o3",
+          "text": "To avoid replacing one guaranteed response with another claim that patient viewing must produce admiration."
+        },
+        {
+          "optionId": "ext-c1-r092-q02-o4",
+          "text": "To suggest that the narrator's later observations were caused mainly by exhaustion."
+        }
+      ],
+      "correctOptionId": "ext-c1-r092-q02-o3",
+      "rationaleVi": "Bài không chuyển sang cực đoan rằng cứ kiên nhẫn thì phải thích tác phẩm; nó chỉ bớt một kỳ vọng áp đặt."
+    },
+    {
+      "itemId": "ext-c1-r092-q03",
+      "prompt": "How is the deadline finally evaluated?",
+      "options": [
+        {
+          "optionId": "ext-c1-r092-q03-o1",
+          "text": "As evidence that temporary installations deserve more attention than permanent exhibitions."
+        },
+        {
+          "optionId": "ext-c1-r092-q03-o2",
+          "text": "As a practical constraint that prevents visitors from understanding gradual changes."
+        },
+        {
+          "optionId": "ext-c1-r092-q03-o3",
+          "text": "As the main reason the installation ultimately feels transformative."
+        },
+        {
+          "optionId": "ext-c1-r092-q03-o4",
+          "text": "As useful for prompting attendance but potentially distorting expectations of experience."
+        }
+      ],
+      "correctOptionId": "ext-c1-r092-q03-o4",
+      "rationaleVi": "Hạn chót giúp người kể đến xem nhưng không nên quyết định cảm giác buổi xem buộc phải có."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 212
+}

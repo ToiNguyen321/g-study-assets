@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r095",
+  "version": 1,
+  "level": "C1",
+  "title": "The Rule with a Named Exception",
+  "descriptionVi": "Bình luận về một ngoại lệ được công khai trong nhóm sinh hoạt hư cấu.",
+  "topicIds": [
+    "fairness-and-cooperation"
+  ],
+  "tier": "full",
+  "sourceText": "Our discussion circle agreed that late arrivals would wait outside until the break, because opening the heavy door interrupted whoever was speaking. The rule worked until the volunteer who collected the room key explained that the collection desk opened only after our scheduled starting time. A caretaker could let us in before leaving, but completing the procedure for borrowing the key needed to lock up later would repeatedly make her arrive after discussion began. One member proposed admitting her quietly while keeping the rule unchanged in the written notice, hoping to avoid a debate about exceptions. That would solve the immediate inconvenience while making the rule appear to operate differently for someone whose task other members might not know about. Instead, the group described the exception openly and moved the first activity to a format that could tolerate one brief interruption. This did not show that every personal reason for lateness had the same force, or that the original concern about disruption had disappeared. It made a conflict between two agreed responsibilities visible, so members could evaluate the arrangement rather than guess whether someone had been favored. Consistency sometimes requires explaining why a relevant difference changes how a rule applies, rather than concealing the difference behind an apparently uniform sentence.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r095-s01",
+      "startOffset": 0,
+      "endOffset": 148,
+      "text": "Our discussion circle agreed that late arrivals would wait outside until the break, because opening the heavy door interrupted whoever was speaking.",
+      "translationVi": "Nhóm thảo luận thống nhất người đến muộn sẽ chờ ngoài đến giờ nghỉ, vì mở cánh cửa nặng làm gián đoạn người đang nói."
+    },
+    {
+      "segmentId": "ext-c1-r095-s02",
+      "startOffset": 149,
+      "endOffset": 293,
+      "text": "The rule worked until the volunteer who collected the room key explained that the collection desk opened only after our scheduled starting time.",
+      "translationVi": "Quy tắc có tác dụng cho đến khi người tình nguyện lấy chìa khóa giải thích rằng quầy giao chìa chỉ mở sau giờ nhóm dự kiến bắt đầu."
+    },
+    {
+      "segmentId": "ext-c1-r095-s03",
+      "startOffset": 294,
+      "endOffset": 469,
+      "text": "A caretaker could let us in before leaving, but completing the procedure for borrowing the key needed to lock up later would repeatedly make her arrive after discussion began.",
+      "translationVi": "Người trông coi có thể cho cả nhóm vào trước khi rời đi, nhưng làm thủ tục nhận chìa cần để khóa cửa sau buổi họp sẽ liên tục khiến cô đến sau lúc thảo luận bắt đầu."
+    },
+    {
+      "segmentId": "ext-c1-r095-s04",
+      "startOffset": 470,
+      "endOffset": 610,
+      "text": "One member proposed admitting her quietly while keeping the rule unchanged in the written notice, hoping to avoid a debate about exceptions.",
+      "translationVi": "Một thành viên đề nghị cho cô vào nhẹ nhàng nhưng giữ nguyên thông báo viết, hy vọng tránh tranh luận về ngoại lệ."
+    },
+    {
+      "segmentId": "ext-c1-r095-s05",
+      "startOffset": 611,
+      "endOffset": 766,
+      "text": "That would solve the immediate inconvenience while making the rule appear to operate differently for someone whose task other members might not know about.",
+      "translationVi": "Cách ấy giải quyết bất tiện trước mắt nhưng khiến quy tắc có vẻ áp dụng khác cho một người có nhiệm vụ mà thành viên khác có thể chưa biết."
+    },
+    {
+      "segmentId": "ext-c1-r095-s06",
+      "startOffset": 767,
+      "endOffset": 901,
+      "text": "Instead, the group described the exception openly and moved the first activity to a format that could tolerate one brief interruption.",
+      "translationVi": "Thay vào đó, nhóm công khai giải thích ngoại lệ và đổi hoạt động đầu thành hình thức chấp nhận được một lần gián đoạn ngắn."
+    },
+    {
+      "segmentId": "ext-c1-r095-s07",
+      "startOffset": 902,
+      "endOffset": 1042,
+      "text": "This did not show that every personal reason for lateness had the same force, or that the original concern about disruption had disappeared.",
+      "translationVi": "Điều này không cho thấy mọi lý do cá nhân để đến muộn đều có sức nặng như nhau, hay mối lo ban đầu về gián đoạn đã biến mất."
+    },
+    {
+      "segmentId": "ext-c1-r095-s08",
+      "startOffset": 1043,
+      "endOffset": 1200,
+      "text": "It made a conflict between two agreed responsibilities visible, so members could evaluate the arrangement rather than guess whether someone had been favored.",
+      "translationVi": "Nó làm rõ xung đột giữa hai trách nhiệm đã thống nhất, để thành viên đánh giá cách sắp xếp thay vì đoán có ai được ưu ái hay không."
+    },
+    {
+      "segmentId": "ext-c1-r095-s09",
+      "startOffset": 1201,
+      "endOffset": 1373,
+      "text": "Consistency sometimes requires explaining why a relevant difference changes how a rule applies, rather than concealing the difference behind an apparently uniform sentence.",
+      "translationVi": "Tính nhất quán đôi khi đòi hỏi giải thích vì sao khác biệt liên quan làm đổi cách áp dụng quy tắc, thay vì giấu khác biệt sau một câu có vẻ đồng đều cho tất cả."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "caretaker",
+      "meaning": "người trông coi",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A caretaker could let us in before leaving, but completing the procedure for borrowing the key needed to lock up later would repeatedly make her arrive after discussion began.",
+      "exampleTranslation": "Người trông coi có thể cho cả nhóm vào trước khi rời đi, nhưng làm thủ tục nhận chìa cần để khóa cửa sau buổi họp sẽ liên tục khiến cô đến sau lúc thảo luận bắt đầu.",
+      "sourceSegmentId": "ext-c1-r095-s03"
+    },
+    {
+      "surfaceForm": "procedure",
+      "meaning": "thủ tục",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A caretaker could let us in before leaving, but completing the procedure for borrowing the key needed to lock up later would repeatedly make her arrive after discussion began.",
+      "exampleTranslation": "Người trông coi có thể cho cả nhóm vào trước khi rời đi, nhưng làm thủ tục nhận chìa cần để khóa cửa sau buổi họp sẽ liên tục khiến cô đến sau lúc thảo luận bắt đầu.",
+      "sourceSegmentId": "ext-c1-r095-s03"
+    },
+    {
+      "surfaceForm": "exception",
+      "meaning": "ngoại lệ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Instead, the group described the exception openly and moved the first activity to a format that could tolerate one brief interruption.",
+      "exampleTranslation": "Thay vào đó, nhóm công khai giải thích ngoại lệ và đổi hoạt động đầu thành hình thức chấp nhận được một lần gián đoạn ngắn.",
+      "sourceSegmentId": "ext-c1-r095-s06"
+    },
+    {
+      "surfaceForm": "disruption",
+      "meaning": "sự gián đoạn",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "This did not show that every personal reason for lateness had the same force, or that the original concern about disruption had disappeared.",
+      "exampleTranslation": "Điều này không cho thấy mọi lý do cá nhân để đến muộn đều có sức nặng như nhau, hay mối lo ban đầu về gián đoạn đã biến mất.",
+      "sourceSegmentId": "ext-c1-r095-s07"
+    },
+    {
+      "surfaceForm": "favored",
+      "meaning": "được ưu ái",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "It made a conflict between two agreed responsibilities visible, so members could evaluate the arrangement rather than guess whether someone had been favored.",
+      "exampleTranslation": "Nó làm rõ xung đột giữa hai trách nhiệm đã thống nhất, để thành viên đánh giá cách sắp xếp thay vì đoán có ai được ưu ái hay không.",
+      "sourceSegmentId": "ext-c1-r095-s08"
+    },
+    {
+      "surfaceForm": "consistency",
+      "meaning": "tính nhất quán",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Consistency sometimes requires explaining why a relevant difference changes how a rule applies, rather than concealing the difference behind an apparently uniform sentence.",
+      "exampleTranslation": "Tính nhất quán đôi khi đòi hỏi giải thích vì sao khác biệt liên quan làm đổi cách áp dụng quy tắc, thay vì giấu khác biệt sau một câu có vẻ đồng đều cho tất cả.",
+      "sourceSegmentId": "ext-c1-r095-s09"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r095-q01",
+      "prompt": "Why is the volunteer's lateness treated as a relevant difference?",
+      "options": [
+        {
+          "optionId": "ext-c1-r095-q01-o1",
+          "text": "It results from an agreed task needed for the group's use of the room."
+        },
+        {
+          "optionId": "ext-c1-r095-q01-o2",
+          "text": "It shows that experienced members are less affected by interruptions."
+        },
+        {
+          "optionId": "ext-c1-r095-q01-o3",
+          "text": "It proves that the collection desk has made the original rule unnecessary."
+        },
+        {
+          "optionId": "ext-c1-r095-q01-o4",
+          "text": "It gives the volunteer authority to decide which other latecomers may enter."
+        }
+      ],
+      "correctOptionId": "ext-c1-r095-q01-o1",
+      "rationaleVi": "Việc đến muộn bắt nguồn từ một nhiệm vụ chung đã nhận, không chỉ ưu tiên cá nhân không được giải thích."
+    },
+    {
+      "itemId": "ext-c1-r095-q02",
+      "prompt": "What problem would the quiet, undocumented exception create?",
+      "options": [
+        {
+          "optionId": "ext-c1-r095-q02-o1",
+          "text": "The volunteer would have to collect the key before the desk opened."
+        },
+        {
+          "optionId": "ext-c1-r095-q02-o2",
+          "text": "Others could observe unequal treatment without knowing the reason that might justify it."
+        },
+        {
+          "optionId": "ext-c1-r095-q02-o3",
+          "text": "The group would be unable to revise the first activity at later meetings."
+        },
+        {
+          "optionId": "ext-c1-r095-q02-o4",
+          "text": "The written rule would explicitly contradict the caretaker's instructions."
+        }
+      ],
+      "correctOptionId": "ext-c1-r095-q02-o2",
+      "rationaleVi": "Ngoại lệ bí mật khiến người khác chỉ thấy khác biệt đối xử mà không biết nhiệm vụ tạo ra nó."
+    },
+    {
+      "itemId": "ext-c1-r095-q03",
+      "prompt": "What understanding of consistency does the ending defend?",
+      "options": [
+        {
+          "optionId": "ext-c1-r095-q03-o1",
+          "text": "A rule remains fair only if it produces the same outcome for every participant."
+        },
+        {
+          "optionId": "ext-c1-r095-q03-o2",
+          "text": "Exceptions become legitimate whenever they prevent an awkward discussion."
+        },
+        {
+          "optionId": "ext-c1-r095-q03-o3",
+          "text": "Relevant differences should be explained openly rather than hidden beneath identical wording."
+        },
+        {
+          "optionId": "ext-c1-r095-q03-o4",
+          "text": "A practical exception should be retained only until people stop noticing it."
+        }
+      ],
+      "correctOptionId": "ext-c1-r095-q03-o3",
+      "rationaleVi": "Kết bài xem giải thích khác biệt liên quan là một phần của nhất quán, không đồng nhất nhất quán với câu chữ giống nhau."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 210
+}

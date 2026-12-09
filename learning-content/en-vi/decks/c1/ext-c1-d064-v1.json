@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-c1-d064",
+  "version": 1,
+  "level": "C1",
+  "title": "Knowing How a Performance Works",
+  "topicIds": [
+    "culture"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-c1-d064-01",
+      "surfaceForm": "misdirection",
+      "meaning": "việc hướng sự chú ý sai chỗ có chủ ý",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The question served as misdirection while the object changed hands.",
+      "exampleTranslation": "Câu hỏi cố ý hướng sự chú ý đi chỗ khác khi vật được chuyển tay."
+    },
+    {
+      "entryId": "ext-c1-d064-02",
+      "surfaceForm": "dexterity",
+      "meaning": "sự khéo léo của bàn tay",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The simple method still demanded dexterity developed through practice.",
+      "exampleTranslation": "Phương pháp đơn giản vẫn đòi hỏi sự khéo tay được rèn qua tập luyện."
+    },
+    {
+      "entryId": "ext-c1-d064-03",
+      "surfaceForm": "concealed",
+      "meaning": "được che giấu",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "A concealed movement occurred during the audience's laughter.",
+      "exampleTranslation": "Một động tác được che giấu diễn ra khi khán giả cười."
+    },
+    {
+      "entryId": "ext-c1-d064-04",
+      "surfaceForm": "mechanism",
+      "meaning": "cơ chế vận hành",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Understanding the mechanism did not explain the performer's relaxed manner.",
+      "exampleTranslation": "Hiểu cơ chế không giải thích được phong thái thoải mái của người diễn."
+    },
+    {
+      "entryId": "ext-c1-d064-05",
+      "surfaceForm": "execution",
+      "meaning": "cách thực hiện",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The idea was familiar, but its execution made the scene convincing.",
+      "exampleTranslation": "Ý tưởng quen thuộc, nhưng cách thực hiện khiến cảnh diễn thuyết phục."
+    },
+    {
+      "entryId": "ext-c1-d064-06",
+      "surfaceForm": "reproducible",
+      "meaning": "có thể tái hiện",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The effect was reproducible only after we understood the timing.",
+      "exampleTranslation": "Hiệu ứng chỉ có thể tái hiện sau khi chúng tôi hiểu nhịp thực hiện."
+    },
+    {
+      "entryId": "ext-c1-d064-07",
+      "surfaceForm": "disclosure",
+      "meaning": "việc tiết lộ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The disclosure changed how I watched the second performance.",
+      "exampleTranslation": "Việc tiết lộ thay đổi cách tôi xem màn diễn thứ hai."
+    },
+    {
+      "entryId": "ext-c1-d064-08",
+      "surfaceForm": "consensual",
+      "meaning": "có sự đồng ý của các bên",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The playful deception was consensual within the agreed performance.",
+      "exampleTranslation": "Sự đánh lừa mang tính trò vui có sự đồng ý trong khuôn khổ màn diễn đã thống nhất."
+    },
+    {
+      "entryId": "ext-c1-d064-09",
+      "surfaceForm": "compelling",
+      "meaning": "cuốn hút, có sức thuyết phục",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The scene remained compelling even after its method was explained.",
+      "exampleTranslation": "Cảnh diễn vẫn cuốn hút ngay sau khi cách làm được giải thích."
+    },
+    {
+      "entryId": "ext-c1-d064-10",
+      "surfaceForm": "contrivance",
+      "meaning": "sự dàn dựng khéo nhằm tạo hiệu quả",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "What looked spontaneous depended on a careful contrivance.",
+      "exampleTranslation": "Điều trông tự phát lại phụ thuộc sự dàn dựng cẩn thận."
+    },
+    {
+      "entryId": "ext-c1-d064-11",
+      "surfaceForm": "spectator",
+      "meaning": "khán giả",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Each spectator could choose whether to stay for the explanation.",
+      "exampleTranslation": "Mỗi khán giả có thể chọn có ở lại nghe giải thích hay không."
+    },
+    {
+      "entryId": "ext-c1-d064-12",
+      "surfaceForm": "appreciation",
+      "meaning": "sự hiểu và trân trọng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Surprise gave way to appreciation of the choices behind the effect.",
+      "exampleTranslation": "Sự bất ngờ nhường chỗ cho sự trân trọng những lựa chọn tạo ra hiệu ứng."
+    },
+    {
+      "entryId": "ext-c1-d064-13",
+      "surfaceForm": "demystify",
+      "meaning": "giải thích để bớt bí ẩn",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "The workshop aimed to demystify the technique without dismissing its artistry.",
+      "exampleTranslation": "Buổi học nhằm giải thích kỹ thuật cho bớt bí ẩn mà không xem nhẹ tính nghệ thuật."
+    },
+    {
+      "entryId": "ext-c1-d064-14",
+      "surfaceForm": "artifice",
+      "meaning": "kỹ thuật dàn dựng tạo cảm giác khác thực",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The visible artifice invited the audience to notice how the illusion was made.",
+      "exampleTranslation": "Kỹ thuật dàn dựng được để lộ mời khán giả chú ý cách ảo giác được tạo ra."
+    },
+    {
+      "entryId": "ext-c1-d064-15",
+      "surfaceForm": "intricate",
+      "meaning": "phức tạp với nhiều chi tiết liên quan",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The intricate sequence became easier to follow when demonstrated slowly.",
+      "exampleTranslation": "Chuỗi thao tác nhiều chi tiết trở nên dễ theo dõi hơn khi được làm mẫu chậm."
+    },
+    {
+      "entryId": "ext-c1-d064-16",
+      "surfaceForm": "restraint",
+      "meaning": "sự kiềm chế",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Knowing the secret required restraint when others were enjoying the surprise.",
+      "exampleTranslation": "Biết bí mật đòi hỏi sự kiềm chế khi người khác đang thích thú vì bất ngờ."
+    },
+    {
+      "entryId": "ext-c1-d064-17",
+      "surfaceForm": "revelation",
+      "meaning": "điều được tiết lộ gây bất ngờ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The revelation shifted our attention from the object to the performer's questions.",
+      "exampleTranslation": "Điều tiết lộ chuyển sự chú ý từ vật sang những câu hỏi của người diễn."
+    },
+    {
+      "entryId": "ext-c1-d064-18",
+      "surfaceForm": "spontaneity",
+      "meaning": "vẻ tự phát, tự nhiên",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Hours of rehearsal supported the apparent spontaneity of the exchange.",
+      "exampleTranslation": "Nhiều giờ tập luyện tạo nên vẻ tự nhiên của đoạn trao đổi."
+    },
+    {
+      "entryId": "ext-c1-d064-19",
+      "surfaceForm": "implicit contract",
+      "meaning": "thỏa thuận ngầm",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "An implicit contract allowed the audience to enjoy being temporarily misled.",
+      "exampleTranslation": "Thỏa thuận ngầm cho phép khán giả thích thú với việc tạm thời bị dẫn sai."
+    },
+    {
+      "entryId": "ext-c1-d064-20",
+      "surfaceForm": "suspension of disbelief",
+      "meaning": "việc tạm gác hoài nghi để đón nhận hư cấu",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "The sudden announcement broke the audience's suspension of disbelief.",
+      "exampleTranslation": "Thông báo đột ngột phá vỡ trạng thái tạm gác hoài nghi của khán giả."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

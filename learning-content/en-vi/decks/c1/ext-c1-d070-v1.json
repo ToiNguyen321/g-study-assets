@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-c1-d070",
+  "version": 1,
+  "level": "C1",
+  "title": "Editing a Voice without Flattening It",
+  "topicIds": [
+    "communication"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-c1-d070-01",
+      "surfaceForm": "cadence",
+      "meaning": "nhịp điệu giọng nói",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The cut altered the cadence of the final sentence.",
+      "exampleTranslation": "Phần cắt thay đổi nhịp điệu câu cuối."
+    },
+    {
+      "entryId": "ext-c1-d070-02",
+      "surfaceForm": "hesitation",
+      "meaning": "sự ngập ngừng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The hesitation gave the following words a weight they lacked in the transcript.",
+      "exampleTranslation": "Sự ngập ngừng tạo sức nặng cho lời sau mà bản chép không có."
+    },
+    {
+      "entryId": "ext-c1-d070-03",
+      "surfaceForm": "inflection",
+      "meaning": "sự thay đổi cao độ hoặc giọng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A small inflection made the thanks sound personal rather than routine.",
+      "exampleTranslation": "Một thay đổi nhỏ trong giọng nói khiến lời cảm ơn mang dấu ấn cá nhân thay vì nghe như lời nói theo thông lệ."
+    },
+    {
+      "entryId": "ext-c1-d070-04",
+      "surfaceForm": "fidelity",
+      "meaning": "mức trung thành với bản gốc hoặc ý định",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Fidelity to a voice involves more than retaining every recorded sound.",
+      "exampleTranslation": "Trung thành với giọng nói bao gồm nhiều hơn việc giữ mọi âm được thu."
+    },
+    {
+      "entryId": "ext-c1-d070-05",
+      "surfaceForm": "raw footage",
+      "meaning": "tư liệu quay chưa biên tập",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "The raw footage included long sections that neither speaker wanted to publish.",
+      "exampleTranslation": "Tư liệu quay chưa biên tập gồm những đoạn dài cả hai người nói đều không muốn công bố."
+    },
+    {
+      "entryId": "ext-c1-d070-06",
+      "surfaceForm": "compression",
+      "meaning": "sự rút ngắn bằng cách nén nội dung",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The compression improved pace but erased a meaningful transition.",
+      "exampleTranslation": "Việc rút ngắn cải thiện nhịp nhưng xóa đoạn chuyển có ý nghĩa."
+    },
+    {
+      "entryId": "ext-c1-d070-07",
+      "surfaceForm": "seamless",
+      "meaning": "liền mạch khó nhận ra chỗ nối",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "A seamless edit can still change the meaning of an exchange.",
+      "exampleTranslation": "Đoạn dựng liền mạch vẫn có thể thay đổi nghĩa của cuộc trao đổi."
+    },
+    {
+      "entryId": "ext-c1-d070-08",
+      "surfaceForm": "judicious",
+      "meaning": "cẩn trọng và có cân nhắc",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Judicious cuts removed repetition without making the speaker sound unnaturally certain.",
+      "exampleTranslation": "Những phần cắt có cân nhắc bỏ sự lặp mà không khiến người nói chắc chắn thiếu tự nhiên."
+    },
+    {
+      "entryId": "ext-c1-d070-09",
+      "surfaceForm": "flatten",
+      "meaning": "làm mất sắc thái hoặc chiều sâu",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Removing every pause could flatten the emotional movement of the message.",
+      "exampleTranslation": "Bỏ mọi khoảng dừng có thể làm mất sắc thái diễn biến cảm xúc của lời nhắn."
+    },
+    {
+      "entryId": "ext-c1-d070-10",
+      "surfaceForm": "resonance",
+      "meaning": "sức gợi cảm xúc hoặc liên tưởng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The final silence had a resonance the editor could not measure by duration alone.",
+      "exampleTranslation": "Khoảng lặng cuối có sức gợi không thể đo chỉ bằng thời lượng."
+    },
+    {
+      "entryId": "ext-c1-d070-11",
+      "surfaceForm": "interiority",
+      "meaning": "đời sống nội tâm",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The close recording suggested interiority without explaining exactly what the speaker felt.",
+      "exampleTranslation": "Bản thu ở cự ly gần gợi ra đời sống nội tâm mà không giải thích chính xác người nói đang cảm thấy gì."
+    },
+    {
+      "entryId": "ext-c1-d070-12",
+      "surfaceForm": "restoration",
+      "meaning": "việc khôi phục phần đã bị bỏ hoặc thay",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The restoration of a brief pause changed the sentence's tone.",
+      "exampleTranslation": "Khôi phục khoảng ngừng ngắn thay đổi sắc thái câu."
+    },
+    {
+      "entryId": "ext-c1-d070-13",
+      "surfaceForm": "abridgment",
+      "meaning": "bản rút gọn",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The abridgment preserved the argument but lost the speaker's uncertainty.",
+      "exampleTranslation": "Bản rút gọn giữ lập luận nhưng làm mất sự chưa chắc chắn của người nói."
+    },
+    {
+      "entryId": "ext-c1-d070-14",
+      "surfaceForm": "continuity",
+      "meaning": "sự liền mạch",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "We checked continuity before deciding whether the inserted phrase sounded natural.",
+      "exampleTranslation": "Chúng tôi kiểm tra sự liền mạch trước khi quyết định cụm chèn nghe tự nhiên không."
+    },
+    {
+      "entryId": "ext-c1-d070-15",
+      "surfaceForm": "editorial judgment",
+      "meaning": "quyết định có cân nhắc của người biên tập",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "Editorial judgment was needed even when no words were removed.",
+      "exampleTranslation": "Vẫn cần quyết định biên tập có cân nhắc ngay khi không từ nào bị bỏ."
+    },
+    {
+      "entryId": "ext-c1-d070-16",
+      "surfaceForm": "representational",
+      "meaning": "liên quan đến cách thể hiện một người hoặc sự việc",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The edit raised a representational question about whose version of the speaker we wanted.",
+      "exampleTranslation": "Đoạn dựng đặt câu hỏi về việc chúng tôi muốn thể hiện phiên bản của người nói theo ai."
+    },
+    {
+      "entryId": "ext-c1-d070-17",
+      "surfaceForm": "deliberate",
+      "meaning": "có chủ ý và cân nhắc",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The deliberate pause was part of the delivery, not a technical fault.",
+      "exampleTranslation": "Khoảng dừng có chủ ý là phần của cách nói, không phải lỗi kỹ thuật."
+    },
+    {
+      "entryId": "ext-c1-d070-18",
+      "surfaceForm": "unvarnished",
+      "meaning": "không được tô điểm hoặc che bớt",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "An unvarnished recording is not automatically the clearest account of an event.",
+      "exampleTranslation": "Bản thu không tô điểm không tự động là lời kể rõ nhất về sự kiện."
+    },
+    {
+      "entryId": "ext-c1-d070-19",
+      "surfaceForm": "contextualize",
+      "meaning": "đặt vào bối cảnh để hiểu đúng",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "A short introduction could contextualize the difficult passage without explaining it away.",
+      "exampleTranslation": "Phần giới thiệu ngắn có thể đặt đoạn khó vào bối cảnh mà không biện hộ để bỏ qua nó."
+    },
+    {
+      "entryId": "ext-c1-d070-20",
+      "surfaceForm": "retain the distinction",
+      "meaning": "giữ rõ sự phân biệt",
+      "type": "phrase",
+      "partOfSpeech": "verb phrase",
+      "example": "We wanted to retain the distinction between presenting someone well and making them sound infallible.",
+      "exampleTranslation": "Chúng tôi muốn giữ rõ khác biệt giữa thể hiện ai đó tốt và khiến họ nghe như không thể sai."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

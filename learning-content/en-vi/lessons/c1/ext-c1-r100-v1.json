@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r100",
+  "version": 1,
+  "level": "C1",
+  "title": "The Title Chosen after the Story",
+  "descriptionVi": "Bài bình luận về hai nhan đề có căn cứ cho cùng một truyện hư cấu.",
+  "topicIds": [
+    "literary-interpretation"
+  ],
+  "tier": "full",
+  "sourceText": "Our class read a short story without its title, following a woman who returned to a familiar town and decided not to enter the house where she had grown up. She spent the afternoon speaking with people she barely remembered, bought a small gift for her present neighbor, and boarded the evening bus without explaining her decision. Asked to propose a title, I chose Homecoming, because the visit seemed to test what returning could mean when an old place no longer supplied an obvious role. Another student suggested Departure, pointing to the gift that connected the protagonist to a life beyond the town and the final image of the bus. Neither title altered the events, but each organized them around a different movement and made different details seem central to an account of the whole. We could disagree by citing the text rather than guessing which student possessed a more accurate personal understanding of home. When the original title was finally revealed, it named the shop where she bought the gift, drawing attention to a modest transaction both proposals had treated as supporting material. This did not make our readings wrong, but it invited another question about how an ordinary purchase linked the two places the story kept in view. A title can guide interpretation without functioning as a verdict, and its usefulness lies partly in the connections it encourages readers to examine rather than merely accept.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r100-s01",
+      "startOffset": 0,
+      "endOffset": 156,
+      "text": "Our class read a short story without its title, following a woman who returned to a familiar town and decided not to enter the house where she had grown up.",
+      "translationVi": "Lớp chúng tôi đọc một truyện ngắn không có nhan đề, theo chân một phụ nữ trở về thị trấn quen rồi quyết định không bước vào ngôi nhà mình từng lớn lên."
+    },
+    {
+      "segmentId": "ext-c1-r100-s02",
+      "startOffset": 157,
+      "endOffset": 331,
+      "text": "She spent the afternoon speaking with people she barely remembered, bought a small gift for her present neighbor, and boarded the evening bus without explaining her decision.",
+      "translationVi": "Cô dành buổi chiều nói với những người mình chỉ nhớ lờ mờ, mua món quà nhỏ cho người hàng xóm hiện tại rồi lên xe buýt tối mà không giải thích quyết định."
+    },
+    {
+      "segmentId": "ext-c1-r100-s03",
+      "startOffset": 332,
+      "endOffset": 490,
+      "text": "Asked to propose a title, I chose Homecoming, because the visit seemed to test what returning could mean when an old place no longer supplied an obvious role.",
+      "translationVi": "Khi được đề nghị đặt tên, tôi chọn Trở về nhà, vì chuyến thăm dường như thử xem trở về có nghĩa gì khi nơi cũ không còn dành sẵn một vai trò rõ ràng."
+    },
+    {
+      "segmentId": "ext-c1-r100-s04",
+      "startOffset": 491,
+      "endOffset": 637,
+      "text": "Another student suggested Departure, pointing to the gift that connected the protagonist to a life beyond the town and the final image of the bus.",
+      "translationVi": "Một học viên khác đề xuất Ra đi, chỉ món quà nối nhân vật với đời sống ngoài thị trấn và hình ảnh xe buýt ở cuối."
+    },
+    {
+      "segmentId": "ext-c1-r100-s05",
+      "startOffset": 638,
+      "endOffset": 791,
+      "text": "Neither title altered the events, but each organized them around a different movement and made different details seem central to an account of the whole.",
+      "translationVi": "Không nhan đề nào đổi sự kiện, nhưng mỗi tên tổ chức chúng quanh một chuyển động khác và khiến những chi tiết khác trở nên trung tâm khi kể về toàn truyện."
+    },
+    {
+      "segmentId": "ext-c1-r100-s06",
+      "startOffset": 792,
+      "endOffset": 921,
+      "text": "We could disagree by citing the text rather than guessing which student possessed a more accurate personal understanding of home.",
+      "translationVi": "Chúng tôi có thể bất đồng bằng cách dẫn văn bản, thay vì đoán ai có hiểu biết cá nhân về mái nhà chính xác hơn."
+    },
+    {
+      "segmentId": "ext-c1-r100-s07",
+      "startOffset": 922,
+      "endOffset": 1105,
+      "text": "When the original title was finally revealed, it named the shop where she bought the gift, drawing attention to a modest transaction both proposals had treated as supporting material.",
+      "translationVi": "Khi tên gốc cuối cùng được tiết lộ, nó gọi tên cửa hàng nơi cô mua quà, hướng chú ý đến một giao dịch nhỏ mà cả hai đề xuất chỉ xem là chi tiết hỗ trợ."
+    },
+    {
+      "segmentId": "ext-c1-r100-s08",
+      "startOffset": 1106,
+      "endOffset": 1252,
+      "text": "This did not make our readings wrong, but it invited another question about how an ordinary purchase linked the two places the story kept in view.",
+      "translationVi": "Điều ấy không khiến cách đọc của chúng tôi sai, nhưng mời đặt thêm câu hỏi về cách một món mua thường ngày nối hai nơi mà truyện cùng giữ trong tầm nhìn."
+    },
+    {
+      "segmentId": "ext-c1-r100-s09",
+      "startOffset": 1253,
+      "endOffset": 1429,
+      "text": "A title can guide interpretation without functioning as a verdict, and its usefulness lies partly in the connections it encourages readers to examine rather than merely accept.",
+      "translationVi": "Nhan đề có thể hướng dẫn diễn giải mà không đóng vai phán quyết; sự hữu ích của nó một phần nằm ở những liên hệ khuyến khích người đọc xem xét thay vì chỉ chấp nhận."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "protagonist",
+      "meaning": "nhân vật chính",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Another student suggested Departure, pointing to the gift that connected the protagonist to a life beyond the town and the final image of the bus.",
+      "exampleTranslation": "Một học viên khác đề xuất Ra đi, chỉ món quà nối nhân vật với đời sống ngoài thị trấn và hình ảnh xe buýt ở cuối.",
+      "sourceSegmentId": "ext-c1-r100-s04"
+    },
+    {
+      "surfaceForm": "homecoming",
+      "meaning": "sự trở về nhà hoặc nơi quen thuộc",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Asked to propose a title, I chose Homecoming, because the visit seemed to test what returning could mean when an old place no longer supplied an obvious role.",
+      "exampleTranslation": "Khi được đề nghị đặt tên, tôi chọn Trở về nhà, vì chuyến thăm dường như thử xem trở về có nghĩa gì khi nơi cũ không còn dành sẵn một vai trò rõ ràng.",
+      "sourceSegmentId": "ext-c1-r100-s03"
+    },
+    {
+      "surfaceForm": "departure",
+      "meaning": "sự ra đi",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Another student suggested Departure, pointing to the gift that connected the protagonist to a life beyond the town and the final image of the bus.",
+      "exampleTranslation": "Một học viên khác đề xuất Ra đi, chỉ món quà nối nhân vật với đời sống ngoài thị trấn và hình ảnh xe buýt ở cuối.",
+      "sourceSegmentId": "ext-c1-r100-s04"
+    },
+    {
+      "surfaceForm": "transaction",
+      "meaning": "giao dịch",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "When the original title was finally revealed, it named the shop where she bought the gift, drawing attention to a modest transaction both proposals had treated as supporting material.",
+      "exampleTranslation": "Khi tên gốc cuối cùng được tiết lộ, nó gọi tên cửa hàng nơi cô mua quà, hướng chú ý đến một giao dịch nhỏ mà cả hai đề xuất chỉ xem là chi tiết hỗ trợ.",
+      "sourceSegmentId": "ext-c1-r100-s07"
+    },
+    {
+      "surfaceForm": "supporting",
+      "meaning": "có vai trò hỗ trợ",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "When the original title was finally revealed, it named the shop where she bought the gift, drawing attention to a modest transaction both proposals had treated as supporting material.",
+      "exampleTranslation": "Khi tên gốc cuối cùng được tiết lộ, nó gọi tên cửa hàng nơi cô mua quà, hướng chú ý đến một giao dịch nhỏ mà cả hai đề xuất chỉ xem là chi tiết hỗ trợ.",
+      "sourceSegmentId": "ext-c1-r100-s07"
+    },
+    {
+      "surfaceForm": "verdict",
+      "meaning": "phán quyết",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A title can guide interpretation without functioning as a verdict, and its usefulness lies partly in the connections it encourages readers to examine rather than merely accept.",
+      "exampleTranslation": "Nhan đề có thể hướng dẫn diễn giải mà không đóng vai phán quyết; sự hữu ích của nó một phần nằm ở những liên hệ khuyến khích người đọc xem xét thay vì chỉ chấp nhận.",
+      "sourceSegmentId": "ext-c1-r100-s09"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r100-q01",
+      "prompt": "How do Homecoming and Departure differ as proposed titles?",
+      "options": [
+        {
+          "optionId": "ext-c1-r100-q01-o1",
+          "text": "They imply different factual endings for the protagonist's evening journey."
+        },
+        {
+          "optionId": "ext-c1-r100-q01-o2",
+          "text": "They foreground different relationships among events that both readings can cite."
+        },
+        {
+          "optionId": "ext-c1-r100-q01-o3",
+          "text": "They show that one student remembers the visit more accurately than the other."
+        },
+        {
+          "optionId": "ext-c1-r100-q01-o4",
+          "text": "They replace the story's ambiguity with mutually exclusive claims about the house."
+        }
+      ],
+      "correctOptionId": "ext-c1-r100-q01-o2",
+      "rationaleVi": "Hai tên nhấn những quan hệ và chi tiết khác nhau nhưng đều có thể dựa vào văn bản, không buộc đổi sự kiện."
+    },
+    {
+      "itemId": "ext-c1-r100-q02",
+      "prompt": "What is the effect of revealing the original title?",
+      "options": [
+        {
+          "optionId": "ext-c1-r100-q02-o1",
+          "text": "It establishes that the protagonist returned mainly to purchase an expensive gift."
+        },
+        {
+          "optionId": "ext-c1-r100-q02-o2",
+          "text": "It proves that neither student understood the final image of the bus."
+        },
+        {
+          "optionId": "ext-c1-r100-q02-o3",
+          "text": "It makes a seemingly secondary transaction available as another organizing connection."
+        },
+        {
+          "optionId": "ext-c1-r100-q02-o4",
+          "text": "It settles whether the protagonist regards the old house as her current home."
+        }
+      ],
+      "correctOptionId": "ext-c1-r100-q02-o3",
+      "rationaleVi": "Tên cửa hàng làm nổi một giao dịch nhỏ như khả năng nối cấu trúc truyện, không phủ quyết mọi cách hiểu trước."
+    },
+    {
+      "itemId": "ext-c1-r100-q03",
+      "prompt": "What role is a title assigned in the conclusion?",
+      "options": [
+        {
+          "optionId": "ext-c1-r100-q03-o1",
+          "text": "A summary that should contain every event necessary to understand a story."
+        },
+        {
+          "optionId": "ext-c1-r100-q03-o2",
+          "text": "Evidence that an author's interpretation must remain separate from the published work."
+        },
+        {
+          "optionId": "ext-c1-r100-q03-o3",
+          "text": "A device whose only meaningful function is to conceal the ending from readers."
+        },
+        {
+          "optionId": "ext-c1-r100-q03-o4",
+          "text": "A guide toward examinable connections rather than an instruction to accept one final interpretation."
+        }
+      ],
+      "correctOptionId": "ext-c1-r100-q03-o4",
+      "rationaleVi": "Kết bài coi nhan đề là gợi hướng suy xét có căn cứ, không phải mệnh lệnh về cách hiểu duy nhất."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 237
+}

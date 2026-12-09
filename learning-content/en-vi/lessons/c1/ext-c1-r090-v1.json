@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r090",
+  "version": 1,
+  "level": "C1",
+  "title": "The Practical Use of an Impossible Plan",
+  "descriptionVi": "Bình luận về một đề xuất giả tưởng như công cụ chất vấn ưu tiên đô thị.",
+  "topicIds": [
+    "design-and-reasoning"
+  ],
+  "tier": "full",
+  "sourceText": "At a discussion about public space, a student presented a drawing of a city in which every private garden had become a continuous shared park. Several participants immediately listed reasons the proposal could not be implemented, including incompatible uses and residents' wish to keep parts of their lives unobserved. The student agreed that the drawing was not a construction plan and did not try to explain away those objections with an imaginary technical solution. Her purpose was to ask why some boundaries were treated as inevitable before anyone discussed what different arrangements might make possible. The impossible version made that question visible by removing boundaries completely, not by proving that complete removal would be desirable. Once this distinction emerged, the discussion turned to smaller possibilities, such as shared passages between willing neighbors and areas that could open only at agreed times. None followed automatically from the drawing, and each would need arguments and agreement of its own before becoming a practical proposal. The drawing had nevertheless changed the questions being asked, even though its most striking feature remained something nobody intended to build. A thought experiment can be productive without being a disguised blueprint, provided its imaginative freedom is not confused with authority over the people a real plan would affect.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r090-s01",
+      "startOffset": 0,
+      "endOffset": 142,
+      "text": "At a discussion about public space, a student presented a drawing of a city in which every private garden had become a continuous shared park.",
+      "translationVi": "Trong buổi thảo luận về không gian công cộng, một sinh viên trình bày bản vẽ thành phố nơi mọi vườn tư đều biến thành một công viên chung liên tục."
+    },
+    {
+      "segmentId": "ext-c1-r090-s02",
+      "startOffset": 143,
+      "endOffset": 318,
+      "text": "Several participants immediately listed reasons the proposal could not be implemented, including incompatible uses and residents' wish to keep parts of their lives unobserved.",
+      "translationVi": "Vài người lập tức liệt kê lý do đề xuất không thể thực hiện, gồm các cách sử dụng xung đột và mong muốn của cư dân được giữ một phần đời sống không bị quan sát."
+    },
+    {
+      "segmentId": "ext-c1-r090-s03",
+      "startOffset": 319,
+      "endOffset": 469,
+      "text": "The student agreed that the drawing was not a construction plan and did not try to explain away those objections with an imaginary technical solution.",
+      "translationVi": "Sinh viên đồng ý rằng bản vẽ không phải kế hoạch xây dựng và không tìm cách gạt các phản đối bằng một giải pháp kỹ thuật tưởng tượng."
+    },
+    {
+      "segmentId": "ext-c1-r090-s04",
+      "startOffset": 470,
+      "endOffset": 612,
+      "text": "Her purpose was to ask why some boundaries were treated as inevitable before anyone discussed what different arrangements might make possible.",
+      "translationVi": "Mục đích của cô là hỏi vì sao một số ranh giới được coi là tất yếu trước khi mọi người bàn các cách bố trí khác có thể mở ra điều gì."
+    },
+    {
+      "segmentId": "ext-c1-r090-s05",
+      "startOffset": 613,
+      "endOffset": 754,
+      "text": "The impossible version made that question visible by removing boundaries completely, not by proving that complete removal would be desirable.",
+      "translationVi": "Phiên bản bất khả thi làm câu hỏi hiện rõ bằng cách bỏ hoàn toàn ranh giới, chứ không chứng minh rằng bỏ hết sẽ là điều đáng muốn."
+    },
+    {
+      "segmentId": "ext-c1-r090-s06",
+      "startOffset": 755,
+      "endOffset": 931,
+      "text": "Once this distinction emerged, the discussion turned to smaller possibilities, such as shared passages between willing neighbors and areas that could open only at agreed times.",
+      "translationVi": "Khi sự phân biệt ấy rõ lên, cuộc thảo luận chuyển sang những khả năng nhỏ hơn, như lối đi chung giữa hàng xóm tự nguyện và khu vực chỉ mở vào giờ thống nhất."
+    },
+    {
+      "segmentId": "ext-c1-r090-s07",
+      "startOffset": 932,
+      "endOffset": 1070,
+      "text": "None followed automatically from the drawing, and each would need arguments and agreement of its own before becoming a practical proposal.",
+      "translationVi": "Không ý nào tự động suy ra từ bản vẽ, và mỗi ý đều cần lập luận cùng sự đồng thuận riêng trước khi thành đề xuất thực tế."
+    },
+    {
+      "segmentId": "ext-c1-r090-s08",
+      "startOffset": 1071,
+      "endOffset": 1217,
+      "text": "The drawing had nevertheless changed the questions being asked, even though its most striking feature remained something nobody intended to build.",
+      "translationVi": "Dẫu vậy, bản vẽ đã thay đổi những câu hỏi được đặt ra, dù đặc điểm nổi bật nhất vẫn là thứ chẳng ai định xây."
+    },
+    {
+      "segmentId": "ext-c1-r090-s09",
+      "startOffset": 1218,
+      "endOffset": 1399,
+      "text": "A thought experiment can be productive without being a disguised blueprint, provided its imaginative freedom is not confused with authority over the people a real plan would affect.",
+      "translationVi": "Một thí nghiệm tư duy có thể hữu ích mà không phải bản thiết kế trá hình, miễn là sự tự do tưởng tượng không bị nhầm với quyền quyết định đối với những người chịu tác động của kế hoạch thật."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "implemented",
+      "meaning": "được thực hiện",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Several participants immediately listed reasons the proposal could not be implemented, including incompatible uses and residents' wish to keep parts of their lives unobserved.",
+      "exampleTranslation": "Vài người lập tức liệt kê lý do đề xuất không thể thực hiện, gồm các cách sử dụng xung đột và mong muốn của cư dân được giữ một phần đời sống không bị quan sát.",
+      "sourceSegmentId": "ext-c1-r090-s02"
+    },
+    {
+      "surfaceForm": "incompatible",
+      "meaning": "không tương thích",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Several participants immediately listed reasons the proposal could not be implemented, including incompatible uses and residents' wish to keep parts of their lives unobserved.",
+      "exampleTranslation": "Vài người lập tức liệt kê lý do đề xuất không thể thực hiện, gồm các cách sử dụng xung đột và mong muốn của cư dân được giữ một phần đời sống không bị quan sát.",
+      "sourceSegmentId": "ext-c1-r090-s02"
+    },
+    {
+      "surfaceForm": "inevitable",
+      "meaning": "tất yếu không thể tránh",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Her purpose was to ask why some boundaries were treated as inevitable before anyone discussed what different arrangements might make possible.",
+      "exampleTranslation": "Mục đích của cô là hỏi vì sao một số ranh giới được coi là tất yếu trước khi mọi người bàn các cách bố trí khác có thể mở ra điều gì.",
+      "sourceSegmentId": "ext-c1-r090-s04"
+    },
+    {
+      "surfaceForm": "desirable",
+      "meaning": "đáng mong muốn",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The impossible version made that question visible by removing boundaries completely, not by proving that complete removal would be desirable.",
+      "exampleTranslation": "Phiên bản bất khả thi làm câu hỏi hiện rõ bằng cách bỏ hoàn toàn ranh giới, chứ không chứng minh rằng bỏ hết sẽ là điều đáng muốn.",
+      "sourceSegmentId": "ext-c1-r090-s05"
+    },
+    {
+      "surfaceForm": "blueprint",
+      "meaning": "bản thiết kế chi tiết",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A thought experiment can be productive without being a disguised blueprint, provided its imaginative freedom is not confused with authority over the people a real plan would affect.",
+      "exampleTranslation": "Một thí nghiệm tư duy có thể hữu ích mà không phải bản thiết kế trá hình, miễn là sự tự do tưởng tượng không bị nhầm với quyền quyết định đối với những người chịu tác động của kế hoạch thật.",
+      "sourceSegmentId": "ext-c1-r090-s09"
+    },
+    {
+      "surfaceForm": "thought experiment",
+      "meaning": "thí nghiệm tư duy",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "A thought experiment can be productive without being a disguised blueprint, provided its imaginative freedom is not confused with authority over the people a real plan would affect.",
+      "exampleTranslation": "Một thí nghiệm tư duy có thể hữu ích mà không phải bản thiết kế trá hình, miễn là sự tự do tưởng tượng không bị nhầm với quyền quyết định đối với những người chịu tác động của kế hoạch thật.",
+      "sourceSegmentId": "ext-c1-r090-s09"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r090-q01",
+      "prompt": "Why do practical objections not exhaust the drawing's possible value?",
+      "options": [
+        {
+          "optionId": "ext-c1-r090-q01-o1",
+          "text": "The student has already obtained residents' agreement to a smaller version of the same plan."
+        },
+        {
+          "optionId": "ext-c1-r090-q01-o2",
+          "text": "The objections concern technical details that the imaginary city has solved elsewhere."
+        },
+        {
+          "optionId": "ext-c1-r090-q01-o3",
+          "text": "The participants cannot evaluate shared spaces without first accepting a boundary-free city."
+        },
+        {
+          "optionId": "ext-c1-r090-q01-o4",
+          "text": "The drawing is meant to expose assumptions about boundaries rather than prescribe their complete removal."
+        }
+      ],
+      "correctOptionId": "ext-c1-r090-q01-o4",
+      "rationaleVi": "Bản vẽ dùng việc bỏ hết ranh giới để chất vấn điều bị coi là đương nhiên, không yêu cầu xây đúng như vậy."
+    },
+    {
+      "itemId": "ext-c1-r090-q02",
+      "prompt": "What limits the move from imagination to implementation?",
+      "options": [
+        {
+          "optionId": "ext-c1-r090-q02-o1",
+          "text": "Specific arrangements still require their own reasons and the agreement of affected people."
+        },
+        {
+          "optionId": "ext-c1-r090-q02-o2",
+          "text": "Every smaller proposal must retain the drawing's most striking visual feature."
+        },
+        {
+          "optionId": "ext-c1-r090-q02-o3",
+          "text": "The student's original intention should determine which objections are relevant."
+        },
+        {
+          "optionId": "ext-c1-r090-q02-o4",
+          "text": "A proposal must first be impossible before residents can judge its consequences."
+        }
+      ],
+      "correctOptionId": "ext-c1-r090-q02-o1",
+      "rationaleVi": "Từ ý tưởng khơi mở đến kế hoạch thật vẫn cần lý do riêng và sự đồng ý của người chịu ảnh hưởng."
+    },
+    {
+      "itemId": "ext-c1-r090-q03",
+      "prompt": "What does the final distinction protect against?",
+      "options": [
+        {
+          "optionId": "ext-c1-r090-q03-o1",
+          "text": "Rejecting every practical arrangement that differs from the student's drawing."
+        },
+        {
+          "optionId": "ext-c1-r090-q03-o2",
+          "text": "Treating the freedom to imagine as permission to decide for others."
+        },
+        {
+          "optionId": "ext-c1-r090-q03-o3",
+          "text": "Evaluating a thought experiment according to the questions it helps people ask."
+        },
+        {
+          "optionId": "ext-c1-r090-q03-o4",
+          "text": "Acknowledging privacy while continuing to discuss possible shared passages."
+        }
+      ],
+      "correctOptionId": "ext-c1-r090-q03-o2",
+      "rationaleVi": "Kết bài giữ khoảng cách giữa tự do tưởng tượng và quyền áp đặt một cách tổ chức đời sống lên người khác."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 211
+}

@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r091",
+  "version": 1,
+  "level": "C1",
+  "title": "The Friend Who Would Not Take Sides",
+  "descriptionVi": "Tự sự về sự khác biệt giữa lắng nghe và phán xử trong tình bạn.",
+  "topicIds": [
+    "relationships"
+  ],
+  "tier": "full",
+  "sourceText": "After a difficult disagreement with my business partner, I visited a friend and described the argument with enough detail to make my own position seem unavoidable. She listened closely, asked what had been said, and offered me tea, but did not provide the verdict I had quietly come to collect. When I asked whether she thought my partner had been unreasonable, she said that she understood why I felt hurt without claiming to know his account. I initially heard this distinction as a refusal of loyalty, imagining that a true friend would not leave me alone with an uncertain judgment. Yet she had canceled another arrangement to sit with me and was helping me decide what I needed to ask before our next conversation. Her support was practical and attentive; what she withheld was permission to treat my first explanation as a settled account of another person's motives. Later, my partner acknowledged part of the problem and explained a concern I had not understood, leaving us with work to do rather than a clean victory for either side. My friend's caution had not predicted that outcome, but it had kept our friendship from becoming a place where anger could automatically acquire a second witness. I began to value a form of companionship that could stand beside me without pretending to stand wherever I had already decided the truth must be.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r091-s01",
+      "startOffset": 0,
+      "endOffset": 163,
+      "text": "After a difficult disagreement with my business partner, I visited a friend and described the argument with enough detail to make my own position seem unavoidable.",
+      "translationVi": "Sau một bất đồng khó chịu với người cùng kinh doanh, tôi đến thăm một người bạn và kể cuộc tranh luận đủ chi tiết để lập trường của mình có vẻ không thể khác."
+    },
+    {
+      "segmentId": "ext-c1-r091-s02",
+      "startOffset": 164,
+      "endOffset": 294,
+      "text": "She listened closely, asked what had been said, and offered me tea, but did not provide the verdict I had quietly come to collect.",
+      "translationVi": "Cô nghe kỹ, hỏi những lời đã được nói và mời trà, nhưng không đưa ra phán quyết mà tôi âm thầm đến để nhận."
+    },
+    {
+      "segmentId": "ext-c1-r091-s03",
+      "startOffset": 295,
+      "endOffset": 444,
+      "text": "When I asked whether she thought my partner had been unreasonable, she said that she understood why I felt hurt without claiming to know his account.",
+      "translationVi": "Khi tôi hỏi có phải đối tác đã vô lý không, cô nói mình hiểu vì sao tôi bị tổn thương nhưng không khẳng định đã biết câu chuyện từ phía anh ấy."
+    },
+    {
+      "segmentId": "ext-c1-r091-s04",
+      "startOffset": 445,
+      "endOffset": 586,
+      "text": "I initially heard this distinction as a refusal of loyalty, imagining that a true friend would not leave me alone with an uncertain judgment.",
+      "translationVi": "Ban đầu, tôi hiểu sự phân biệt ấy là cô không chịu đứng về phía mình, tưởng rằng một người bạn thật sự sẽ không để tôi đơn độc với một phán đoán chưa chắc chắn."
+    },
+    {
+      "segmentId": "ext-c1-r091-s05",
+      "startOffset": 587,
+      "endOffset": 719,
+      "text": "Yet she had canceled another arrangement to sit with me and was helping me decide what I needed to ask before our next conversation.",
+      "translationVi": "Nhưng cô đã hủy một cuộc hẹn khác để ngồi cùng tôi và đang giúp tôi xác định điều cần hỏi trước lần nói chuyện kế tiếp với đối tác."
+    },
+    {
+      "segmentId": "ext-c1-r091-s06",
+      "startOffset": 720,
+      "endOffset": 873,
+      "text": "Her support was practical and attentive; what she withheld was permission to treat my first explanation as a settled account of another person's motives.",
+      "translationVi": "Sự hỗ trợ của cô thiết thực và chu đáo; điều cô không trao là quyền coi lời giải thích đầu tiên của tôi như kết luận chắc chắn về động cơ người khác."
+    },
+    {
+      "segmentId": "ext-c1-r091-s07",
+      "startOffset": 874,
+      "endOffset": 1042,
+      "text": "Later, my partner acknowledged part of the problem and explained a concern I had not understood, leaving us with work to do rather than a clean victory for either side.",
+      "translationVi": "Sau đó, đối tác thừa nhận một phần vấn đề và giải thích một mối lo tôi chưa hiểu, khiến cả hai còn việc phải xử lý thay vì một bên thắng trọn vẹn."
+    },
+    {
+      "segmentId": "ext-c1-r091-s08",
+      "startOffset": 1043,
+      "endOffset": 1205,
+      "text": "My friend's caution had not predicted that outcome, but it had kept our friendship from becoming a place where anger could automatically acquire a second witness.",
+      "translationVi": "Sự thận trọng của bạn không dự đoán kết quả ấy, nhưng ngăn tình bạn trở thành nơi cơn giận tự động kiếm được một nhân chứng thứ hai."
+    },
+    {
+      "segmentId": "ext-c1-r091-s09",
+      "startOffset": 1206,
+      "endOffset": 1351,
+      "text": "I began to value a form of companionship that could stand beside me without pretending to stand wherever I had already decided the truth must be.",
+      "translationVi": "Tôi bắt đầu quý một kiểu bầu bạn có thể đứng cạnh mình mà không giả vờ đứng đúng nơi mình đã quyết sự thật nhất định phải nằm."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "verdict",
+      "meaning": "phán quyết",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "She listened closely, asked what had been said, and offered me tea, but did not provide the verdict I had quietly come to collect.",
+      "exampleTranslation": "Cô nghe kỹ, hỏi những lời đã được nói và mời trà, nhưng không đưa ra phán quyết mà tôi âm thầm đến để nhận.",
+      "sourceSegmentId": "ext-c1-r091-s02"
+    },
+    {
+      "surfaceForm": "unreasonable",
+      "meaning": "vô lý",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "When I asked whether she thought my partner had been unreasonable, she said that she understood why I felt hurt without claiming to know his account.",
+      "exampleTranslation": "Khi tôi hỏi có phải đối tác đã vô lý không, cô nói mình hiểu vì sao tôi bị tổn thương nhưng không khẳng định đã biết câu chuyện từ phía anh ấy.",
+      "sourceSegmentId": "ext-c1-r091-s03"
+    },
+    {
+      "surfaceForm": "withheld",
+      "meaning": "giữ lại không trao",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Her support was practical and attentive; what she withheld was permission to treat my first explanation as a settled account of another person's motives.",
+      "exampleTranslation": "Sự hỗ trợ của cô thiết thực và chu đáo; điều cô không trao là quyền coi lời giải thích đầu tiên của tôi như kết luận chắc chắn về động cơ người khác.",
+      "sourceSegmentId": "ext-c1-r091-s06"
+    },
+    {
+      "surfaceForm": "settled",
+      "meaning": "đã được xác định chắc chắn",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Her support was practical and attentive; what she withheld was permission to treat my first explanation as a settled account of another person's motives.",
+      "exampleTranslation": "Sự hỗ trợ của cô thiết thực và chu đáo; điều cô không trao là quyền coi lời giải thích đầu tiên của tôi như kết luận chắc chắn về động cơ người khác.",
+      "sourceSegmentId": "ext-c1-r091-s06"
+    },
+    {
+      "surfaceForm": "motives",
+      "meaning": "các động cơ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Her support was practical and attentive; what she withheld was permission to treat my first explanation as a settled account of another person's motives.",
+      "exampleTranslation": "Sự hỗ trợ của cô thiết thực và chu đáo; điều cô không trao là quyền coi lời giải thích đầu tiên của tôi như kết luận chắc chắn về động cơ người khác.",
+      "sourceSegmentId": "ext-c1-r091-s06"
+    },
+    {
+      "surfaceForm": "companionship",
+      "meaning": "sự bầu bạn",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "I began to value a form of companionship that could stand beside me without pretending to stand wherever I had already decided the truth must be.",
+      "exampleTranslation": "Tôi bắt đầu quý một kiểu bầu bạn có thể đứng cạnh mình mà không giả vờ đứng đúng nơi mình đã quyết sự thật nhất định phải nằm.",
+      "sourceSegmentId": "ext-c1-r091-s09"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r091-q01",
+      "prompt": "What does the narrator initially expect from the visit?",
+      "options": [
+        {
+          "optionId": "ext-c1-r091-q01-o1",
+          "text": "Confirmation that the narrator's interpretation should count as the correct judgment."
+        },
+        {
+          "optionId": "ext-c1-r091-q01-o2",
+          "text": "Advice on ending a business partnership without discussing the disagreement."
+        },
+        {
+          "optionId": "ext-c1-r091-q01-o3",
+          "text": "A message from the partner accepting responsibility before the meeting begins."
+        },
+        {
+          "optionId": "ext-c1-r091-q01-o4",
+          "text": "An account of similar conflicts the friend has personally resolved."
+        }
+      ],
+      "correctOptionId": "ext-c1-r091-q01-o1",
+      "rationaleVi": "Người kể đến để tìm sự xác nhận cho cách hiểu của mình, không chỉ để có người lắng nghe."
+    },
+    {
+      "itemId": "ext-c1-r091-q02",
+      "prompt": "Why mention the arrangement the friend canceled?",
+      "options": [
+        {
+          "optionId": "ext-c1-r091-q02-o1",
+          "text": "It explains why the friend is impatient to finish discussing the argument."
+        },
+        {
+          "optionId": "ext-c1-r091-q02-o2",
+          "text": "It provides evidence of support that is distinct from endorsing the narrator's verdict."
+        },
+        {
+          "optionId": "ext-c1-r091-q02-o3",
+          "text": "It suggests that the friend has more influence over the partner than the narrator realized."
+        },
+        {
+          "optionId": "ext-c1-r091-q02-o4",
+          "text": "It shows that the friend's neutrality has prevented her from making a practical commitment."
+        }
+      ],
+      "correctOptionId": "ext-c1-r091-q02-o2",
+      "rationaleVi": "Chi tiết này cho thấy cô thực sự dành thời gian và quan tâm dù không phán xử theo người kể."
+    },
+    {
+      "itemId": "ext-c1-r091-q03",
+      "prompt": "What does the image of a second witness criticize?",
+      "options": [
+        {
+          "optionId": "ext-c1-r091-q03-o1",
+          "text": "The expectation that friends should remember every detail of a private disagreement."
+        },
+        {
+          "optionId": "ext-c1-r091-q03-o2",
+          "text": "The use of practical questions when an argument has already been resolved."
+        },
+        {
+          "optionId": "ext-c1-r091-q03-o3",
+          "text": "The conversion of hearing one person's anger into apparent independent confirmation of its explanation."
+        },
+        {
+          "optionId": "ext-c1-r091-q03-o4",
+          "text": "The partner's decision to explain a concern after acknowledging part of the problem."
+        }
+      ],
+      "correctOptionId": "ext-c1-r091-q03-o3",
+      "rationaleVi": "Người nghe không nên trở thành nhân chứng xác nhận động cơ người vắng mặt chỉ vì đã nghe một phía kể trong cơn giận."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 230
+}

@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r094",
+  "version": 1,
+  "level": "C1",
+  "title": "The Translator’s Pronoun",
+  "descriptionVi": "Bình luận về một lựa chọn dịch trong tác phẩm hư cấu có điểm nhìn hạn chế.",
+  "topicIds": [
+    "literary-translation"
+  ],
+  "tier": "full",
+  "sourceText": "In the story I was translating, a visitor remained unnamed for several pages, and the English-language narration referred to the person only as \"they\". The delay mattered because the child telling the story could hear a voice through the wall but had not yet seen who was speaking. My first draft repeatedly used a noun meaning visitor, which preserved the uncertainty but made the prose sound more formal than the child's other observations. A colleague suggested using a more specific pronoun, arguing that readers would soon learn the identity anyway and would appreciate a smoother opening. That solution treated the eventual information as though it had already been available to the voice guiding us through the early scene. I revised again, sometimes repeating the noun and sometimes restructuring a sentence so the action could remain clear without prematurely identifying its speaker. No version reproduced every feature of the original, and the adjustments introduced rhythms the English sentences had not required. Yet the problem became more manageable once I distinguished awkward repetition from the narrative restriction that the repetition was trying to protect. A detail destined to be revealed can still matter while it is withheld, because the order of knowing helps determine whose experience a reader is permitted to share.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r094-s01",
+      "startOffset": 0,
+      "endOffset": 151,
+      "text": "In the story I was translating, a visitor remained unnamed for several pages, and the English-language narration referred to the person only as \"they\".",
+      "translationVi": "Trong truyện tôi đang dịch, một vị khách không được nêu tên suốt vài trang, và lời kể bằng tiếng Anh chỉ gọi người ấy bằng đại từ \"they\"."
+    },
+    {
+      "segmentId": "ext-c1-r094-s02",
+      "startOffset": 152,
+      "endOffset": 281,
+      "text": "The delay mattered because the child telling the story could hear a voice through the wall but had not yet seen who was speaking.",
+      "translationVi": "Sự trì hoãn ấy quan trọng vì đứa trẻ kể chuyện nghe được giọng qua tường nhưng chưa nhìn thấy người đang nói."
+    },
+    {
+      "segmentId": "ext-c1-r094-s03",
+      "startOffset": 282,
+      "endOffset": 442,
+      "text": "My first draft repeatedly used a noun meaning visitor, which preserved the uncertainty but made the prose sound more formal than the child's other observations.",
+      "translationVi": "Bản nháp đầu liên tục dùng danh từ mang nghĩa người khách, giữ được sự chưa rõ nhưng khiến văn phong trang trọng hơn những quan sát khác của đứa trẻ."
+    },
+    {
+      "segmentId": "ext-c1-r094-s04",
+      "startOffset": 443,
+      "endOffset": 594,
+      "text": "A colleague suggested using a more specific pronoun, arguing that readers would soon learn the identity anyway and would appreciate a smoother opening.",
+      "translationVi": "Một đồng nghiệp đề nghị dùng đại từ cụ thể hơn, cho rằng người đọc rồi cũng sớm biết danh tính và sẽ thích phần mở đầu trôi chảy hơn."
+    },
+    {
+      "segmentId": "ext-c1-r094-s05",
+      "startOffset": 595,
+      "endOffset": 730,
+      "text": "That solution treated the eventual information as though it had already been available to the voice guiding us through the early scene.",
+      "translationVi": "Giải pháp ấy xử lý thông tin về sau như thể giọng kể dẫn chúng ta qua cảnh đầu đã có sẵn nó."
+    },
+    {
+      "segmentId": "ext-c1-r094-s06",
+      "startOffset": 731,
+      "endOffset": 893,
+      "text": "I revised again, sometimes repeating the noun and sometimes restructuring a sentence so the action could remain clear without prematurely identifying its speaker.",
+      "translationVi": "Tôi sửa lần nữa, lúc lặp danh từ, lúc đổi cấu trúc câu để hành động vẫn rõ mà không xác định người nói quá sớm."
+    },
+    {
+      "segmentId": "ext-c1-r094-s07",
+      "startOffset": 894,
+      "endOffset": 1025,
+      "text": "No version reproduced every feature of the original, and the adjustments introduced rhythms the English sentences had not required.",
+      "translationVi": "Không phiên bản nào tái tạo mọi đặc điểm của bản gốc, và những điều chỉnh tạo ra nhịp mà các câu tiếng Anh không đòi hỏi."
+    },
+    {
+      "segmentId": "ext-c1-r094-s08",
+      "startOffset": 1026,
+      "endOffset": 1178,
+      "text": "Yet the problem became more manageable once I distinguished awkward repetition from the narrative restriction that the repetition was trying to protect.",
+      "translationVi": "Nhưng vấn đề dễ xử lý hơn khi tôi phân biệt sự lặp vụng với giới hạn thông tin tự sự mà sự lặp ấy đang cố bảo vệ."
+    },
+    {
+      "segmentId": "ext-c1-r094-s09",
+      "startOffset": 1179,
+      "endOffset": 1344,
+      "text": "A detail destined to be revealed can still matter while it is withheld, because the order of knowing helps determine whose experience a reader is permitted to share.",
+      "translationVi": "Một chi tiết chắc chắn sẽ được tiết lộ vẫn có thể quan trọng khi còn được giữ kín, vì thứ tự biết thông tin góp phần xác định người đọc được phép chia sẻ trải nghiệm của ai."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "unnamed",
+      "meaning": "chưa được nêu tên",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "In the story I was translating, a visitor remained unnamed for several pages, and the English-language narration referred to the person only as \"they\".",
+      "exampleTranslation": "Trong truyện tôi đang dịch, một vị khách không được nêu tên suốt vài trang, và lời kể bằng tiếng Anh chỉ gọi người ấy bằng đại từ \"they\".",
+      "sourceSegmentId": "ext-c1-r094-s01"
+    },
+    {
+      "surfaceForm": "referred",
+      "meaning": "nhắc đến",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "In the story I was translating, a visitor remained unnamed for several pages, and the English-language narration referred to the person only as \"they\".",
+      "exampleTranslation": "Trong truyện tôi đang dịch, một vị khách không được nêu tên suốt vài trang, và lời kể bằng tiếng Anh chỉ gọi người ấy bằng đại từ \"they\".",
+      "sourceSegmentId": "ext-c1-r094-s01"
+    },
+    {
+      "surfaceForm": "prematurely",
+      "meaning": "quá sớm",
+      "type": "word",
+      "partOfSpeech": "adverb",
+      "example": "I revised again, sometimes repeating the noun and sometimes restructuring a sentence so the action could remain clear without prematurely identifying its speaker.",
+      "exampleTranslation": "Tôi sửa lần nữa, lúc lặp danh từ, lúc đổi cấu trúc câu để hành động vẫn rõ mà không xác định người nói quá sớm.",
+      "sourceSegmentId": "ext-c1-r094-s06"
+    },
+    {
+      "surfaceForm": "restructuring",
+      "meaning": "sắp xếp lại cấu trúc",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "I revised again, sometimes repeating the noun and sometimes restructuring a sentence so the action could remain clear without prematurely identifying its speaker.",
+      "exampleTranslation": "Tôi sửa lần nữa, lúc lặp danh từ, lúc đổi cấu trúc câu để hành động vẫn rõ mà không xác định người nói quá sớm.",
+      "sourceSegmentId": "ext-c1-r094-s06"
+    },
+    {
+      "surfaceForm": "restriction",
+      "meaning": "sự giới hạn",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Yet the problem became more manageable once I distinguished awkward repetition from the narrative restriction that the repetition was trying to protect.",
+      "exampleTranslation": "Nhưng vấn đề dễ xử lý hơn khi tôi phân biệt sự lặp vụng với giới hạn thông tin tự sự mà sự lặp ấy đang cố bảo vệ.",
+      "sourceSegmentId": "ext-c1-r094-s08"
+    },
+    {
+      "surfaceForm": "withheld",
+      "meaning": "được giữ kín",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "A detail destined to be revealed can still matter while it is withheld, because the order of knowing helps determine whose experience a reader is permitted to share.",
+      "exampleTranslation": "Một chi tiết chắc chắn sẽ được tiết lộ vẫn có thể quan trọng khi còn được giữ kín, vì thứ tự biết thông tin góp phần xác định người đọc được phép chia sẻ trải nghiệm của ai.",
+      "sourceSegmentId": "ext-c1-r094-s09"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r094-q01",
+      "prompt": "Why is using a more specific pronoun not merely a stylistic improvement?",
+      "options": [
+        {
+          "optionId": "ext-c1-r094-q01-o1",
+          "text": "It would prevent the eventual visitor from being identified clearly in later scenes."
+        },
+        {
+          "optionId": "ext-c1-r094-q01-o2",
+          "text": "It would make the colleague responsible for changing the plot of the original."
+        },
+        {
+          "optionId": "ext-c1-r094-q01-o3",
+          "text": "It would require every later reference to the visitor to use exactly the same noun."
+        },
+        {
+          "optionId": "ext-c1-r094-q01-o4",
+          "text": "It would give the early narration information beyond the child's current access."
+        }
+      ],
+      "correctOptionId": "ext-c1-r094-q01-o4",
+      "rationaleVi": "Đại từ cụ thể hơn có thể đưa thông tin mà đứa trẻ chưa biết vào giọng kể, làm đổi điểm nhìn."
+    },
+    {
+      "itemId": "ext-c1-r094-q02",
+      "prompt": "What distinction helps the translator approach the problem?",
+      "options": [
+        {
+          "optionId": "ext-c1-r094-q02-o1",
+          "text": "An awkward device can be revised while preserving the narrative function it was serving."
+        },
+        {
+          "optionId": "ext-c1-r094-q02-o2",
+          "text": "A noun can preserve uncertainty only if it occurs in every sentence about the visitor."
+        },
+        {
+          "optionId": "ext-c1-r094-q02-o3",
+          "text": "Smooth prose is always less faithful than repeated wording in literary translation."
+        },
+        {
+          "optionId": "ext-c1-r094-q02-o4",
+          "text": "Readers who know an identity eventually cannot experience uncertainty earlier."
+        }
+      ],
+      "correctOptionId": "ext-c1-r094-q02-o1",
+      "rationaleVi": "Người dịch tách cách thực hiện chưa đẹp khỏi chức năng giới hạn thông tin cần được giữ."
+    },
+    {
+      "itemId": "ext-c1-r094-q03",
+      "prompt": "What broader claim does the ending support?",
+      "options": [
+        {
+          "optionId": "ext-c1-r094-q03-o1",
+          "text": "Translation should preserve every sentence rhythm whenever a narrator is a child."
+        },
+        {
+          "optionId": "ext-c1-r094-q03-o2",
+          "text": "The timing of disclosure can shape alignment with a character even when the fact will later be known."
+        },
+        {
+          "optionId": "ext-c1-r094-q03-o3",
+          "text": "Withheld identities are meaningful chiefly when they remain unresolved at the end."
+        },
+        {
+          "optionId": "ext-c1-r094-q03-o4",
+          "text": "A reader's experience depends more on the final facts than on the order of learning them."
+        }
+      ],
+      "correctOptionId": "ext-c1-r094-q03-o2",
+      "rationaleVi": "Việc biết lúc nào góp phần gắn người đọc với trải nghiệm nhân vật, không chỉ việc cuối cùng biết sự thật nào."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 210
+}

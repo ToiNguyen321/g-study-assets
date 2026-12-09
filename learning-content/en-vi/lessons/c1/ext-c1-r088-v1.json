@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r088",
+  "version": 1,
+  "level": "C1",
+  "title": "The Question Sent to the Novelist",
+  "descriptionVi": "Bài bình luận về ý định tác giả và căn cứ diễn giải một truyện hư cấu.",
+  "topicIds": [
+    "literary-criticism"
+  ],
+  "tier": "full",
+  "sourceText": "After our reading group disagreed about the ending of a novel, one member suggested writing to its author and asking what the final window meant. In the last scene, the protagonist opens it after years of refusing to discuss a departure, but the narration stops before she says anything. Some readers heard release, while others thought the open window made her silence more exposed rather than ending it. The author replied generously, explaining that she had imagined the character becoming willing to speak, although she had chosen not to write the conversation. This clarified a creative intention, but it did not put an unwritten conversation into the novel or remove the features that had supported our different readings. A member who had favored release felt vindicated, yet even she acknowledged that the scene's effect depended partly on withholding the very event the reply described. We returned to the language around the window, now able to compare the writer's explanation with what readers were actually given. The correspondence enriched the discussion without becoming a password that allowed one interpretation to pass and required all others to leave. Knowing what an author hoped to accomplish is relevant evidence, but deciding what a work makes possible still requires attending to the work.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r088-s01",
+      "startOffset": 0,
+      "endOffset": 145,
+      "text": "After our reading group disagreed about the ending of a novel, one member suggested writing to its author and asking what the final window meant.",
+      "translationVi": "Sau khi nhóm đọc sách bất đồng về kết thúc một tiểu thuyết, một thành viên đề nghị viết cho tác giả để hỏi ô cửa sổ cuối truyện có ý nghĩa gì."
+    },
+    {
+      "segmentId": "ext-c1-r088-s02",
+      "startOffset": 146,
+      "endOffset": 287,
+      "text": "In the last scene, the protagonist opens it after years of refusing to discuss a departure, but the narration stops before she says anything.",
+      "translationVi": "Trong cảnh cuối, nhân vật chính mở cửa sau nhiều năm từ chối nói về một cuộc ra đi, nhưng lời kể dừng trước khi cô cất tiếng."
+    },
+    {
+      "segmentId": "ext-c1-r088-s03",
+      "startOffset": 288,
+      "endOffset": 405,
+      "text": "Some readers heard release, while others thought the open window made her silence more exposed rather than ending it.",
+      "translationVi": "Một số người cảm thấy sự giải thoát, còn người khác nghĩ cửa mở làm sự im lặng của cô thêm lộ rõ chứ không chấm dứt nó."
+    },
+    {
+      "segmentId": "ext-c1-r088-s04",
+      "startOffset": 406,
+      "endOffset": 565,
+      "text": "The author replied generously, explaining that she had imagined the character becoming willing to speak, although she had chosen not to write the conversation.",
+      "translationVi": "Tác giả trả lời nhiệt tình rằng mình đã hình dung nhân vật bắt đầu sẵn lòng nói, dù đã chọn không viết cuộc trò chuyện ấy."
+    },
+    {
+      "segmentId": "ext-c1-r088-s05",
+      "startOffset": 566,
+      "endOffset": 728,
+      "text": "This clarified a creative intention, but it did not put an unwritten conversation into the novel or remove the features that had supported our different readings.",
+      "translationVi": "Điều này làm rõ ý định sáng tác nhưng không đưa một cuộc trò chuyện chưa viết vào tiểu thuyết hay xóa những đặc điểm từng hỗ trợ cách đọc khác của chúng tôi."
+    },
+    {
+      "segmentId": "ext-c1-r088-s06",
+      "startOffset": 729,
+      "endOffset": 895,
+      "text": "A member who had favored release felt vindicated, yet even she acknowledged that the scene's effect depended partly on withholding the very event the reply described.",
+      "translationVi": "Người từng nghiêng về cách hiểu giải thoát thấy mình có lý, nhưng chính cô cũng thừa nhận hiệu quả của cảnh phụ thuộc một phần vào việc không kể ra chính sự kiện mà câu trả lời miêu tả."
+    },
+    {
+      "segmentId": "ext-c1-r088-s07",
+      "startOffset": 896,
+      "endOffset": 1026,
+      "text": "We returned to the language around the window, now able to compare the writer's explanation with what readers were actually given.",
+      "translationVi": "Chúng tôi quay lại ngôn ngữ quanh ô cửa, lúc này có thể đối chiếu lời giải thích của người viết với những gì người đọc thực sự được cung cấp."
+    },
+    {
+      "segmentId": "ext-c1-r088-s08",
+      "startOffset": 1027,
+      "endOffset": 1171,
+      "text": "The correspondence enriched the discussion without becoming a password that allowed one interpretation to pass and required all others to leave.",
+      "translationVi": "Thư trao đổi làm cuộc thảo luận phong phú hơn mà không trở thành mật khẩu cho một cách hiểu đi qua và buộc mọi cách khác rời đi."
+    },
+    {
+      "segmentId": "ext-c1-r088-s09",
+      "startOffset": 1172,
+      "endOffset": 1314,
+      "text": "Knowing what an author hoped to accomplish is relevant evidence, but deciding what a work makes possible still requires attending to the work.",
+      "translationVi": "Biết tác giả mong đạt điều gì là bằng chứng liên quan, nhưng xác định tác phẩm mở ra điều gì vẫn đòi hỏi chú ý đến chính tác phẩm."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "protagonist",
+      "meaning": "nhân vật chính",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "In the last scene, the protagonist opens it after years of refusing to discuss a departure, but the narration stops before she says anything.",
+      "exampleTranslation": "Trong cảnh cuối, nhân vật chính mở cửa sau nhiều năm từ chối nói về một cuộc ra đi, nhưng lời kể dừng trước khi cô cất tiếng.",
+      "sourceSegmentId": "ext-c1-r088-s02"
+    },
+    {
+      "surfaceForm": "exposed",
+      "meaning": "bị phơi bày rõ hơn",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Some readers heard release, while others thought the open window made her silence more exposed rather than ending it.",
+      "exampleTranslation": "Một số người cảm thấy sự giải thoát, còn người khác nghĩ cửa mở làm sự im lặng của cô thêm lộ rõ chứ không chấm dứt nó.",
+      "sourceSegmentId": "ext-c1-r088-s03"
+    },
+    {
+      "surfaceForm": "intention",
+      "meaning": "ý định",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "This clarified a creative intention, but it did not put an unwritten conversation into the novel or remove the features that had supported our different readings.",
+      "exampleTranslation": "Điều này làm rõ ý định sáng tác nhưng không đưa một cuộc trò chuyện chưa viết vào tiểu thuyết hay xóa những đặc điểm từng hỗ trợ cách đọc khác của chúng tôi.",
+      "sourceSegmentId": "ext-c1-r088-s05"
+    },
+    {
+      "surfaceForm": "vindicated",
+      "meaning": "được chứng tỏ là có lý",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "A member who had favored release felt vindicated, yet even she acknowledged that the scene's effect depended partly on withholding the very event the reply described.",
+      "exampleTranslation": "Người từng nghiêng về cách hiểu giải thoát thấy mình có lý, nhưng chính cô cũng thừa nhận hiệu quả của cảnh phụ thuộc một phần vào việc không kể ra chính sự kiện mà câu trả lời miêu tả.",
+      "sourceSegmentId": "ext-c1-r088-s06"
+    },
+    {
+      "surfaceForm": "withholding",
+      "meaning": "giữ lại không đưa ra",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "A member who had favored release felt vindicated, yet even she acknowledged that the scene's effect depended partly on withholding the very event the reply described.",
+      "exampleTranslation": "Người từng nghiêng về cách hiểu giải thoát thấy mình có lý, nhưng chính cô cũng thừa nhận hiệu quả của cảnh phụ thuộc một phần vào việc không kể ra chính sự kiện mà câu trả lời miêu tả.",
+      "sourceSegmentId": "ext-c1-r088-s06"
+    },
+    {
+      "surfaceForm": "correspondence",
+      "meaning": "thư từ trao đổi",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The correspondence enriched the discussion without becoming a password that allowed one interpretation to pass and required all others to leave.",
+      "exampleTranslation": "Thư trao đổi làm cuộc thảo luận phong phú hơn mà không trở thành mật khẩu cho một cách hiểu đi qua và buộc mọi cách khác rời đi.",
+      "sourceSegmentId": "ext-c1-r088-s08"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r088-q01",
+      "prompt": "What does the author's reply establish most directly?",
+      "options": [
+        {
+          "optionId": "ext-c1-r088-q01-o1",
+          "text": "The exact conversation that readers should imagine after the narration ends."
+        },
+        {
+          "optionId": "ext-c1-r088-q01-o2",
+          "text": "An intention behind the scene rather than the occurrence of an unwritten event within it."
+        },
+        {
+          "optionId": "ext-c1-r088-q01-o3",
+          "text": "The reason the protagonist originally refused to discuss the departure."
+        },
+        {
+          "optionId": "ext-c1-r088-q01-o4",
+          "text": "A definitive interpretation that is explicitly stated in the novel's final sentences."
+        }
+      ],
+      "correctOptionId": "ext-c1-r088-q01-o2",
+      "rationaleVi": "Tác giả kể điều mình hình dung, nhưng cảnh trong văn bản vẫn chưa có cuộc trò chuyện đó."
+    },
+    {
+      "itemId": "ext-c1-r088-q02",
+      "prompt": "Why does withholding the conversation matter?",
+      "options": [
+        {
+          "optionId": "ext-c1-r088-q02-o1",
+          "text": "It demonstrates that the author had forgotten to complete the protagonist's story."
+        },
+        {
+          "optionId": "ext-c1-r088-q02-o2",
+          "text": "It makes the open window irrelevant to any interpretation of the ending."
+        },
+        {
+          "optionId": "ext-c1-r088-q02-o3",
+          "text": "Its absence contributes to effects that an explanation of intention cannot simply erase."
+        },
+        {
+          "optionId": "ext-c1-r088-q02-o4",
+          "text": "It allows the reading group to establish which member remembered the plot best."
+        }
+      ],
+      "correctOptionId": "ext-c1-r088-q02-o3",
+      "rationaleVi": "Việc không viết cuộc nói chuyện tạo hiệu quả và độ mở thật sự, không bị xóa chỉ bởi lời giải ngoài văn bản."
+    },
+    {
+      "itemId": "ext-c1-r088-q03",
+      "prompt": "How is authorial intention treated in the ending?",
+      "options": [
+        {
+          "optionId": "ext-c1-r088-q03-o1",
+          "text": "As less reliable than any reaction offered by an individual reader."
+        },
+        {
+          "optionId": "ext-c1-r088-q03-o2",
+          "text": "As conclusive whenever the author answers a direct question about the novel."
+        },
+        {
+          "optionId": "ext-c1-r088-q03-o3",
+          "text": "As useful mainly for deciding whether the author should write a sequel."
+        },
+        {
+          "optionId": "ext-c1-r088-q03-o4",
+          "text": "As relevant but requiring comparison with the language and possibilities of the work."
+        }
+      ],
+      "correctOptionId": "ext-c1-r088-q03-o4",
+      "rationaleVi": "Ý định tác giả có giá trị tham khảo, nhưng người đọc vẫn cần xét những gì chính tác phẩm cho phép hiểu."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 209
+}

@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r093",
+  "version": 1,
+  "level": "C1",
+  "title": "A Contract with My Future Self",
+  "descriptionVi": "Tùy bút về một lời hứa cá nhân và quyền thay đổi sở thích theo thời gian.",
+  "topicIds": [
+    "personal-reflection"
+  ],
+  "tier": "full",
+  "sourceText": "At twenty, I wrote a letter instructing my future self never to abandon the ambition of becoming a professional illustrator, whatever practical attractions might appear elsewhere. I imagined the letter as protection against compromise, a reminder from the person who knew what mattered before responsibility made everything convenient to forget. Reading it twelve years later, I was working in another field and drawing regularly without trying to earn a living from each picture. The earlier voice on the page seemed ready to accuse me of failure, yet it knew nothing about the relationships and interests that had developed after it was written. Some changes had indeed resulted from fear, and the letter usefully disturbed the excuses with which I had made those choices sound inevitable. Others reflected discoveries my younger self could not have anticipated, rather than a weakening of the courage it believed it possessed. I answered the letter, describing both kinds of change instead of either surrendering to its authority or dismissing it as childish. The exchange was imaginary, but it let an earlier commitment remain a serious question without turning it into a permanent instruction issued by an incomplete witness. Fidelity to a life may involve answering one's former convictions carefully, not simply obeying the version of oneself that happened to speak first.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r093-s01",
+      "startOffset": 0,
+      "endOffset": 179,
+      "text": "At twenty, I wrote a letter instructing my future self never to abandon the ambition of becoming a professional illustrator, whatever practical attractions might appear elsewhere.",
+      "translationVi": "Năm hai mươi tuổi, tôi viết thư dặn bản thân sau này đừng bao giờ từ bỏ ước mơ làm họa sĩ minh họa chuyên nghiệp, dù ở nơi khác có xuất hiện những điều thực tế hấp dẫn đến đâu."
+    },
+    {
+      "segmentId": "ext-c1-r093-s02",
+      "startOffset": 180,
+      "endOffset": 345,
+      "text": "I imagined the letter as protection against compromise, a reminder from the person who knew what mattered before responsibility made everything convenient to forget.",
+      "translationVi": "Tôi hình dung lá thư như một cách chống lại sự thỏa hiệp, lời nhắc từ người còn biết điều gì quan trọng trước khi các trách nhiệm khiến việc quên đi trở nên thuận tiện."
+    },
+    {
+      "segmentId": "ext-c1-r093-s03",
+      "startOffset": 346,
+      "endOffset": 480,
+      "text": "Reading it twelve years later, I was working in another field and drawing regularly without trying to earn a living from each picture.",
+      "translationVi": "Đọc lại thư sau mười hai năm, tôi đang làm lĩnh vực khác và vẫn vẽ đều mà không cố kiếm sống từ từng bức tranh."
+    },
+    {
+      "segmentId": "ext-c1-r093-s04",
+      "startOffset": 481,
+      "endOffset": 647,
+      "text": "The earlier voice on the page seemed ready to accuse me of failure, yet it knew nothing about the relationships and interests that had developed after it was written.",
+      "translationVi": "Giọng nói cũ trên trang giấy dường như sẵn sàng kết tội tôi là kẻ thất bại, nhưng nó chẳng biết những mối quan hệ và mối quan tâm đã hình thành sau khi lá thư được viết."
+    },
+    {
+      "segmentId": "ext-c1-r093-s05",
+      "startOffset": 648,
+      "endOffset": 791,
+      "text": "Some changes had indeed resulted from fear, and the letter usefully disturbed the excuses with which I had made those choices sound inevitable.",
+      "translationVi": "Một số thay đổi quả thật xuất phát từ sợ hãi, và lá thư hữu ích khi khuấy động những lời bào chữa tôi dùng để khiến các lựa chọn ấy nghe như tất yếu."
+    },
+    {
+      "segmentId": "ext-c1-r093-s06",
+      "startOffset": 792,
+      "endOffset": 929,
+      "text": "Others reflected discoveries my younger self could not have anticipated, rather than a weakening of the courage it believed it possessed.",
+      "translationVi": "Những thay đổi khác lại phản ánh khám phá mà bản thân trẻ tuổi không thể đoán trước, chứ không phải sự suy giảm lòng can đảm mà người ấy tin mình có."
+    },
+    {
+      "segmentId": "ext-c1-r093-s07",
+      "startOffset": 930,
+      "endOffset": 1062,
+      "text": "I answered the letter, describing both kinds of change instead of either surrendering to its authority or dismissing it as childish.",
+      "translationVi": "Tôi viết thư trả lời, kể cả hai kiểu thay đổi thay vì phục tùng thẩm quyền của thư cũ hoặc gạt nó đi như điều trẻ con."
+    },
+    {
+      "segmentId": "ext-c1-r093-s08",
+      "startOffset": 1063,
+      "endOffset": 1230,
+      "text": "The exchange was imaginary, but it let an earlier commitment remain a serious question without turning it into a permanent instruction issued by an incomplete witness.",
+      "translationVi": "Cuộc trao đổi chỉ là tưởng tượng, nhưng cho phép cam kết trước đây tiếp tục là câu hỏi nghiêm túc mà không biến nó thành mệnh lệnh vĩnh viễn do một nhân chứng chưa biết đủ ban ra."
+    },
+    {
+      "segmentId": "ext-c1-r093-s09",
+      "startOffset": 1231,
+      "endOffset": 1379,
+      "text": "Fidelity to a life may involve answering one's former convictions carefully, not simply obeying the version of oneself that happened to speak first.",
+      "translationVi": "Sống trung thành với đời mình có thể đòi hỏi trả lời kỹ những xác tín trước đây, chứ không chỉ tuân lời phiên bản bản thân tình cờ lên tiếng trước."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "ambition",
+      "meaning": "hoài bão",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "At twenty, I wrote a letter instructing my future self never to abandon the ambition of becoming a professional illustrator, whatever practical attractions might appear elsewhere.",
+      "exampleTranslation": "Năm hai mươi tuổi, tôi viết thư dặn bản thân sau này đừng bao giờ từ bỏ ước mơ làm họa sĩ minh họa chuyên nghiệp, dù ở nơi khác có xuất hiện những điều thực tế hấp dẫn đến đâu.",
+      "sourceSegmentId": "ext-c1-r093-s01"
+    },
+    {
+      "surfaceForm": "compromise",
+      "meaning": "sự thỏa hiệp",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "I imagined the letter as protection against compromise, a reminder from the person who knew what mattered before responsibility made everything convenient to forget.",
+      "exampleTranslation": "Tôi hình dung lá thư như một cách chống lại sự thỏa hiệp, lời nhắc từ người còn biết điều gì quan trọng trước khi các trách nhiệm khiến việc quên đi trở nên thuận tiện.",
+      "sourceSegmentId": "ext-c1-r093-s02"
+    },
+    {
+      "surfaceForm": "anticipated",
+      "meaning": "đoán trước",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Others reflected discoveries my younger self could not have anticipated, rather than a weakening of the courage it believed it possessed.",
+      "exampleTranslation": "Những thay đổi khác lại phản ánh khám phá mà bản thân trẻ tuổi không thể đoán trước, chứ không phải sự suy giảm lòng can đảm mà người ấy tin mình có.",
+      "sourceSegmentId": "ext-c1-r093-s06"
+    },
+    {
+      "surfaceForm": "surrendering",
+      "meaning": "phục tùng hoặc đầu hàng",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "I answered the letter, describing both kinds of change instead of either surrendering to its authority or dismissing it as childish.",
+      "exampleTranslation": "Tôi viết thư trả lời, kể cả hai kiểu thay đổi thay vì phục tùng thẩm quyền của thư cũ hoặc gạt nó đi như điều trẻ con.",
+      "sourceSegmentId": "ext-c1-r093-s07"
+    },
+    {
+      "surfaceForm": "fidelity",
+      "meaning": "sự trung thành",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Fidelity to a life may involve answering one's former convictions carefully, not simply obeying the version of oneself that happened to speak first.",
+      "exampleTranslation": "Sống trung thành với đời mình có thể đòi hỏi trả lời kỹ những xác tín trước đây, chứ không chỉ tuân lời phiên bản bản thân tình cờ lên tiếng trước.",
+      "sourceSegmentId": "ext-c1-r093-s09"
+    },
+    {
+      "surfaceForm": "convictions",
+      "meaning": "những xác tín",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Fidelity to a life may involve answering one's former convictions carefully, not simply obeying the version of oneself that happened to speak first.",
+      "exampleTranslation": "Sống trung thành với đời mình có thể đòi hỏi trả lời kỹ những xác tín trước đây, chứ không chỉ tuân lời phiên bản bản thân tình cờ lên tiếng trước.",
+      "sourceSegmentId": "ext-c1-r093-s09"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r093-q01",
+      "prompt": "What limitation does the narrator identify in the younger self's authority?",
+      "options": [
+        {
+          "optionId": "ext-c1-r093-q01-o1",
+          "text": "It gives more weight to professional income than to the value of drawing itself."
+        },
+        {
+          "optionId": "ext-c1-r093-q01-o2",
+          "text": "It expresses an ambition the narrator had never genuinely wanted to pursue."
+        },
+        {
+          "optionId": "ext-c1-r093-q01-o3",
+          "text": "It judges later choices without knowing the experiences through which some priorities changed."
+        },
+        {
+          "optionId": "ext-c1-r093-q01-o4",
+          "text": "It assumes that another field will offer less demanding responsibilities than illustration."
+        }
+      ],
+      "correctOptionId": "ext-c1-r093-q01-o3",
+      "rationaleVi": "Lá thư có sự nghiêm túc nhưng không biết những trải nghiệm và quan hệ xuất hiện về sau."
+    },
+    {
+      "itemId": "ext-c1-r093-q02",
+      "prompt": "Why does the narrator retain some value in the letter?",
+      "options": [
+        {
+          "optionId": "ext-c1-r093-q02-o1",
+          "text": "It provides evidence that all later explanations are attempts to avoid an original duty."
+        },
+        {
+          "optionId": "ext-c1-r093-q02-o2",
+          "text": "It makes the current drawing practice equivalent to the earlier professional ambition."
+        },
+        {
+          "optionId": "ext-c1-r093-q02-o3",
+          "text": "It proves that the younger self understood future interests better than the present self does."
+        },
+        {
+          "optionId": "ext-c1-r093-q02-o4",
+          "text": "It can expose fearful choices even though it cannot judge every change fairly."
+        }
+      ],
+      "correctOptionId": "ext-c1-r093-q02-o4",
+      "rationaleVi": "Thư cũ vẫn chất vấn những lựa chọn do sợ hãi, nhưng không đủ cơ sở lên án mọi thay đổi."
+    },
+    {
+      "itemId": "ext-c1-r093-q03",
+      "prompt": "What does answering rather than obeying or dismissing accomplish?",
+      "options": [
+        {
+          "optionId": "ext-c1-r093-q03-o1",
+          "text": "It treats the earlier commitment as a serious interlocutor without granting it permanent control."
+        },
+        {
+          "optionId": "ext-c1-r093-q03-o2",
+          "text": "It establishes a new ambition that will bind every later version of the narrator."
+        },
+        {
+          "optionId": "ext-c1-r093-q03-o3",
+          "text": "It allows the narrator to remove fear from the account of all previous choices."
+        },
+        {
+          "optionId": "ext-c1-r093-q03-o4",
+          "text": "It confirms that personal continuity requires preserving the same occupation."
+        }
+      ],
+      "correctOptionId": "ext-c1-r093-q03-o1",
+      "rationaleVi": "Cách trả lời giữ đối thoại có trách nhiệm với cam kết cũ mà không trao nó quyền quyết định vĩnh viễn."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 216
+}

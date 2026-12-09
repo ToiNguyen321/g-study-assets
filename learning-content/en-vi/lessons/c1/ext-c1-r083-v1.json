@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r083",
+  "version": 1,
+  "level": "C1",
+  "title": "The Hero Who Arrives Late",
+  "descriptionVi": "Bài điểm truyện hư cấu về sự phân phối sự chú ý cho nhân vật.",
+  "topicIds": [
+    "literature"
+  ],
+  "tier": "full",
+  "sourceText": "The first half of the story follows a shop assistant who clears a flooded storeroom while waiting for the owner's son to bring a working pump. We learn how she chooses which boxes to move first, persuades a neighbor to help, and keeps an impatient customer away from a slippery entrance. When the son finally appears, the narration gives him a dramatic entrance and describes his confidence in terms usually reserved for a rescuing hero. His pump is genuinely useful, and the remaining water could not have been removed as quickly without it. Yet the story has already shown enough work to make his arrival feel like the completion of an effort rather than its beginning. The assistant then disappears into a brief sentence about cleaning, while the final scene invites us to admire the son receiving the owner's thanks. A straightforward reading might treat this as an accidental imbalance, but the earlier attention to her decisions makes the change of emphasis difficult to overlook. The ending can therefore be heard as exposing the household's preferred account of rescue, without requiring readers to deny the value of the pump. Its discomfort lies in the gap between the labor the narrative lets us witness and the kind of entrance that earns a place in the family's concluding story.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r083-s01",
+      "startOffset": 0,
+      "endOffset": 142,
+      "text": "The first half of the story follows a shop assistant who clears a flooded storeroom while waiting for the owner's son to bring a working pump.",
+      "translationVi": "Nửa đầu truyện theo chân nhân viên cửa hàng dọn kho bị ngập trong lúc chờ con trai chủ tiệm mang một chiếc máy bơm hoạt động tốt đến."
+    },
+    {
+      "segmentId": "ext-c1-r083-s02",
+      "startOffset": 143,
+      "endOffset": 287,
+      "text": "We learn how she chooses which boxes to move first, persuades a neighbor to help, and keeps an impatient customer away from a slippery entrance.",
+      "translationVi": "Người đọc biết cách cô chọn những thùng cần chuyển trước, thuyết phục hàng xóm giúp đỡ và giữ một khách sốt ruột tránh xa lối vào trơn trượt."
+    },
+    {
+      "segmentId": "ext-c1-r083-s03",
+      "startOffset": 288,
+      "endOffset": 437,
+      "text": "When the son finally appears, the narration gives him a dramatic entrance and describes his confidence in terms usually reserved for a rescuing hero.",
+      "translationVi": "Khi người con trai cuối cùng xuất hiện, lời kể dành cho anh một màn bước vào kịch tính và miêu tả sự tự tin bằng những từ thường dành cho người hùng đến cứu nguy."
+    },
+    {
+      "segmentId": "ext-c1-r083-s04",
+      "startOffset": 438,
+      "endOffset": 542,
+      "text": "His pump is genuinely useful, and the remaining water could not have been removed as quickly without it.",
+      "translationVi": "Máy bơm của anh thực sự có ích, và phần nước còn lại không thể được rút nhanh như vậy nếu thiếu nó."
+    },
+    {
+      "segmentId": "ext-c1-r083-s05",
+      "startOffset": 543,
+      "endOffset": 671,
+      "text": "Yet the story has already shown enough work to make his arrival feel like the completion of an effort rather than its beginning.",
+      "translationVi": "Nhưng truyện đã cho thấy đủ công việc để sự xuất hiện của anh giống bước hoàn tất một nỗ lực hơn là điểm khởi đầu của nó."
+    },
+    {
+      "segmentId": "ext-c1-r083-s06",
+      "startOffset": 672,
+      "endOffset": 820,
+      "text": "The assistant then disappears into a brief sentence about cleaning, while the final scene invites us to admire the son receiving the owner's thanks.",
+      "translationVi": "Sau đó, nhân viên bị thu gọn vào một câu ngắn về việc lau dọn, còn cảnh cuối mời người đọc ngưỡng mộ người con nhận lời cảm ơn của chủ tiệm."
+    },
+    {
+      "segmentId": "ext-c1-r083-s07",
+      "startOffset": 821,
+      "endOffset": 986,
+      "text": "A straightforward reading might treat this as an accidental imbalance, but the earlier attention to her decisions makes the change of emphasis difficult to overlook.",
+      "translationVi": "Cách đọc đơn giản có thể xem đây là sự mất cân đối tình cờ, nhưng việc chú ý kỹ những quyết định của cô ở phần đầu khiến thay đổi trọng tâm khó bị bỏ qua."
+    },
+    {
+      "segmentId": "ext-c1-r083-s08",
+      "startOffset": 987,
+      "endOffset": 1134,
+      "text": "The ending can therefore be heard as exposing the household's preferred account of rescue, without requiring readers to deny the value of the pump.",
+      "translationVi": "Vì vậy, kết truyện có thể được nghe như sự phơi bày cách gia đình ấy thích kể về cuộc cứu nguy, mà không đòi người đọc phủ nhận giá trị của máy bơm."
+    },
+    {
+      "segmentId": "ext-c1-r083-s09",
+      "startOffset": 1135,
+      "endOffset": 1291,
+      "text": "Its discomfort lies in the gap between the labor the narrative lets us witness and the kind of entrance that earns a place in the family's concluding story.",
+      "translationVi": "Sự khó chịu nằm ở khoảng cách giữa lao động mà lời kể cho chúng ta chứng kiến và kiểu xuất hiện được giành chỗ trong câu chuyện kết luận của gia đình."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "storeroom",
+      "meaning": "kho chứa đồ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The first half of the story follows a shop assistant who clears a flooded storeroom while waiting for the owner's son to bring a working pump.",
+      "exampleTranslation": "Nửa đầu truyện theo chân nhân viên cửa hàng dọn kho bị ngập trong lúc chờ con trai chủ tiệm mang một chiếc máy bơm hoạt động tốt đến.",
+      "sourceSegmentId": "ext-c1-r083-s01"
+    },
+    {
+      "surfaceForm": "impatient",
+      "meaning": "sốt ruột",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "We learn how she chooses which boxes to move first, persuades a neighbor to help, and keeps an impatient customer away from a slippery entrance.",
+      "exampleTranslation": "Người đọc biết cách cô chọn những thùng cần chuyển trước, thuyết phục hàng xóm giúp đỡ và giữ một khách sốt ruột tránh xa lối vào trơn trượt.",
+      "sourceSegmentId": "ext-c1-r083-s02"
+    },
+    {
+      "surfaceForm": "reserved",
+      "meaning": "được dành riêng",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "When the son finally appears, the narration gives him a dramatic entrance and describes his confidence in terms usually reserved for a rescuing hero.",
+      "exampleTranslation": "Khi người con trai cuối cùng xuất hiện, lời kể dành cho anh một màn bước vào kịch tính và miêu tả sự tự tin bằng những từ thường dành cho người hùng đến cứu nguy.",
+      "sourceSegmentId": "ext-c1-r083-s03"
+    },
+    {
+      "surfaceForm": "imbalance",
+      "meaning": "sự mất cân đối",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A straightforward reading might treat this as an accidental imbalance, but the earlier attention to her decisions makes the change of emphasis difficult to overlook.",
+      "exampleTranslation": "Cách đọc đơn giản có thể xem đây là sự mất cân đối tình cờ, nhưng việc chú ý kỹ những quyết định của cô ở phần đầu khiến thay đổi trọng tâm khó bị bỏ qua.",
+      "sourceSegmentId": "ext-c1-r083-s07"
+    },
+    {
+      "surfaceForm": "emphasis",
+      "meaning": "trọng tâm nhấn mạnh",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A straightforward reading might treat this as an accidental imbalance, but the earlier attention to her decisions makes the change of emphasis difficult to overlook.",
+      "exampleTranslation": "Cách đọc đơn giản có thể xem đây là sự mất cân đối tình cờ, nhưng việc chú ý kỹ những quyết định của cô ở phần đầu khiến thay đổi trọng tâm khó bị bỏ qua.",
+      "sourceSegmentId": "ext-c1-r083-s07"
+    },
+    {
+      "surfaceForm": "concluding",
+      "meaning": "mang tính kết thúc",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Its discomfort lies in the gap between the labor the narrative lets us witness and the kind of entrance that earns a place in the family's concluding story.",
+      "exampleTranslation": "Sự khó chịu nằm ở khoảng cách giữa lao động mà lời kể cho chúng ta chứng kiến và kiểu xuất hiện được giành chỗ trong câu chuyện kết luận của gia đình.",
+      "sourceSegmentId": "ext-c1-r083-s09"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r083-q01",
+      "prompt": "What makes the son's heroic presentation open to question?",
+      "options": [
+        {
+          "optionId": "ext-c1-r083-q01-o1",
+          "text": "The reader has already witnessed substantial work that his arrival completes rather than initiates."
+        },
+        {
+          "optionId": "ext-c1-r083-q01-o2",
+          "text": "The pump turns out to be less useful than the assistant had originally expected."
+        },
+        {
+          "optionId": "ext-c1-r083-q01-o3",
+          "text": "The assistant has told the narrator that the son deliberately delayed his arrival."
+        },
+        {
+          "optionId": "ext-c1-r083-q01-o4",
+          "text": "The owner explicitly denies that any customer helped with the flooded room."
+        }
+      ],
+      "correctOptionId": "ext-c1-r083-q01-o1",
+      "rationaleVi": "Phần đầu đã làm rõ lao động và quyết định của cô nhân viên, nên màn cứu nguy không thể hợp lý xóa những đóng góp ấy."
+    },
+    {
+      "itemId": "ext-c1-r083-q02",
+      "prompt": "Why acknowledge that the pump is genuinely useful?",
+      "options": [
+        {
+          "optionId": "ext-c1-r083-q02-o1",
+          "text": "To establish that the son's thanks should outweigh every earlier act of assistance."
+        },
+        {
+          "optionId": "ext-c1-r083-q02-o2",
+          "text": "To separate criticism of the distribution of recognition from denial of a real contribution."
+        },
+        {
+          "optionId": "ext-c1-r083-q02-o3",
+          "text": "To suggest that the narrator's account of the assistant is unreliable."
+        },
+        {
+          "optionId": "ext-c1-r083-q02-o4",
+          "text": "To explain why the customer eventually becomes the story's central character."
+        }
+      ],
+      "correctOptionId": "ext-c1-r083-q02-o2",
+      "rationaleVi": "Máy bơm có giá trị thật, nhưng điều đó không giải quyết sự mất cân đối trong việc ai được ghi nhận."
+    },
+    {
+      "itemId": "ext-c1-r083-q03",
+      "prompt": "Which reading of the ending does the reviewer make possible?",
+      "options": [
+        {
+          "optionId": "ext-c1-r083-q03-o1",
+          "text": "It confirms that the opening scenes are irrelevant to the story's real subject."
+        },
+        {
+          "optionId": "ext-c1-r083-q03-o2",
+          "text": "It shows that the assistant considers practical work less important than gratitude."
+        },
+        {
+          "optionId": "ext-c1-r083-q03-o3",
+          "text": "It may expose a family's preferred rescue narrative rather than simply endorse it."
+        },
+        {
+          "optionId": "ext-c1-r083-q03-o4",
+          "text": "It resolves the imbalance by giving each participant an equally prominent final scene."
+        }
+      ],
+      "correctOptionId": "ext-c1-r083-q03-o3",
+      "rationaleVi": "Nhà phê bình cho rằng truyện có thể đang để người đọc thấy tính thiên lệch của câu chuyện gia đình thích kể, chứ không nhất thiết tán thành nó."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 217
+}

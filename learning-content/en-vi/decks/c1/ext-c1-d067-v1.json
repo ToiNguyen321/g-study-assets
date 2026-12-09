@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-c1-d067",
+  "version": 1,
+  "level": "C1",
+  "title": "Objects, Attachment, and Letting Go",
+  "topicIds": [
+    "family"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-c1-d067-01",
+      "surfaceForm": "attachment",
+      "meaning": "sự gắn bó tình cảm",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Her attachment concerned the shared afternoons more than the chair's appearance.",
+      "exampleTranslation": "Cô gắn bó với những buổi chiều bên nhau hơn là hình thức chiếc ghế."
+    },
+    {
+      "entryId": "ext-c1-d067-02",
+      "surfaceForm": "relinquish",
+      "meaning": "buông hoặc từ bỏ quyền giữ",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "He could relinquish the object without renouncing the memory.",
+      "exampleTranslation": "Anh có thể buông vật mà không chối bỏ ký ức."
+    },
+    {
+      "entryId": "ext-c1-d067-03",
+      "surfaceForm": "renounce",
+      "meaning": "tuyên bố từ bỏ hoặc không thừa nhận",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Passing the gift on did not require her to renounce the friendship.",
+      "exampleTranslation": "Chuyển món quà cho người khác không buộc cô chối bỏ tình bạn."
+    },
+    {
+      "entryId": "ext-c1-d067-04",
+      "surfaceForm": "inseparable",
+      "meaning": "không thể tách rời",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "They treated the wall marks as an inseparable part of the house's history.",
+      "exampleTranslation": "Họ coi những vạch trên tường là phần không thể tách rời của lịch sử ngôi nhà."
+    },
+    {
+      "entryId": "ext-c1-d067-05",
+      "surfaceForm": "sentimentality",
+      "meaning": "xu hướng quá nặng tình với kỷ niệm",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "He used the word sentimentality to dismiss a feeling he had not tried to understand.",
+      "exampleTranslation": "Anh dùng từ nặng tình kỷ niệm để gạt đi cảm xúc mình chưa cố hiểu."
+    },
+    {
+      "entryId": "ext-c1-d067-06",
+      "surfaceForm": "nostalgia",
+      "meaning": "nỗi hoài niệm",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Nostalgia made the old kitchen seem larger and calmer than the photographs suggested.",
+      "exampleTranslation": "Nỗi hoài niệm khiến căn bếp cũ có vẻ rộng và yên hơn ảnh cho thấy."
+    },
+    {
+      "entryId": "ext-c1-d067-07",
+      "surfaceForm": "stewardship",
+      "meaning": "trách nhiệm chăm giữ cho người khác hoặc về lâu dài",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "She understood stewardship as care rather than unrestricted control.",
+      "exampleTranslation": "Cô hiểu trách nhiệm chăm giữ là quan tâm chứ không phải kiểm soát không giới hạn."
+    },
+    {
+      "entryId": "ext-c1-d067-08",
+      "surfaceForm": "continuity",
+      "meaning": "sự tiếp nối",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The repaired handle offered continuity without making the cup look new.",
+      "exampleTranslation": "Tay cầm được sửa tạo sự tiếp nối mà không khiến cốc trông như mới."
+    },
+    {
+      "entryId": "ext-c1-d067-09",
+      "surfaceForm": "transience",
+      "meaning": "tính thoáng qua, không bền mãi",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The exhibition acknowledged the transience of the materials it used.",
+      "exampleTranslation": "Triển lãm ghi nhận tính không bền mãi của vật liệu sử dụng."
+    },
+    {
+      "entryId": "ext-c1-d067-10",
+      "surfaceForm": "residue",
+      "meaning": "phần dấu vết còn lại",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A small residue of paint remained beneath the later coating.",
+      "exampleTranslation": "Một chút dấu sơn cũ còn lại dưới lớp phủ về sau."
+    },
+    {
+      "entryId": "ext-c1-d067-11",
+      "surfaceForm": "inherit",
+      "meaning": "thừa hưởng",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "The buyers did not necessarily want to inherit every mark left by the family.",
+      "exampleTranslation": "Người mua không nhất thiết muốn nhận mọi dấu vết gia đình để lại."
+    },
+    {
+      "entryId": "ext-c1-d067-12",
+      "surfaceForm": "intact",
+      "meaning": "nguyên vẹn",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The fabric remained intact despite the temporary alteration.",
+      "exampleTranslation": "Vải vẫn nguyên vẹn dù được chỉnh tạm."
+    },
+    {
+      "entryId": "ext-c1-d067-13",
+      "surfaceForm": "irreversible",
+      "meaning": "không thể đảo ngược",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Cutting the cloth would make an irreversible change to a borrowed object.",
+      "exampleTranslation": "Cắt vải sẽ tạo thay đổi không thể đảo ngược đối với vật đi mượn."
+    },
+    {
+      "entryId": "ext-c1-d067-14",
+      "surfaceForm": "disposal",
+      "meaning": "việc bỏ đi hoặc chuyển xử lý",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The question of disposal became easier once the owner stated her preference.",
+      "exampleTranslation": "Câu hỏi xử lý vật thế nào dễ hơn khi chủ nêu ý muốn."
+    },
+    {
+      "entryId": "ext-c1-d067-15",
+      "surfaceForm": "symbolic",
+      "meaning": "mang tính biểu tượng",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Returning the box risked becoming a symbolic rejection of more than the object.",
+      "exampleTranslation": "Trả hộp có nguy cơ thành sự chối bỏ mang tính biểu tượng vượt quá bản thân vật."
+    },
+    {
+      "entryId": "ext-c1-d067-16",
+      "surfaceForm": "presumption of permanence",
+      "meaning": "giả định rằng một điều sẽ kéo dài mãi",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "A presumption of permanence turned a temporary loan into a source of resentment.",
+      "exampleTranslation": "Giả định rằng việc ấy sẽ kéo dài mãi biến một thỏa thuận cho mượn tạm thời thành nguồn gây bực bội."
+    },
+    {
+      "entryId": "ext-c1-d067-17",
+      "surfaceForm": "relinquishment",
+      "meaning": "việc buông bỏ quyền giữ hoặc kiểm soát",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Relinquishment felt different when it was chosen rather than demanded.",
+      "exampleTranslation": "Buông bỏ có cảm giác khác khi được chọn thay vì bị yêu cầu."
+    },
+    {
+      "entryId": "ext-c1-d067-18",
+      "surfaceForm": "material trace",
+      "meaning": "dấu tích vật chất",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "A material trace can prompt a memory without containing its full meaning.",
+      "exampleTranslation": "Dấu tích vật chất có thể gợi ký ức mà không chứa toàn bộ ý nghĩa của nó."
+    },
+    {
+      "entryId": "ext-c1-d067-19",
+      "surfaceForm": "intergenerational",
+      "meaning": "giữa các thế hệ",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The object carried an intergenerational story that each owner told differently.",
+      "exampleTranslation": "Vật mang câu chuyện qua các thế hệ mà mỗi người sở hữu kể khác nhau."
+    },
+    {
+      "entryId": "ext-c1-d067-20",
+      "surfaceForm": "pass on",
+      "meaning": "chuyển hoặc trao tiếp cho người khác",
+      "type": "phrase",
+      "partOfSpeech": "phrasal verb",
+      "example": "We agreed to pass on the tools to a group that could use them regularly.",
+      "exampleTranslation": "Chúng tôi thống nhất trao tiếp dụng cụ cho nhóm có thể dùng thường xuyên."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r089",
+  "version": 1,
+  "level": "C1",
+  "title": "The Interview without a Question Mark",
+  "descriptionVi": "Tình huống hư cấu về một phát biểu dẫn dắt trong cuộc phỏng vấn.",
+  "topicIds": [
+    "journalism-and-language"
+  ],
+  "tier": "full",
+  "sourceText": "While interviewing a volunteer who had left a festival committee, I opened with the observation that she must have felt disappointed by the new organizer's decisions. I intended the sentence as a sympathetic invitation to explain her departure, not as an accusation against anyone involved. She paused and said that disappointment was not the word she would have chosen, since a change in her working hours had first made participation difficult. There had also been disagreements, but these were not arranged in her memory as the single cause my opening had conveniently supplied. Although I had not put a question mark at the end, I had presented an explanation for her to confirm or spend time correcting. My supposed empathy had therefore narrowed the space in which her own account could begin, making disagreement with me the price of describing herself accurately. I restarted by asking how the decision to leave had developed, allowing her to introduce the relationships among work, fatigue, and conflict in her own order. The answer was less immediately dramatic but gave the eventual disagreements a place within a sequence rather than assigning them the whole explanation. An interviewer can listen badly before the interviewee has said a word, simply by making agreement the easiest entrance into the conversation.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r089-s01",
+      "startOffset": 0,
+      "endOffset": 166,
+      "text": "While interviewing a volunteer who had left a festival committee, I opened with the observation that she must have felt disappointed by the new organizer's decisions.",
+      "translationVi": "Khi phỏng vấn một tình nguyện viên đã rời ban tổ chức lễ hội, tôi mở đầu bằng nhận xét rằng hẳn cô đã thất vọng trước các quyết định của người tổ chức mới."
+    },
+    {
+      "segmentId": "ext-c1-r089-s02",
+      "startOffset": 167,
+      "endOffset": 290,
+      "text": "I intended the sentence as a sympathetic invitation to explain her departure, not as an accusation against anyone involved.",
+      "translationVi": "Tôi định dùng câu ấy như lời mời đồng cảm để cô giải thích việc ra đi, chứ không nhằm buộc tội bất kỳ ai."
+    },
+    {
+      "segmentId": "ext-c1-r089-s03",
+      "startOffset": 291,
+      "endOffset": 446,
+      "text": "She paused and said that disappointment was not the word she would have chosen, since a change in her working hours had first made participation difficult.",
+      "translationVi": "Cô ngừng lại rồi nói thất vọng không phải từ mình sẽ chọn, vì ban đầu chính thay đổi giờ làm khiến việc tham gia khó khăn."
+    },
+    {
+      "segmentId": "ext-c1-r089-s04",
+      "startOffset": 447,
+      "endOffset": 581,
+      "text": "There had also been disagreements, but these were not arranged in her memory as the single cause my opening had conveniently supplied.",
+      "translationVi": "Cũng có bất đồng, nhưng trong ký ức của cô, chúng không được xếp thành nguyên nhân duy nhất mà câu mở đầu của tôi tiện thể cung cấp."
+    },
+    {
+      "segmentId": "ext-c1-r089-s05",
+      "startOffset": 582,
+      "endOffset": 708,
+      "text": "Although I had not put a question mark at the end, I had presented an explanation for her to confirm or spend time correcting.",
+      "translationVi": "Dù không đặt dấu hỏi ở cuối, tôi đã đưa ra một lời giải thích để cô xác nhận hoặc mất thời gian sửa lại."
+    },
+    {
+      "segmentId": "ext-c1-r089-s06",
+      "startOffset": 709,
+      "endOffset": 871,
+      "text": "My supposed empathy had therefore narrowed the space in which her own account could begin, making disagreement with me the price of describing herself accurately.",
+      "translationVi": "Vì thế, sự đồng cảm mà tôi tưởng mình thể hiện đã thu hẹp nơi câu chuyện của cô có thể bắt đầu, khiến muốn kể đúng về mình thì trước hết cô phải phản bác tôi."
+    },
+    {
+      "segmentId": "ext-c1-r089-s07",
+      "startOffset": 872,
+      "endOffset": 1030,
+      "text": "I restarted by asking how the decision to leave had developed, allowing her to introduce the relationships among work, fatigue, and conflict in her own order.",
+      "translationVi": "Tôi bắt đầu lại bằng câu hỏi quyết định rời đi đã hình thành thế nào, để cô tự giới thiệu mối liên hệ giữa công việc, mệt mỏi và xung đột theo thứ tự của mình."
+    },
+    {
+      "segmentId": "ext-c1-r089-s08",
+      "startOffset": 1031,
+      "endOffset": 1183,
+      "text": "The answer was less immediately dramatic but gave the eventual disagreements a place within a sequence rather than assigning them the whole explanation.",
+      "translationVi": "Câu trả lời bớt kịch tính ngay lập tức nhưng đặt những bất đồng sau đó vào một chuỗi diễn biến, thay vì biến chúng thành toàn bộ lời giải."
+    },
+    {
+      "segmentId": "ext-c1-r089-s09",
+      "startOffset": 1184,
+      "endOffset": 1326,
+      "text": "An interviewer can listen badly before the interviewee has said a word, simply by making agreement the easiest entrance into the conversation.",
+      "translationVi": "Người phỏng vấn có thể nghe kém từ trước khi người được hỏi nói một lời, chỉ bằng cách biến sự đồng ý thành lối vào dễ nhất của cuộc trò chuyện."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "sympathetic",
+      "meaning": "thể hiện sự đồng cảm",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "I intended the sentence as a sympathetic invitation to explain her departure, not as an accusation against anyone involved.",
+      "exampleTranslation": "Tôi định dùng câu ấy như lời mời đồng cảm để cô giải thích việc ra đi, chứ không nhằm buộc tội bất kỳ ai.",
+      "sourceSegmentId": "ext-c1-r089-s02"
+    },
+    {
+      "surfaceForm": "departure",
+      "meaning": "việc rời đi",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "I intended the sentence as a sympathetic invitation to explain her departure, not as an accusation against anyone involved.",
+      "exampleTranslation": "Tôi định dùng câu ấy như lời mời đồng cảm để cô giải thích việc ra đi, chứ không nhằm buộc tội bất kỳ ai.",
+      "sourceSegmentId": "ext-c1-r089-s02"
+    },
+    {
+      "surfaceForm": "empathy",
+      "meaning": "sự đồng cảm",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "My supposed empathy had therefore narrowed the space in which her own account could begin, making disagreement with me the price of describing herself accurately.",
+      "exampleTranslation": "Vì thế, sự đồng cảm mà tôi tưởng mình thể hiện đã thu hẹp nơi câu chuyện của cô có thể bắt đầu, khiến muốn kể đúng về mình thì trước hết cô phải phản bác tôi.",
+      "sourceSegmentId": "ext-c1-r089-s06"
+    },
+    {
+      "surfaceForm": "fatigue",
+      "meaning": "sự mệt mỏi",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "I restarted by asking how the decision to leave had developed, allowing her to introduce the relationships among work, fatigue, and conflict in her own order.",
+      "exampleTranslation": "Tôi bắt đầu lại bằng câu hỏi quyết định rời đi đã hình thành thế nào, để cô tự giới thiệu mối liên hệ giữa công việc, mệt mỏi và xung đột theo thứ tự của mình.",
+      "sourceSegmentId": "ext-c1-r089-s07"
+    },
+    {
+      "surfaceForm": "sequence",
+      "meaning": "chuỗi diễn biến",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The answer was less immediately dramatic but gave the eventual disagreements a place within a sequence rather than assigning them the whole explanation.",
+      "exampleTranslation": "Câu trả lời bớt kịch tính ngay lập tức nhưng đặt những bất đồng sau đó vào một chuỗi diễn biến, thay vì biến chúng thành toàn bộ lời giải.",
+      "sourceSegmentId": "ext-c1-r089-s08"
+    },
+    {
+      "surfaceForm": "interviewee",
+      "meaning": "người được phỏng vấn",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "An interviewer can listen badly before the interviewee has said a word, simply by making agreement the easiest entrance into the conversation.",
+      "exampleTranslation": "Người phỏng vấn có thể nghe kém từ trước khi người được hỏi nói một lời, chỉ bằng cách biến sự đồng ý thành lối vào dễ nhất của cuộc trò chuyện.",
+      "sourceSegmentId": "ext-c1-r089-s09"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r089-q01",
+      "prompt": "What is problematic about the opening statement?",
+      "options": [
+        {
+          "optionId": "ext-c1-r089-q01-o1",
+          "text": "It directly accuses the new organizer of intentionally excluding the volunteer."
+        },
+        {
+          "optionId": "ext-c1-r089-q01-o2",
+          "text": "It asks about disagreements before establishing that the volunteer has left."
+        },
+        {
+          "optionId": "ext-c1-r089-q01-o3",
+          "text": "It supplies a causal interpretation that the volunteer must first accept or correct."
+        },
+        {
+          "optionId": "ext-c1-r089-q01-o4",
+          "text": "It uses an unfamiliar term that the volunteer cannot explain in her own words."
+        }
+      ],
+      "correctOptionId": "ext-c1-r089-q01-o3",
+      "rationaleVi": "Câu mở đầu gán sẵn một cách giải thích, khiến người được hỏi phải xác nhận hoặc sửa nó trước khi kể."
+    },
+    {
+      "itemId": "ext-c1-r089-q02",
+      "prompt": "Why does the absence of a question mark fail to make the statement neutral?",
+      "options": [
+        {
+          "optionId": "ext-c1-r089-q02-o1",
+          "text": "Only direct questions allow interviewees to contradict an interviewer politely."
+        },
+        {
+          "optionId": "ext-c1-r089-q02-o2",
+          "text": "The interviewee regards every opening statement as a request for a complete chronology."
+        },
+        {
+          "optionId": "ext-c1-r089-q02-o3",
+          "text": "The interviewer has already published the interpretation before seeking a response."
+        },
+        {
+          "optionId": "ext-c1-r089-q02-o4",
+          "text": "A declaration can still structure what response is expected and which explanation seems available."
+        }
+      ],
+      "correctOptionId": "ext-c1-r089-q02-o4",
+      "rationaleVi": "Dạng câu trần thuật vẫn có thể dẫn dắt câu trả lời và giới hạn khung giải thích."
+    },
+    {
+      "itemId": "ext-c1-r089-q03",
+      "prompt": "What does restarting the interview improve?",
+      "options": [
+        {
+          "optionId": "ext-c1-r089-q03-o1",
+          "text": "The volunteer can develop the relationship among causes rather than answer a ready-made account."
+        },
+        {
+          "optionId": "ext-c1-r089-q03-o2",
+          "text": "The interviewer can avoid mentioning any conflict that occurred during the festival."
+        },
+        {
+          "optionId": "ext-c1-r089-q03-o3",
+          "text": "The volunteer is encouraged to describe disappointment in more dramatic language."
+        },
+        {
+          "optionId": "ext-c1-r089-q03-o4",
+          "text": "The interviewer can distinguish employment facts from the volunteer's less reliable memories."
+        }
+      ],
+      "correctOptionId": "ext-c1-r089-q03-o1",
+      "rationaleVi": "Câu hỏi mới mở chỗ cho cô tự kể quan hệ giữa các nguyên nhân, không phủ nhận rằng xung đột có tồn tại."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 213
+}

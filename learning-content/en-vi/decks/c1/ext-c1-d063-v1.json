@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-c1-d063",
+  "version": 1,
+  "level": "C1",
+  "title": "Speaking about Shared Remembrance",
+  "topicIds": [
+    "community"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-c1-d063-01",
+      "surfaceForm": "commemoration",
+      "meaning": "sự tưởng niệm",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The commemoration brought together people with very different memories.",
+      "exampleTranslation": "Buổi tưởng niệm quy tụ những người có ký ức rất khác nhau."
+    },
+    {
+      "entryId": "ext-c1-d063-02",
+      "surfaceForm": "observance",
+      "meaning": "việc thực hiện một nghi thức",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The observance required a common gesture rather than a public statement.",
+      "exampleTranslation": "Nghi thức đòi hỏi cử chỉ chung chứ không phải phát biểu công khai."
+    },
+    {
+      "entryId": "ext-c1-d063-03",
+      "surfaceForm": "solemn",
+      "meaning": "trang nghiêm",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The solemn setting did not erase the uncertainty people carried into it.",
+      "exampleTranslation": "Không gian trang nghiêm không xóa sự chưa chắc chắn mọi người mang theo."
+    },
+    {
+      "entryId": "ext-c1-d063-04",
+      "surfaceForm": "collective",
+      "meaning": "thuộc về tập thể",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "A collective action need not express an identical private feeling.",
+      "exampleTranslation": "Hành động tập thể không nhất thiết thể hiện cảm xúc riêng giống hệt nhau."
+    },
+    {
+      "entryId": "ext-c1-d063-05",
+      "surfaceForm": "unanimity",
+      "meaning": "sự nhất trí hoàn toàn",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The organizer mistook quiet participation for unanimity.",
+      "exampleTranslation": "Người tổ chức nhầm sự tham gia yên lặng thành nhất trí hoàn toàn."
+    },
+    {
+      "entryId": "ext-c1-d063-06",
+      "surfaceForm": "dissent",
+      "meaning": "sự bất đồng với ý kiến chung",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "There was room for dissent without requiring anyone to interrupt the ceremony.",
+      "exampleTranslation": "Vẫn có chỗ cho bất đồng mà không đòi ai ngắt nghi lễ."
+    },
+    {
+      "entryId": "ext-c1-d063-07",
+      "surfaceForm": "ambivalence",
+      "meaning": "trạng thái có tình cảm mâu thuẫn",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The speech acknowledged ambivalence without making it the event's central subject.",
+      "exampleTranslation": "Bài phát biểu ghi nhận cảm xúc mâu thuẫn mà không biến nó thành chủ đề chính."
+    },
+    {
+      "entryId": "ext-c1-d063-08",
+      "surfaceForm": "bereavement",
+      "meaning": "tình trạng đau buồn vì mất người thân",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The letter offered company during bereavement rather than an explanation of the loss.",
+      "exampleTranslation": "Lá thư đề nghị bầu bạn trong lúc đau buồn mất người thân thay vì giải thích sự mất mát."
+    },
+    {
+      "entryId": "ext-c1-d063-09",
+      "surfaceForm": "eulogy",
+      "meaning": "lời tưởng nhớ người đã mất",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The eulogy described a particular friendship without claiming to summarize every relationship.",
+      "exampleTranslation": "Lời tưởng nhớ mô tả một tình bạn cụ thể mà không tự nhận tóm tắt mọi mối quan hệ."
+    },
+    {
+      "entryId": "ext-c1-d063-10",
+      "surfaceForm": "idealization",
+      "meaning": "sự lý tưởng hóa",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Her affection did not depend on an idealization of the person she remembered.",
+      "exampleTranslation": "Tình thương của cô không phụ thuộc việc lý tưởng hóa người mình nhớ."
+    },
+    {
+      "entryId": "ext-c1-d063-11",
+      "surfaceForm": "partial",
+      "meaning": "không toàn diện",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The account was partial because the speaker knew only one period of his life.",
+      "exampleTranslation": "Lời kể không toàn diện vì người nói chỉ biết một giai đoạn trong đời ông."
+    },
+    {
+      "entryId": "ext-c1-d063-12",
+      "surfaceForm": "endorsement",
+      "meaning": "sự tán thành",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Attending the gathering was not an endorsement of every claim made during it.",
+      "exampleTranslation": "Dự buổi gặp không có nghĩa tán thành mọi nhận định được đưa ra trong đó."
+    },
+    {
+      "entryId": "ext-c1-d063-13",
+      "surfaceForm": "inward",
+      "meaning": "thuộc về suy nghĩ hoặc cảm xúc bên trong",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The outward stillness revealed little about their inward responses.",
+      "exampleTranslation": "Sự yên lặng bên ngoài cho thấy rất ít về phản ứng nội tâm của họ."
+    },
+    {
+      "entryId": "ext-c1-d063-14",
+      "surfaceForm": "articulate",
+      "meaning": "diễn đạt rõ bằng lời",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "She could not yet articulate what returning to the place meant.",
+      "exampleTranslation": "Cô chưa thể diễn đạt rõ việc trở lại nơi ấy có ý nghĩa gì."
+    },
+    {
+      "entryId": "ext-c1-d063-15",
+      "surfaceForm": "acknowledgment",
+      "meaning": "sự ghi nhận",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "A brief acknowledgment of the loss allowed the meeting to continue honestly.",
+      "exampleTranslation": "Một lời ghi nhận ngắn gọn về sự mất mát giúp buổi họp tiếp tục một cách chân thành."
+    },
+    {
+      "entryId": "ext-c1-d063-16",
+      "surfaceForm": "reticence",
+      "meaning": "sự dè dặt, ít bộc lộ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "His reticence was not evidence that the occasion meant nothing to him.",
+      "exampleTranslation": "Sự ít bộc lộ không chứng minh dịp ấy chẳng có ý nghĩa với anh."
+    },
+    {
+      "entryId": "ext-c1-d063-17",
+      "surfaceForm": "impose",
+      "meaning": "áp đặt",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "The speaker tried not to impose one emotional narrative on the whole room.",
+      "exampleTranslation": "Người nói cố không áp đặt một mạch cảm xúc cho cả phòng."
+    },
+    {
+      "entryId": "ext-c1-d063-18",
+      "surfaceForm": "dignity",
+      "meaning": "phẩm giá",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The simple arrangement allowed people to leave with dignity when they needed to.",
+      "exampleTranslation": "Cách sắp xếp đơn giản cho phép mọi người rời đi khi cần mà vẫn giữ được phẩm giá."
+    },
+    {
+      "entryId": "ext-c1-d063-19",
+      "surfaceForm": "consensus",
+      "meaning": "sự đồng thuận",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The shared silence created space without establishing a consensus about the past.",
+      "exampleTranslation": "Khoảng im lặng chung tạo không gian mà không xác lập đồng thuận về quá khứ."
+    },
+    {
+      "entryId": "ext-c1-d063-20",
+      "surfaceForm": "unfinished business",
+      "meaning": "việc hoặc vấn đề chưa được giải quyết",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "For some relatives, the anniversary revived unfinished business as well as affection.",
+      "exampleTranslation": "Với một số người thân, ngày giỗ khơi lại cả vấn đề chưa giải quyết lẫn tình thương."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}

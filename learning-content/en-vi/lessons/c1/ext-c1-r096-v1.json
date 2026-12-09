@@ -1,0 +1,223 @@
+{
+  "lessonId": "ext-c1-r096",
+  "version": 1,
+  "level": "C1",
+  "title": "The Island without a Printed North",
+  "descriptionVi": "Phân tích hệ quy chiếu không gian trong một tiểu thuyết hư cấu.",
+  "topicIds": [
+    "literature-and-perspective"
+  ],
+  "tier": "full",
+  "sourceText": "The map accompanying the fantasy novel contained an island, several paths, and names for its settlements, but no arrow indicating north. I initially treated the omission as a practical failure, turning the page around as though the correct orientation might become obvious from another angle. Within the story, however, travelers located themselves by a visible central ridge and spoke of moving toward the heights or down toward a particular shore. These directions were adequate for the journeys described, provided a traveler knew which slope they occupied and which features remained in view. They were not evidence that the island lacked geographical orientation, only that the narration did not organize every movement through the coordinates I expected. The missing arrow gradually made me attend to descriptions I might otherwise have reduced to positions on a familiar diagram. At one point, fog concealed the ridge and a confident guide became uncertain, revealing the conditions on which the apparently natural directions depended. The book did not replace one universal system with another; it let a local frame of reference work well and then showed where its usefulness weakened. I finished with a clearer sense that orientation is not the absence of a perspective, but an achievement made through reference points someone has learned to use.",
+  "segments": [
+    {
+      "segmentId": "ext-c1-r096-s01",
+      "startOffset": 0,
+      "endOffset": 136,
+      "text": "The map accompanying the fantasy novel contained an island, several paths, and names for its settlements, but no arrow indicating north.",
+      "translationVi": "Bản đồ đi kèm tiểu thuyết kỳ ảo có một hòn đảo, vài lối đi và tên các khu định cư, nhưng không có mũi tên chỉ hướng bắc."
+    },
+    {
+      "segmentId": "ext-c1-r096-s02",
+      "startOffset": 137,
+      "endOffset": 292,
+      "text": "I initially treated the omission as a practical failure, turning the page around as though the correct orientation might become obvious from another angle.",
+      "translationVi": "Ban đầu, tôi xem sự thiếu sót là lỗi thực tế và xoay trang như thể hướng đúng có thể hiện rõ khi nhìn từ góc khác."
+    },
+    {
+      "segmentId": "ext-c1-r096-s03",
+      "startOffset": 293,
+      "endOffset": 449,
+      "text": "Within the story, however, travelers located themselves by a visible central ridge and spoke of moving toward the heights or down toward a particular shore.",
+      "translationVi": "Nhưng trong truyện, người đi đường định vị bằng dãy núi giữa đảo có thể nhìn thấy, nói về việc đi về vùng cao hoặc xuống một bờ biển cụ thể."
+    },
+    {
+      "segmentId": "ext-c1-r096-s04",
+      "startOffset": 450,
+      "endOffset": 596,
+      "text": "These directions were adequate for the journeys described, provided a traveler knew which slope they occupied and which features remained in view.",
+      "translationVi": "Những chỉ dẫn ấy đủ cho các hành trình được kể, miễn người đi biết mình ở sườn nào và còn nhìn thấy các đặc điểm nào."
+    },
+    {
+      "segmentId": "ext-c1-r096-s05",
+      "startOffset": 597,
+      "endOffset": 760,
+      "text": "They were not evidence that the island lacked geographical orientation, only that the narration did not organize every movement through the coordinates I expected.",
+      "translationVi": "Chúng không chứng minh đảo không có phương hướng địa lý, mà chỉ cho thấy lời kể không tổ chức mọi chuyển động theo hệ tọa độ tôi chờ đợi."
+    },
+    {
+      "segmentId": "ext-c1-r096-s06",
+      "startOffset": 761,
+      "endOffset": 886,
+      "text": "The missing arrow gradually made me attend to descriptions I might otherwise have reduced to positions on a familiar diagram.",
+      "translationVi": "Mũi tên vắng mặt dần khiến tôi chú ý những miêu tả mà nếu không tôi có thể đã rút gọn thành vị trí trên một sơ đồ quen."
+    },
+    {
+      "segmentId": "ext-c1-r096-s07",
+      "startOffset": 887,
+      "endOffset": 1042,
+      "text": "At one point, fog concealed the ridge and a confident guide became uncertain, revealing the conditions on which the apparently natural directions depended.",
+      "translationVi": "Có lúc, sương che dãy núi và người dẫn đường tự tin trở nên không chắc, làm lộ những điều kiện mà hệ chỉ hướng có vẻ tự nhiên ấy phụ thuộc vào."
+    },
+    {
+      "segmentId": "ext-c1-r096-s08",
+      "startOffset": 1043,
+      "endOffset": 1193,
+      "text": "The book did not replace one universal system with another; it let a local frame of reference work well and then showed where its usefulness weakened.",
+      "translationVi": "Cuốn sách không thay một hệ phổ quát bằng hệ khác; nó để một hệ quy chiếu địa phương hoạt động tốt rồi chỉ ra nơi tính hữu ích suy giảm."
+    },
+    {
+      "segmentId": "ext-c1-r096-s09",
+      "startOffset": 1194,
+      "endOffset": 1356,
+      "text": "I finished with a clearer sense that orientation is not the absence of a perspective, but an achievement made through reference points someone has learned to use.",
+      "translationVi": "Đọc xong, tôi hiểu rõ hơn rằng định hướng không phải sự vắng mặt của điểm nhìn, mà là kết quả đạt được nhờ các mốc mà con người đã học cách sử dụng."
+    }
+  ],
+  "suggestedWords": [
+    {
+      "surfaceForm": "orientation",
+      "meaning": "sự định hướng",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "I initially treated the omission as a practical failure, turning the page around as though the correct orientation might become obvious from another angle.",
+      "exampleTranslation": "Ban đầu, tôi xem sự thiếu sót là lỗi thực tế và xoay trang như thể hướng đúng có thể hiện rõ khi nhìn từ góc khác.",
+      "sourceSegmentId": "ext-c1-r096-s02"
+    },
+    {
+      "surfaceForm": "ridge",
+      "meaning": "dãy hoặc sống núi",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Within the story, however, travelers located themselves by a visible central ridge and spoke of moving toward the heights or down toward a particular shore.",
+      "exampleTranslation": "Nhưng trong truyện, người đi đường định vị bằng dãy núi giữa đảo có thể nhìn thấy, nói về việc đi về vùng cao hoặc xuống một bờ biển cụ thể.",
+      "sourceSegmentId": "ext-c1-r096-s03"
+    },
+    {
+      "surfaceForm": "slope",
+      "meaning": "sườn dốc",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "These directions were adequate for the journeys described, provided a traveler knew which slope they occupied and which features remained in view.",
+      "exampleTranslation": "Những chỉ dẫn ấy đủ cho các hành trình được kể, miễn người đi biết mình ở sườn nào và còn nhìn thấy các đặc điểm nào.",
+      "sourceSegmentId": "ext-c1-r096-s04"
+    },
+    {
+      "surfaceForm": "coordinates",
+      "meaning": "các tọa độ",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "They were not evidence that the island lacked geographical orientation, only that the narration did not organize every movement through the coordinates I expected.",
+      "exampleTranslation": "Chúng không chứng minh đảo không có phương hướng địa lý, mà chỉ cho thấy lời kể không tổ chức mọi chuyển động theo hệ tọa độ tôi chờ đợi.",
+      "sourceSegmentId": "ext-c1-r096-s05"
+    },
+    {
+      "surfaceForm": "concealed",
+      "meaning": "che khuất",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "At one point, fog concealed the ridge and a confident guide became uncertain, revealing the conditions on which the apparently natural directions depended.",
+      "exampleTranslation": "Có lúc, sương che dãy núi và người dẫn đường tự tin trở nên không chắc, làm lộ những điều kiện mà hệ chỉ hướng có vẻ tự nhiên ấy phụ thuộc vào.",
+      "sourceSegmentId": "ext-c1-r096-s07"
+    },
+    {
+      "surfaceForm": "frame of reference",
+      "meaning": "hệ quy chiếu",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "The book did not replace one universal system with another; it let a local frame of reference work well and then showed where its usefulness weakened.",
+      "exampleTranslation": "Cuốn sách không thay một hệ phổ quát bằng hệ khác; nó để một hệ quy chiếu địa phương hoạt động tốt rồi chỉ ra nơi tính hữu ích suy giảm.",
+      "sourceSegmentId": "ext-c1-r096-s08"
+    }
+  ],
+  "quiz": [
+    {
+      "itemId": "ext-c1-r096-q01",
+      "prompt": "What does the reader initially assume?",
+      "options": [
+        {
+          "optionId": "ext-c1-r096-q01-o1",
+          "text": "The island's paths should be shown in the same order as the journeys in the story."
+        },
+        {
+          "optionId": "ext-c1-r096-q01-o2",
+          "text": "A usable map must organize the island through the orientation the reader expects."
+        },
+        {
+          "optionId": "ext-c1-r096-q01-o3",
+          "text": "A central ridge prevents travelers from reaching settlements on different shores."
+        },
+        {
+          "optionId": "ext-c1-r096-q01-o4",
+          "text": "The settlements have been named differently on the map and in the narration."
+        }
+      ],
+      "correctOptionId": "ext-c1-r096-q01-o2",
+      "rationaleVi": "Người đọc mặc nhiên lấy cách định hướng quen của mình làm điều kiện cho bản đồ dùng được."
+    },
+    {
+      "itemId": "ext-c1-r096-q02",
+      "prompt": "What does the fog episode demonstrate?",
+      "options": [
+        {
+          "optionId": "ext-c1-r096-q02-o1",
+          "text": "The guide has misunderstood which shore the travelers originally intended to reach."
+        },
+        {
+          "optionId": "ext-c1-r096-q02-o2",
+          "text": "The novelist eventually accepts that the island requires a printed northern arrow."
+        },
+        {
+          "optionId": "ext-c1-r096-q02-o3",
+          "text": "The local directions depend on reference points that are not always available."
+        },
+        {
+          "optionId": "ext-c1-r096-q02-o4",
+          "text": "The earlier journeys could not have happened using the directions described."
+        }
+      ],
+      "correctOptionId": "ext-c1-r096-q02-o3",
+      "rationaleVi": "Sương làm mất mốc thị giác, cho thấy hệ địa phương cũng có điều kiện sử dụng chứ không tự nhiên đúng mọi lúc."
+    },
+    {
+      "itemId": "ext-c1-r096-q03",
+      "prompt": "What conclusion does the reviewer draw?",
+      "options": [
+        {
+          "optionId": "ext-c1-r096-q03-o1",
+          "text": "Local systems become useful only after they are converted into standard coordinates."
+        },
+        {
+          "optionId": "ext-c1-r096-q03-o2",
+          "text": "Maps without a northern arrow are preferable for imaginative journeys."
+        },
+        {
+          "optionId": "ext-c1-r096-q03-o3",
+          "text": "A system's limitations show that its earlier successful use was an illusion."
+        },
+        {
+          "optionId": "ext-c1-r096-q03-o4",
+          "text": "Orientation is achieved through learned reference points rather than through a perspective-free view."
+        }
+      ],
+      "correctOptionId": "ext-c1-r096-q03-o4",
+      "rationaleVi": "Kết bài nhìn định hướng như việc dùng những mốc đã học, không phải góc nhìn tuyệt đối không có điều kiện."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root/author_a1",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  },
+  "audio": null,
+  "wordCount": 212
+}

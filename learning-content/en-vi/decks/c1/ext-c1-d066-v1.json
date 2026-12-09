@@ -1,0 +1,206 @@
+{
+  "deckId": "ext-c1-d066",
+  "version": 1,
+  "level": "C1",
+  "title": "Judging Evidence before Knowing the Outcome",
+  "topicIds": [
+    "education"
+  ],
+  "tier": "full",
+  "entries": [
+    {
+      "entryId": "ext-c1-d066-01",
+      "surfaceForm": "hindsight",
+      "meaning": "sự nhìn lại khi đã biết kết quả",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "Hindsight made the uncertain warning appear more decisive than it had been.",
+      "exampleTranslation": "Khi đã biết kết quả, người ta thấy cảnh báo chưa chắc chắn có vẻ mang tính quyết định hơn lúc trước."
+    },
+    {
+      "entryId": "ext-c1-d066-02",
+      "surfaceForm": "contingent",
+      "meaning": "phụ thuộc điều kiện có thể khác đi",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The success was contingent on several events outside the team's control.",
+      "exampleTranslation": "Thành công phụ thuộc vài sự kiện ngoài tầm kiểm soát của nhóm."
+    },
+    {
+      "entryId": "ext-c1-d066-03",
+      "surfaceForm": "retrospective",
+      "meaning": "nhìn lại từ thời điểm sau",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "A retrospective account can make an improvised response sound planned.",
+      "exampleTranslation": "Lời kể nhìn lại có thể khiến phản ứng ứng biến nghe như đã được tính trước."
+    },
+    {
+      "entryId": "ext-c1-d066-04",
+      "surfaceForm": "prospective",
+      "meaning": "hướng tới tương lai trước khi việc xảy ra",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The prospective assessment listed risks before anyone knew the result.",
+      "exampleTranslation": "Bản đánh giá trước sự việc liệt kê rủi ro khi chưa ai biết kết quả."
+    },
+    {
+      "entryId": "ext-c1-d066-05",
+      "surfaceForm": "plausibility",
+      "meaning": "mức độ có vẻ hợp lý",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The plausibility of the explanation did not depend on its eventual success.",
+      "exampleTranslation": "Mức hợp lý của lời giải thích không phụ thuộc thành công sau cùng."
+    },
+    {
+      "entryId": "ext-c1-d066-06",
+      "surfaceForm": "causation",
+      "meaning": "quan hệ nhân quả",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The sequence suggested a connection but did not establish causation.",
+      "exampleTranslation": "Trình tự gợi mối liên hệ nhưng chưa xác lập quan hệ nhân quả."
+    },
+    {
+      "entryId": "ext-c1-d066-07",
+      "surfaceForm": "confounding factor",
+      "meaning": "yếu tố làm khó tách biệt nguyên nhân",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "A change in attendance was a confounding factor in the comparison.",
+      "exampleTranslation": "Thay đổi số người tham dự là yếu tố gây nhiễu trong phép so sánh."
+    },
+    {
+      "entryId": "ext-c1-d066-08",
+      "surfaceForm": "counterfactual",
+      "meaning": "tình huống giả định khác điều thực sự xảy ra",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The counterfactual asked what might have happened if the warning had been ignored.",
+      "exampleTranslation": "Tình huống giả định đặt câu hỏi điều gì có thể xảy ra nếu cảnh báo bị bỏ qua."
+    },
+    {
+      "entryId": "ext-c1-d066-09",
+      "surfaceForm": "robust",
+      "meaning": "vững trước thay đổi hoặc thử thách",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "The conclusion was less robust once we considered the missing observations.",
+      "exampleTranslation": "Kết luận kém vững hơn khi chúng tôi xét những quan sát còn thiếu."
+    },
+    {
+      "entryId": "ext-c1-d066-10",
+      "surfaceForm": "provisional",
+      "meaning": "tạm thời, có thể sửa khi có thêm thông tin",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "We kept the explanation provisional while checking the dates.",
+      "exampleTranslation": "Chúng tôi giữ lời giải thích ở mức tạm thời trong lúc kiểm tra ngày."
+    },
+    {
+      "entryId": "ext-c1-d066-11",
+      "surfaceForm": "corroboration",
+      "meaning": "bằng chứng bổ sung xác nhận",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The second account offered corroboration for only part of the claim.",
+      "exampleTranslation": "Lời kể thứ hai chỉ cung cấp bằng chứng xác nhận một phần nhận định."
+    },
+    {
+      "entryId": "ext-c1-d066-12",
+      "surfaceForm": "inference",
+      "meaning": "kết luận suy ra từ dữ kiện",
+      "type": "word",
+      "partOfSpeech": "noun",
+      "example": "The inference went beyond what the short note could support.",
+      "exampleTranslation": "Suy luận vượt quá điều ghi chú ngắn có thể làm căn cứ."
+    },
+    {
+      "entryId": "ext-c1-d066-13",
+      "surfaceForm": "underlying assumption",
+      "meaning": "giả định nền tảng",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "The underlying assumption was that both groups had equal chances to observe.",
+      "exampleTranslation": "Giả định nền tảng là hai nhóm có cơ hội quan sát ngang nhau."
+    },
+    {
+      "entryId": "ext-c1-d066-14",
+      "surfaceForm": "explanatory power",
+      "meaning": "khả năng giải thích",
+      "type": "phrase",
+      "partOfSpeech": "noun phrase",
+      "example": "The theory lost explanatory power when it required a new exception for every case.",
+      "exampleTranslation": "Lý thuyết giảm khả năng giải thích khi mỗi trường hợp đều cần thêm ngoại lệ mới."
+    },
+    {
+      "entryId": "ext-c1-d066-15",
+      "surfaceForm": "unwarranted",
+      "meaning": "không có đủ căn cứ",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "Her certainty was unwarranted, even though the prediction happened to be right.",
+      "exampleTranslation": "Sự chắc chắn của cô thiếu căn cứ dù dự đoán tình cờ đúng."
+    },
+    {
+      "entryId": "ext-c1-d066-16",
+      "surfaceForm": "fallible",
+      "meaning": "có thể mắc sai lầm",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "A fallible judgment can still be reasonable given the evidence available.",
+      "exampleTranslation": "Phán đoán có thể sai vẫn có thể hợp lý với bằng chứng sẵn có."
+    },
+    {
+      "entryId": "ext-c1-d066-17",
+      "surfaceForm": "disconfirm",
+      "meaning": "đưa bằng chứng bác lại",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "We looked for observations that could disconfirm our favored explanation.",
+      "exampleTranslation": "Chúng tôi tìm những quan sát có thể bác lại lời giải thích mình ưa thích."
+    },
+    {
+      "entryId": "ext-c1-d066-18",
+      "surfaceForm": "conflate",
+      "meaning": "đánh đồng những điều khác nhau",
+      "type": "word",
+      "partOfSpeech": "verb",
+      "example": "Do not conflate a fortunate outcome with a careful decision.",
+      "exampleTranslation": "Đừng đánh đồng kết quả may mắn với quyết định cẩn trọng."
+    },
+    {
+      "entryId": "ext-c1-d066-19",
+      "surfaceForm": "probabilistic",
+      "meaning": "dựa trên khả năng xảy ra thay vì sự chắc chắn",
+      "type": "word",
+      "partOfSpeech": "adjective",
+      "example": "A probabilistic statement leaves room for an outcome that does not occur most often.",
+      "exampleTranslation": "Nhận định theo xác suất vẫn chừa chỗ cho kết quả không phải thường gặp nhất."
+    },
+    {
+      "entryId": "ext-c1-d066-20",
+      "surfaceForm": "on the evidence available",
+      "meaning": "dựa trên bằng chứng đang có",
+      "type": "phrase",
+      "partOfSpeech": "adverbial phrase",
+      "example": "On the evidence available, both interpretations deserved further consideration.",
+      "exampleTranslation": "Dựa trên bằng chứng đang có, cả hai cách diễn giải đều đáng được xét thêm."
+    }
+  ],
+  "provenance": {
+    "sourceType": "original-gstudy-draft",
+    "authoringMethod": "AI-assisted original writing",
+    "sourceName": "GStudy original learning content",
+    "referenceUrl": null,
+    "attribution": "Original AI-assisted educational draft",
+    "license": "User-authorized public distribution after editorial approval, confirmed 2026-12-09. No standard open-source license or unrestricted third-party reuse is granted.",
+    "rightsStatus": "confirmed",
+    "reviewStatus": "approved",
+    "reviewedAt": "2026-12-09",
+    "reviewer": "/root",
+    "humanReview": "not-performed; user permits AI review",
+    "releaseEligible": true
+  }
+}
