@@ -7,7 +7,7 @@ const root=fileURLToPath(new URL('../',import.meta.url));
 const read=p=>fs.readFileSync(path.join(root,p));
 export function build(config,bytes,previous=null){
   assert.equal(config.schemaVersion,1);
-  assert(Number.isSafeInteger(config.revision)&&config.revision>0);
+
   assert.deepEqual(Object.keys(config.app).sort(),['android','ios']);
   for(const a of Object.values(config.app)){
     if(a===null)continue;
@@ -33,10 +33,11 @@ export function build(config,bytes,previous=null){
   assert(!c.internalOnly&&c.releaseEligible!==false);
   assert(/^\d+\.\d+\.\d+$/.test(c.catalogVersion));
   assert(Array.isArray(c.lessons)&&Array.isArray(c.decks));
-  const result={schemaVersion:1,revision:config.revision,app:config.app,learningContent:{path:'learning-content/en-vi/catalog.json',catalogVersion:c.catalogVersion,byteLength:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex'),lessonCount:c.lessons.length,deckCount:c.decks.length},announcements:config.announcements};
+  const result={schemaVersion:1,revision:previous?.revision??1,app:config.app,learningContent:{path:'learning-content/en-vi/catalog.json',catalogVersion:c.catalogVersion,byteLength:bytes.length,sha256:createHash('sha256').update(bytes).digest('hex'),lessonCount:c.lessons.length,deckCount:c.decks.length},announcements:config.announcements};
   if(previous){
-    assert(result.revision>=previous.revision);
-    if(JSON.stringify(result)!==JSON.stringify(previous))assert(result.revision>previous.revision,'Increment revision');
+    assert(Number.isSafeInteger(previous.revision)&&previous.revision>0);
+    if(JSON.stringify(result)!==JSON.stringify(previous))result.revision++;
+    assert(Number.isSafeInteger(result.revision));
   }
   return result;
 }

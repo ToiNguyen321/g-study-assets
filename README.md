@@ -27,4 +27,4 @@ Tiến độ thực tế được lưu cục bộ trong `reports/progress.json` 
 
 ## Remote updates
 
-`npm run build:updates` sinh manifest từ config và catalog public. Tăng revision trước thay đổi, chạy `npm run check:updates` và gate hiện có. Xem [quy trình](docs/CONTENT_WORKFLOW.md). CI không tự phát hành.
+`npm run build:updates` sinh manifest từ config và catalog public. Revision tự tăng khi metadata thay đổi; chạy `npm run check:updates` và gate hiện có. Xem [quy trình](docs/CONTENT_WORKFLOW.md). CI trên main tự sinh và commit metadata public đã qua validation; không tự duyệt học liệu.
