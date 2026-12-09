@@ -1,5 +1,15 @@
 # Quy trình biên soạn và phát hành
 
+## Quy trình hiện hành: sửa và phát hành theo lô nhỏ
+
+1. Đọc `reports/progress.json` và `reports/review-state.json`; không duyệt lại file có checksum đã PASS.
+2. Chỉ xử lý mục bị báo lỗi hoặc có thay đổi. Sửa trực tiếp JSON và đồng bộ nguồn biên soạn nếu có. Plugin chỉ dùng cho chỗ khó, không gọi lại toàn kho.
+3. Đọc lại phần sửa cùng ngữ cảnh, đáp án và ví dụ liên quan. Cập nhật một receipt ngắn với checksum cuối; không tạo hàng đợi chứa bản sao học liệu hoặc lưu phản hồi plugin dài.
+4. Chạy validation, kiểm tra receipt và build catalog một lượt. Mục chưa đạt giữ nội bộ; xóa mục vô nghĩa hoặc trùng cốt theo registry.
+5. Người dùng đã cho phép public sau PASS ngày2026-12-09. Chuyển mục đạt vào `learning-content/en-vi`, ghi đúng quyền public được cấp, không tự gán CC/MIT hay quyền tái sử dụng không được cấp. Push từ checkout `main` sạch, không push lịch sử nhánh nội bộ.
+
+Báo cáo vận hành chỉ cần tiến độ và danh sách lỗi còn lại. Các receipt checksum hiện có phục vụ tránh kiểm duyệt lặp. Hai pack gốc và repository app vẫn giữ nguyên.
+
 ## Data contract
 
 `schemas/lesson.schema.json` và `schemas/deck.schema.json` mô tả JSON độc lập tương thích trường dữ liệu của `starter-draft.json` và `full-draft.json`. Hai pack gốc và repository app chỉ được đọc. `schemas/legacy-inventory.json` lưu ID và fingerprint của 30 bài/10 bộ cũ, không sao chép nội dung gốc. SHA-256 của hai pack giúp kiểm tra lại nguồn đối chiếu.
@@ -42,7 +52,7 @@ Catalog nội bộ: `drafts/learning-content/en-vi/catalog.json`, có `internalO
 
 ## Quyền và Git
 
-Khi chưa có xác nhận của chủ sở hữu: `license: null`, `rightsStatus: pending-owner-confirmation`, `releaseEligible: false`. Không suy diễn quyền từ yêu cầu biên soạn hoặc AI review. Không tự chọn CC0, CC-BY hoặc giấy phép khác. Chỉ đưa học liệu đã xác nhận quyền/license và đã review vào public tree.
+Đối với nội dung chưa được người dùng cấp quyền: `license: null`, `rightsStatus: pending-owner-confirmation`, `releaseEligible: false`. Không suy diễn quyền từ yêu cầu biên soạn hoặc AI review. Không tự chọn CC0, CC-BY hoặc giấy phép khác. Chỉ đưa học liệu đã xác nhận quyền/license và đã review vào public tree.
 
 **Không push draft, catalog nội bộ, script tác giả chứa nội dung, hoặc báo cáo biên tập có trích nội dung lên GitHub Public.** Thư mục `drafts` trong một repository public vẫn public. Nội dung local có thể được commit để bảo toàn công việc, nhưng commit đó và mọi descendant phải được giữ local cho đến khi có quy trình phát hành hợp lệ. Xóa file ở commit sau không xóa nội dung trong lịch sử trước đó.
 
