@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": 2,
+  "revision": 3,
   "app": {
     "ios": null,
     "android": null
@@ -11,7 +11,86 @@
     "byteLength": 22555,
     "sha256": "6c39511f1117f3e662b8280397ef4c50ae4720a14533757ed4080896313c885a",
     "lessonCount": 20,
-    "deckCount": 30
+    "deckCount": 30,
+    "packs": [
+      {
+        "id": "a1-deck-5bbbb6430c313945b5509d972f6535ab56b73bc002a14379bed07cda344e548d",
+        "level": "A1",
+        "kind": "deck",
+        "path": "learning-content/en-vi/packs/a1-deck-5bbbb6430c313945b5509d972f6535ab56b73bc002a14379bed07cda344e548d.json.gz",
+        "byteLength": 9347,
+        "sha256": "5bbbb6430c313945b5509d972f6535ab56b73bc002a14379bed07cda344e548d",
+        "uncompressedByteLength": 44838,
+        "itemCount": 5,
+        "catalogSha256": "6c39511f1117f3e662b8280397ef4c50ae4720a14533757ed4080896313c885a"
+      },
+      {
+        "id": "a2-deck-441f8eed3e95c8939cbc0308356261830f54f037760751c99611f9bdb4542efd",
+        "level": "A2",
+        "kind": "deck",
+        "path": "learning-content/en-vi/packs/a2-deck-441f8eed3e95c8939cbc0308356261830f54f037760751c99611f9bdb4542efd.json.gz",
+        "byteLength": 10695,
+        "sha256": "441f8eed3e95c8939cbc0308356261830f54f037760751c99611f9bdb4542efd",
+        "uncompressedByteLength": 47978,
+        "itemCount": 5,
+        "catalogSha256": "6c39511f1117f3e662b8280397ef4c50ae4720a14533757ed4080896313c885a"
+      },
+      {
+        "id": "b1-deck-b4b1d1a159bd82bec58194d797e00c351badfbc4478171a71d3cbf6cecf6baec",
+        "level": "B1",
+        "kind": "deck",
+        "path": "learning-content/en-vi/packs/b1-deck-b4b1d1a159bd82bec58194d797e00c351badfbc4478171a71d3cbf6cecf6baec.json.gz",
+        "byteLength": 10244,
+        "sha256": "b4b1d1a159bd82bec58194d797e00c351badfbc4478171a71d3cbf6cecf6baec",
+        "uncompressedByteLength": 46506,
+        "itemCount": 5,
+        "catalogSha256": "6c39511f1117f3e662b8280397ef4c50ae4720a14533757ed4080896313c885a"
+      },
+      {
+        "id": "b2-deck-b08a1bd5677a4a953b5d47e08c11aba5c2bf9c99817a4c4a5a9e9d8d58ef0f08",
+        "level": "B2",
+        "kind": "deck",
+        "path": "learning-content/en-vi/packs/b2-deck-b08a1bd5677a4a953b5d47e08c11aba5c2bf9c99817a4c4a5a9e9d8d58ef0f08.json.gz",
+        "byteLength": 13108,
+        "sha256": "b08a1bd5677a4a953b5d47e08c11aba5c2bf9c99817a4c4a5a9e9d8d58ef0f08",
+        "uncompressedByteLength": 52370,
+        "itemCount": 5,
+        "catalogSha256": "6c39511f1117f3e662b8280397ef4c50ae4720a14533757ed4080896313c885a"
+      },
+      {
+        "id": "c1-lesson-b415602f1ef8bbd2b2cab60a9b4bcbba59a506be2beb021b3fe6485fd0c6e776",
+        "level": "C1",
+        "kind": "lesson",
+        "path": "learning-content/en-vi/packs/c1-lesson-b415602f1ef8bbd2b2cab60a9b4bcbba59a506be2beb021b3fe6485fd0c6e776.json.gz",
+        "byteLength": 91547,
+        "sha256": "b415602f1ef8bbd2b2cab60a9b4bcbba59a506be2beb021b3fe6485fd0c6e776",
+        "uncompressedByteLength": 356731,
+        "itemCount": 20,
+        "catalogSha256": "6c39511f1117f3e662b8280397ef4c50ae4720a14533757ed4080896313c885a"
+      },
+      {
+        "id": "c1-deck-44dd43c4f90fed7019d322a27c73464498e0707e3ded50047c893f2b8fe110d3",
+        "level": "C1",
+        "kind": "deck",
+        "path": "learning-content/en-vi/packs/c1-deck-44dd43c4f90fed7019d322a27c73464498e0707e3ded50047c893f2b8fe110d3.json.gz",
+        "byteLength": 30208,
+        "sha256": "44dd43c4f90fed7019d322a27c73464498e0707e3ded50047c893f2b8fe110d3",
+        "uncompressedByteLength": 122029,
+        "itemCount": 10,
+        "catalogSha256": "6c39511f1117f3e662b8280397ef4c50ae4720a14533757ed4080896313c885a"
+      },
+      {
+        "id": "all-all-3b20eef577b9bd32b21b967c646014534ec7852d71ce5f90ecfeb066e987a2af",
+        "level": "all",
+        "kind": "all",
+        "path": "learning-content/en-vi/packs/all-all-3b20eef577b9bd32b21b967c646014534ec7852d71ce5f90ecfeb066e987a2af.json.gz",
+        "byteLength": 155369,
+        "sha256": "3b20eef577b9bd32b21b967c646014534ec7852d71ce5f90ecfeb066e987a2af",
+        "uncompressedByteLength": 670297,
+        "itemCount": 50,
+        "catalogSha256": "6c39511f1117f3e662b8280397ef4c50ae4720a14533757ed4080896313c885a"
+      }
+    ]
   },
   "announcements": []
 }

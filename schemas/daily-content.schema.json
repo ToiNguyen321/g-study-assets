@@ -1,0 +1,115 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Daily English pack",
+  "type": "object",
+  "required": [
+    "schemaVersion",
+    "version",
+    "items"
+  ],
+  "properties": {
+    "schemaVersion": {
+      "const": 1
+    },
+    "version": {
+      "type": "integer",
+      "minimum": 1
+    },
+    "items": {
+      "type": "array",
+      "minItems": 1,
+      "maxItems": 5000,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "version",
+          "type",
+          "level",
+          "text",
+          "translation",
+          "enabled",
+          "provenance"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-zA-Z0-9][a-zA-Z0-9._-]*$",
+            "maxLength": 100
+          },
+          "version": {
+            "type": "integer",
+            "minimum": 1
+          },
+          "type": {
+            "enum": [
+              "motivation",
+              "humor",
+              "life",
+              "expression",
+              "learning-tip"
+            ]
+          },
+          "level": {
+            "enum": [
+              "A1",
+              "A2",
+              "B1",
+              "B2",
+              "C1",
+              null
+            ]
+          },
+          "text": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "translation": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 500
+          },
+          "enabled": {
+            "type": "boolean"
+          },
+          "displayDate": {
+            "type": "string",
+            "format": "date"
+          },
+          "provenance": {
+            "type": "object",
+            "required": [
+              "sourceName",
+              "attribution",
+              "authoringMethod",
+              "rightsStatus",
+              "reviewStatus",
+              "reviewer",
+              "reviewedAt",
+              "releaseEligible",
+              "vietnamLegalContent"
+            ],
+            "properties": {
+              "rightsStatus": {
+                "const": "confirmed"
+              },
+              "reviewStatus": {
+                "enum": [
+                  "ai-reviewed",
+                  "approved"
+                ]
+              },
+              "releaseEligible": {
+                "const": true
+              },
+              "vietnamLegalContent": {
+                "const": "passed"
+              }
+            }
+          }
+        }
+      }
+    }
+  }
+}

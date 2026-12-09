@@ -10,7 +10,11 @@
     "check:public-push": "node scripts/check-public-push.mjs --range origin/main..HEAD",
     "check:reviews": "node scripts/check-reviews.mjs",
     "build:updates": "node scripts/build-update-manifest.mjs",
-    "check:updates": "node scripts/build-update-manifest.mjs --check"
+    "check:updates": "node scripts/build-update-manifest.mjs --check",
+    "build:packs": "node scripts/build-learning-packs.mjs",
+    "check:packs": "node scripts/build-learning-packs.mjs --check",
+    "build:daily": "node scripts/build-daily-content.mjs",
+    "check:daily": "node scripts/build-daily-content.mjs --check"
   },
   "engines": {
     "node": ">=22"

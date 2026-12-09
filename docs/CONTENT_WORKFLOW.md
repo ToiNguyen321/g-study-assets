@@ -94,3 +94,22 @@ Hook chặn drafts, scripts/authoring, reports và file public chưa có quyền
 App đọc `updates/manifest.json` qua HTTPS raw.githubusercontent.com/ToiNguyen321/g-study-assets/main/ (Pages chỉ dùng nếu đã xác minh deploy). `updates/config.json` là input biên tập; manifest là output. App iOS/Android độc lập, null nghĩa chưa công bố; khi Store khả dụng điền latestVersion/latestBuild (build tăng đơn điệu theo platform). Announcement ID ổn định, kind news/app/learning-content, publishedAt, vi/en title/message; chỉ text, không URL tùy ý. App map kind tới route an toàn. Không đưa draft hoặc dữ liệu cá nhân vào manifest.
 
 Sau build catalog public theo quy trình quyền hiện có, chạy npm run build:updates, npm run check:updates, npm test, npm run validate. Manifest chứa SHA-256/byteLength của catalog và số lesson/deck; tải từng mục theo descriptor hiện có. Catalog public tự tăng patch version khi nội dung thay đổi; manifest tự tăng revision khi metadata thay đổi. Không sửa byte của lesson/deck version đã public. Phát hành sau phê duyệt; kiểm tra endpoint và hash thực tế sau deploy. CI kiểm tra PR; main tự build và commit đúng hai file metadata sau validation, không tự duyệt hoặc chuyển draft. HTTPS và hash bảo vệ integrity, chưa có chữ ký số độc lập. App giữ cache hợp lệ khi lỗi hoặc deploy chưa đồng bộ; không xóa dữ liệu đã tải khi mục biến mất. Không tự chuyển model/từ điển sang remote catalog.
+
+## Pack text offline — T30
+
+`npm run build:updates` tái sử dụng catalog public hiện có, sinh thêm gzip pack deterministic rồi mới ghi manifest. `npm run check:updates` chỉ kiểm tra, không tạo file thiếu. Có thể chạy riêng `npm run build:packs` / `npm run check:packs`. Không đọc draft để tạo pack; từng payload phải đạt validator/quyền, khớp ID/version/level/bytes/SHA trong catalog. Không sửa schema lesson/deck.
+
+Manifest schema 1 có optional `learningContent.packs`: descriptor gồm id, level (A1–C1/all), kind (lesson/deck/all), path relative root, byteLength, sha256, uncompressedByteLength, itemCount, catalogSha256. App cũ có thể bỏ qua optional field. Pack chỉ gồm level × kind không rỗng và một toàn kho; không tạo tổ hợp chủ đề. Path `learning-content/en-vi/packs/<level>-<kind>-<sha256>.json.gz` bất biến; giữ artifact cũ, không ghi đè hoặc tự xóa file đã phát hành.
+
+Envelope UTF-8 JSON schemaVersion=1, items [{kind,id,version,payloadBase64}]. Mỗi item một dòng, header `{"schemaVersion":1,"items":[` và footer `]}`; newline LF. PayloadBase64 mã hóa đúng bytes JSON gốc (bao gồm newline), không stringify lại payload. Thứ tự kind/id ổn định; gzip level 9; build lặp cùng input phải ra cùng bytes. Cap generator 32 MiB nén/128 MiB output; chưa coi đó là bằng chứng app đạt peak RAM/disk trên thiết bị.
+
+CI kiểm tra nội dung/quyền, pack và manifest trước bước commit allowlist metadata/pack. Chỉ đưa các thay đổi này lên main qua quy trình phát hành đã được chủ dự án cho phép; tạo file local hoặc test PASS không tự cấp quyền push/publish. Pack phải tồn tại trước metadata tham chiếu tới nó.
+
+
+## Daily English — T30.08
+
+`daily-content/en-vi/seed.json` hiện có 16 câu mẫu nguyên bản theo yêu cầu chủ dự án, không phải bộ 100 câu đã hiệu chuẩn. Không trích dẫn tác giả. Đã đọc EN/VI: chủ đề học/ngày thường trung tính, không phát hiện nội dung thuộc diện loại. Provenance ghi self-review; không nhận review độc lập hay release approval. Thay seed bằng dữ liệu chuẩn sau này; tăng version khi bytes thay đổi.
+
+`build:updates` gọi `build-daily-content.mjs`: validate schema 1, enum/level/length, ID/date unique, ngày lịch thật, provenance/quyền/review/vietnamLegalContent trước sinh JSON deterministic. Cap 2 MiB/5000 câu/500 UTF-16 mỗi text. Artifact `daily-content/en-vi/v<version>-<sha256>.json` bất biến; không ghi đè version đã có, giữ artifact cũ. Không seed thì manifest cũ vẫn hợp lệ, không tạo descriptor giả. Optional `dailyContent` chứa schemaVersion/version/path/byteLength/sha256/itemCount; metadata chỉ trỏ file đã tồn tại. `check:updates`/`check:daily` không tạo file thiếu. CI chỉ commit allowlist pack đã validate. Không tự publish khi tạo local.
+
+App bundle cùng 16 câu mẫu, chọn offline theo ngày local và level; snapshot hôm nay không đổi khi pack cập nhật. Chủ dự án quyết định 09/12/2026: tự cập nhật nhẹ khi có mạng (kể cả cellular), không có công tắc cập nhật; lesson/deck không tự tải. Không tạo card/FSRS hoặc streak.
