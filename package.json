@@ -8,7 +8,9 @@
     "build": "node scripts/build-catalog.mjs",
     "build:internal": "node scripts/build-catalog.mjs --internal",
     "check:public-push": "node scripts/check-public-push.mjs --range origin/main..HEAD",
-    "check:reviews": "node scripts/check-reviews.mjs"
+    "check:reviews": "node scripts/check-reviews.mjs",
+    "build:updates": "node scripts/build-update-manifest.mjs",
+    "check:updates": "node scripts/build-update-manifest.mjs --check"
   },
   "engines": {
     "node": ">=22"

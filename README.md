@@ -24,3 +24,7 @@ Node.js 22+, không cần cài dependency. `npm test` chạy kiểm thử; `npm 
 Học liệu chưa xác nhận quyền chỉ lưu cục bộ, kể cả thư mục drafts, catalog nội bộ và script tác giả chứa nội dung. Không push các file này lên GitHub Public. AI review được chấp nhận nhưng không thay thế xác nhận quyền phân phối. Catalog public chỉ chứa học liệu đủ điều kiện phát hành. Công cụ kiểm tra lịch sử outbound: `npm run check:public-push`.
 
 Tiến độ thực tế được lưu cục bộ trong `reports/progress.json` khi chạy `node scripts/update-progress.mjs`. Mục tiêu mở rộng là 1.000 bài đọc và 500 bộ từ; mốc ưu tiên đầu tiên là 100 bài và 100 bộ. Không tính 30 bài/10 bộ gốc hoặc draft có sẵn vào số lượng biên soạn mới.
+
+## Remote updates
+
+`npm run build:updates` sinh manifest từ config và catalog public. Tăng revision trước thay đổi, chạy `npm run check:updates` và gate hiện có. Xem [quy trình](docs/CONTENT_WORKFLOW.md). CI không tự phát hành.
