@@ -1,6 +1,6 @@
-# GStudy Assets
+# GStudy English Assets
 
-Kho tài nguyên tập trung của GStudy.
+Kho tài nguyên tập trung của GStudy English.
 
 ## Cấu trúc dự kiến
 
