@@ -3,8 +3,8 @@
 Public pages generated from the legal content bundled in GStudy English.
 
 - [Privacy policy](privacy.html)
+- [Data deletion instructions and requests](delete-data.html)
 - [Terms of use](terms.html)
-- [Copyright and licenses](copyright.html)
 - [Pinned resource source evidence](resource-sources.zip)
 
 Support: GTop.06368@gmail.com
