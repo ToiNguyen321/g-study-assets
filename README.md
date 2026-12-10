@@ -28,3 +28,7 @@ Tiến độ thực tế được lưu cục bộ trong `reports/progress.json` 
 ## Remote updates
 
 `npm run build:updates` sinh manifest từ config và catalog public. Revision tự tăng khi metadata thay đổi; chạy `npm run check:updates` và gate hiện có. Xem [quy trình](docs/CONTENT_WORKFLOW.md). CI trên main tự sinh và commit metadata public đã qua validation; không tự duyệt học liệu.
+
+### Nội dung nhắc học T23
+
+`updates/config.json` đặt `studyReminders: null`: dùng catalog đóng gói trong app, chưa phân phối content thông báo từ repo assets. Generator không xuất section `studyReminders` và không tăng revision khi payload public không đổi. Không điền descriptor/path/hash giả. Xem quy trình T23 trong [CONTENT_WORKFLOW](docs/CONTENT_WORKFLOW.md).

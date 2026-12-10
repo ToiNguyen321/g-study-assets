@@ -109,3 +109,18 @@ test('minimum must be a complete, bounded pair and a new mandatory config cannot
   assert.deepEqual(build(withRelease('android',optional),catalog).app.android,optional);
   assert.equal(build(withRelease('ios',{...release,storeUrl:apple,latestVersion:'1.0.10',minSupportedVersion:'1.0.2'}),catalog).app.ios.minSupportedVersion,'1.0.2');
 });
+
+
+test('T23 null keeps bundled reminders and preserves the public manifest/revision',()=>{
+  const previous=build(config,catalog);
+  const editable={...config,studyReminders:null};
+  const output=build(editable,catalog,previous);
+  assert.deepEqual(output,previous);
+  assert.equal(Object.hasOwn(output,'studyReminders'),false);
+  assert.equal(editable.studyReminders,null,'do not mutate editorial config');
+});
+test('T23 rejects accidental remote activation without a publication flow',()=>{
+  for(const value of [true,false,{},[],{path:'study-reminders/vi/v1.1.0.json'}]){
+    assert.throws(()=>build({...config,studyReminders:value},catalog),/bundled-only/);
+  }
+});

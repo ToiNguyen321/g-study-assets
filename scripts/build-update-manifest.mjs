@@ -60,6 +60,10 @@ function appRelease(value,platform){
 
 export function build(config,bytes,previous=null,packs=[],dailyContent=undefined){
   assert.equal(config.schemaVersion,1);
+  // T23 remains bundled-only until a reviewed remote catalog publication flow exists.
+  // Omit the optional descriptor: do not advertise an empty pack or invent hashes.
+  assert(config.studyReminders===undefined||config.studyReminders===null,
+    'studyReminders must be null (bundled-only); remote publication is not configured');
 
   assert.deepEqual(Object.keys(config.app).sort(),['android','ios']);
   const app={ios:appRelease(config.app.ios,'ios'),android:appRelease(config.app.android,'android')};
